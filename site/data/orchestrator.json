@@ -3,7 +3,7 @@
   "confluenceBreakdown": {
     "momentum": {
       "max": 15.0,
-      "score": 10.0
+      "score": 7.0
     },
     "regimeAndNews": {
       "max": 35.0,
@@ -22,10 +22,10 @@
       "score": 15.0
     }
   },
-  "confluenceScore": 92.0,
+  "confluenceScore": 89.0,
   "confluenceThreshold": 75.0,
-  "cycleTimestamp": "2026-12-04T13:23:40Z",
-  "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
+  "cycleTimestamp": "2026-12-04T13:32:51Z",
+  "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
   "dispatchChannel": "inline_prepare",
   "evaluations": {
     "AMD": {
@@ -42,27 +42,28 @@
         },
         "spreadEfficiency": {
           "max": 15.0,
-          "score": 0.0
+          "score": 20.0
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 12.0
+          "score": 20.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 3.0
         }
       },
-      "confluenceScore": 49.0,
+      "confluenceScore": 77.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.5406,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
+      "convictionScore": 0.5392,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "buy",
       "hardVetoes": [
-        "Abnormal Oil Signal WTI vs eToro price divergence (4.76% > 2.50% limit).",
-        "eToro spread (0.229%) exceeds hard cap (0.15%).",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity AMD",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4)."
+        "Abnormal Oil Signal WTI vs eToro price divergence (4.07% > 2.50% limit).",
+        "Overbought momentum veto: RSI(14) is 60.5 >= 60.0 without directional tier-1 catalyst",
+        "blocking new long entry at extended levels.",
+        "Pullback proximity guard: AMD extended 1.39x ATR beyond EMA20 on high RVOL (1.36x, ADX=24.0)",
+        "wait for pullback <= 1.25x ATR."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1832,
@@ -76,12 +77,12 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_amd_1832_20261204T132308Z",
+      "snapshotId": "snap_amd_1832_20261204T133221Z",
       "status": "NO_ACTION",
       "symbol": "AMD"
     },
     "AMZN": {
-      "action": "hold",
+      "action": "open",
       "assessmentProvider": "llm",
       "confluenceBreakdown": {
         "momentum": {
@@ -94,7 +95,7 @@
         },
         "spreadEfficiency": {
           "max": 15.0,
-          "score": 20.0
+          "score": 0.0
         },
         "volatilityRvol": {
           "max": 15.0,
@@ -102,18 +103,21 @@
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 5.0
+          "score": 3.0
         }
       },
-      "confluenceScore": 60.0,
+      "confluenceScore": 38.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.12,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "neutral",
+      "convictionScore": 0.3409,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
+      "direction": "sellShort",
       "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15).",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity AMZN",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4)."
+        "eToro spread (0.315%) exceeds hard cap (0.15%).",
+        "News-sentiment alignment guard: 24h net sentiment (+0.095 > +0.020) opposes short entry.",
+        "Short-entry 15m momentum guard: 15m trend is bullish and price (257.15) > EMA20 (255.89)",
+        "blocking short into intraday bounce.",
+        "Intraday market-breadth filter: 91% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1005,
@@ -127,7 +131,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_amzn_1005_20261204T132314Z",
+      "snapshotId": "snap_amzn_1005_20261204T133228Z",
       "status": "NO_ACTION",
       "symbol": "AMZN"
     },
@@ -149,24 +153,22 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 20.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 5.0
         }
       },
-      "confluenceScore": 56.0,
+      "confluenceScore": 40.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.12,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
-        "Abnormal Oil Signal WTI vs eToro price divergence (8.16% > 2.50% limit).",
-        "eToro spread (0.200%) exceeds hard cap (0.15%).",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity ARM",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4)."
+        "Abnormal Oil Signal WTI vs eToro price divergence (7.37% > 2.50% limit).",
+        "eToro spread (0.480%) exceeds hard cap (0.15%)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1365,
@@ -180,7 +182,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_arm_1365_20261204T132309Z",
+      "snapshotId": "snap_arm_1365_20261204T133222Z",
       "status": "NO_ACTION",
       "symbol": "ARM"
     },
@@ -194,7 +196,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 19.8
+          "score": 13.58
         },
         "spreadEfficiency": {
           "max": 15.0,
@@ -202,23 +204,21 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 4.0
+          "score": 12.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 3.0
         }
       },
-      "confluenceScore": 53.8,
+      "confluenceScore": 55.58,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9018,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
+      "convictionScore": 0.4,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "buy",
       "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 61.6 >= 60.0 without directional tier-1 catalyst",
-        "blocking new long entry at extended levels.",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity ASML",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4)."
+        "Overbought momentum veto: RSI(14) is 70.0 >= 60.0 without directional tier-1 catalyst",
+        "blocking new long entry at extended levels."
       ],
       "hasHardVetoes": true,
       "instrumentId": 4244,
@@ -232,7 +232,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_asml_4244_20261204T132309Z",
+      "snapshotId": "snap_asml_4244_20261204T133221Z",
       "status": "NO_ACTION",
       "symbol": "ASML"
     },
@@ -254,22 +254,20 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 15.0
         }
       },
-      "confluenceScore": 44.26,
+      "confluenceScore": 36.26,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9398,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
+      "convictionScore": 0.9399,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "buy",
       "hardVetoes": [
-        "eToro spread (0.469%) exceeds hard cap (0.15%).",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity CAT",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4)."
+        "eToro spread (0.796%) exceeds hard cap (0.15%)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1012,
@@ -283,7 +281,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_cat_1012_20261204T132302Z",
+      "snapshotId": "snap_cat_1012_20261204T133215Z",
       "status": "NO_ACTION",
       "symbol": "CAT"
     },
@@ -315,13 +313,11 @@
       "confluenceScore": 40.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.12,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
-        "eToro spread (2.513%) exceeds hard cap (0.15%).",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity COP",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4)."
+        "eToro spread (2.513%) exceeds hard cap (0.15%)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1510,
@@ -335,7 +331,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_cop_1510_20261204T132310Z",
+      "snapshotId": "snap_cop_1510_20261204T133223Z",
       "status": "NO_ACTION",
       "symbol": "COP"
     },
@@ -357,24 +353,22 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 3.0
         }
       },
-      "confluenceScore": 60.0,
+      "confluenceScore": 52.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8766,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
+      "convictionScore": 0.8788,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "buy",
       "hardVetoes": [
-        "eToro spread (0.823%) exceeds hard cap (0.15%).",
-        "Overbought momentum veto: RSI(14) is 61.3 >= 60.0 without directional tier-1 catalyst",
-        "blocking new long entry at extended levels.",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity CRWD",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4)."
+        "eToro spread (0.282%) exceeds hard cap (0.15%).",
+        "Overbought momentum veto: RSI(14) is 66.1 >= 60.0 without directional tier-1 catalyst",
+        "blocking new long entry at extended levels."
       ],
       "hasHardVetoes": true,
       "instrumentId": 5506,
@@ -388,7 +382,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_crwd_5506_20261204T132317Z",
+      "snapshotId": "snap_crwd_5506_20261204T133230Z",
       "status": "NO_ACTION",
       "symbol": "CRWD"
     },
@@ -402,11 +396,11 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 24.0
+          "score": 35.0
         },
         "spreadEfficiency": {
           "max": 15.0,
-          "score": 20.0
+          "score": 0.0
         },
         "volatilityRvol": {
           "max": 15.0,
@@ -414,17 +408,17 @@
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 3.0
+          "score": 15.0
         }
       },
-      "confluenceScore": 61.0,
+      "confluenceScore": 64.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.4,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
+      "convictionScore": 0.9593,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "buy",
       "hardVetoes": [
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity GOOGL",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4)."
+        "eToro spread (0.179%) exceeds hard cap (0.15%).",
+        "Post-headline spread stabilization guard: spread (0.179%) exceeds threshold (0.10%) following surprise catalyst."
       ],
       "hasHardVetoes": true,
       "instrumentId": 6434,
@@ -438,7 +432,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_googl_6434_20261204T132312Z",
+      "snapshotId": "snap_googl_6434_20261204T133225Z",
       "status": "NO_ACTION",
       "symbol": "GOOGL"
     },
@@ -460,24 +454,22 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 4.0
+          "score": 20.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 15.0
         }
       },
-      "confluenceScore": 50.0,
+      "confluenceScore": 66.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.4,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "sellShort",
       "hardVetoes": [
-        "eToro spread (0.458%) exceeds hard cap (0.15%).",
+        "eToro spread (0.405%) exceeds hard cap (0.15%).",
         "News-sentiment alignment guard: 24h net sentiment (+0.031 > +0.020) opposes short entry.",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity GS",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4).",
-        "Intraday market-breadth filter: 73% of watchlist is intraday bullish (>= 60%)",
+        "Intraday market-breadth filter: 91% of watchlist is intraday bullish (>= 60%)",
         "blocking new equity short."
       ],
       "hasHardVetoes": true,
@@ -492,7 +484,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_gs_1467_20261204T132304Z",
+      "snapshotId": "snap_gs_1467_20261204T133215Z",
       "status": "NO_ACTION",
       "symbol": "GS"
     },
@@ -502,11 +494,11 @@
       "confluenceBreakdown": {
         "momentum": {
           "max": 15.0,
-          "score": 7.0
+          "score": 10.0
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 35.0
+          "score": 24.0
         },
         "spreadEfficiency": {
           "max": 15.0,
@@ -518,21 +510,20 @@
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 15.0
+          "score": 10.0
         }
       },
-      "confluenceScore": 61.0,
+      "confluenceScore": 48.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.825,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
+      "convictionScore": 0.4,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "sellShort",
       "hardVetoes": [
-        "eToro spread (0.333%) exceeds hard cap (0.15%).",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity HOOD",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4).",
-        "Short-entry 15m momentum guard: 15m trend is bullish and price (71.92) > EMA20 (71.70)",
+        "eToro spread (0.771%) exceeds hard cap (0.15%).",
+        "Post-headline spread stabilization guard: spread (0.771%) exceeds threshold (0.10%) following surprise catalyst.",
+        "Short-entry 15m momentum guard: 15m trend is bullish and price (72.32) > EMA20 (71.75)",
         "blocking short into intraday bounce.",
-        "Intraday market-breadth filter: 73% of watchlist is intraday bullish (>= 60%)",
+        "Intraday market-breadth filter: 91% of watchlist is intraday bullish (>= 60%)",
         "blocking new equity short."
       ],
       "hasHardVetoes": true,
@@ -547,7 +538,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_hood_9272_20261204T132319Z",
+      "snapshotId": "snap_hood_9272_20261204T133231Z",
       "status": "NO_ACTION",
       "symbol": "HOOD"
     },
@@ -569,22 +560,20 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 4.0
+          "score": 12.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 15.0
         }
       },
-      "confluenceScore": 81.0,
+      "confluenceScore": 89.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9463,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
+      "convictionScore": 0.9455,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "buy",
       "hardVetoes": [
-        "Abnormal Oil Signal WTI vs eToro price divergence (5.25% > 2.50% limit).",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity INTC",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4)."
+        "Abnormal Oil Signal WTI vs eToro price divergence (4.12% > 2.50% limit)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1021,
@@ -598,7 +587,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_intc_1021_20261204T132305Z",
+      "snapshotId": "snap_intc_1021_20261204T133216Z",
       "status": "NO_ACTION",
       "symbol": "INTC"
     },
@@ -620,22 +609,20 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 4.0
+          "score": 20.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 5.0
         }
       },
-      "confluenceScore": 60.0,
+      "confluenceScore": 76.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.12,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "neutral",
       "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15).",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity META",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4)."
+        "Signal direction is neutral (no directional edge > 0.15)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1003,
@@ -649,7 +636,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_meta_1003_20261204T132316Z",
+      "snapshotId": "snap_meta_1003_20261204T133229Z",
       "status": "NO_ACTION",
       "symbol": "META"
     },
@@ -671,22 +658,20 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 4.0
+          "score": 20.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 3.0
         }
       },
-      "confluenceScore": 34.87,
+      "confluenceScore": 50.87,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.4,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "buy",
       "hardVetoes": [
-        "eToro spread (0.564%) exceeds hard cap (0.15%).",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity MRK",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4)."
+        "eToro spread (0.611%) exceeds hard cap (0.15%)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1027,
@@ -700,7 +685,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_mrk_1027_20261204T132312Z",
+      "snapshotId": "snap_mrk_1027_20261204T133224Z",
       "status": "NO_ACTION",
       "symbol": "MRK"
     },
@@ -732,13 +717,11 @@
       "confluenceScore": 40.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.12,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
-        "eToro spread (0.445%) exceeds hard cap (0.15%).",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity MS",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4)."
+        "eToro spread (0.286%) exceeds hard cap (0.15%)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1976,
@@ -752,7 +735,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_ms_1976_20261204T132305Z",
+      "snapshotId": "snap_ms_1976_20261204T133217Z",
       "status": "NO_ACTION",
       "symbol": "MS"
     },
@@ -770,7 +753,7 @@
         },
         "spreadEfficiency": {
           "max": 15.0,
-          "score": 20.0
+          "score": 0.0
         },
         "volatilityRvol": {
           "max": 15.0,
@@ -778,19 +761,18 @@
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 15.0
+          "score": 3.0
         }
       },
-      "confluenceScore": 92.0,
+      "confluenceScore": 60.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 1.0,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
+      "convictionScore": 0.9377,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "buy",
       "hardVetoes": [
-        "Abnormal Oil Signal WTI vs eToro price divergence (4.04% > 2.50% limit).",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity MU",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4).",
-        "Equity trend-strength veto: ADX(14) 16.4 < 18.0 (choppy/range-bound market)."
+        "Abnormal Oil Signal WTI vs eToro price divergence (2.91% > 2.50% limit).",
+        "eToro spread (0.150%) exceeds hard cap (0.15%).",
+        "Equity trend-strength veto: ADX(14) 16.6 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1130,
@@ -804,7 +786,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_mu_1130_20261204T132301Z",
+      "snapshotId": "snap_mu_1130_20261204T133214Z",
       "status": "NO_ACTION",
       "symbol": "MU"
     },
@@ -835,14 +817,12 @@
       },
       "confluenceScore": 81.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.93,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
+      "convictionScore": 0.9045,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "sellShort",
       "hardVetoes": [
-        "Abnormal NVDA Signal vs eToro price divergence (4.41% > 2.50% limit).",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity NVDA",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4).",
-        "Intraday market-breadth filter: 73% of watchlist is intraday bullish (>= 60%)",
+        "Abnormal NVDA Signal vs eToro price divergence (4.21% > 2.50% limit).",
+        "Intraday market-breadth filter: 91% of watchlist is intraday bullish (>= 60%)",
         "blocking new equity short."
       ],
       "hasHardVetoes": true,
@@ -857,7 +837,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_nvda_1137_20261204T132300Z",
+      "snapshotId": "snap_nvda_1137_20261204T133213Z",
       "status": "NO_ACTION",
       "symbol": "NVDA"
     },
@@ -889,13 +869,10 @@
       "confluenceScore": 89.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.4,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T22:00:00+00:00 (8.6h remaining, lookahead=4.0h, mandatory=30m).",
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T22:00:00+00:00 (8.5h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "sellShort",
-      "hardVetoes": [
-        "Instrument OIL is in post-exit cooldown (59.6m < 60m",
-        "0.4m remaining)."
-      ],
-      "hasHardVetoes": true,
+      "hardVetoes": [],
+      "hasHardVetoes": false,
       "instrumentId": 17,
       "isFallbackSentiment": false,
       "parityChecks": {
@@ -907,8 +884,8 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_oil_17_20261204T132131Z",
-      "status": "NO_ACTION",
+      "snapshotId": "snap_oil_17_20261204T133123Z",
+      "status": "DECISION_EMITTED",
       "symbol": "OIL"
     },
     "ORCL": {
@@ -925,27 +902,27 @@
         },
         "spreadEfficiency": {
           "max": 15.0,
-          "score": 20.0
+          "score": 0.0
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 20.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 5.0
         }
       },
-      "confluenceScore": 79.0,
+      "confluenceScore": 43.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.12,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
-        "Abnormal Oil Signal WTI vs eToro price divergence (5.76% > 2.50% limit).",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity ORCL",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4)."
+        "Abnormal Oil Signal WTI vs eToro price divergence (4.97% > 2.50% limit).",
+        "eToro spread (0.166%) exceeds hard cap (0.15%).",
+        "Post-headline spread stabilization guard: spread (0.166%) exceeds threshold (0.10%) following surprise catalyst."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1135,
@@ -959,7 +936,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_orcl_1135_20261204T132301Z",
+      "snapshotId": "snap_orcl_1135_20261204T133214Z",
       "status": "NO_ACTION",
       "symbol": "ORCL"
     },
@@ -973,7 +950,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 18.59
+          "score": 18.78
         },
         "spreadEfficiency": {
           "max": 15.0,
@@ -981,24 +958,22 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 20.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 3.0
+          "score": 15.0
         }
       },
-      "confluenceScore": 51.59,
+      "confluenceScore": 47.78,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.4647,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
+      "convictionScore": 0.4,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "sellShort",
       "hardVetoes": [
-        "eToro spread (0.285%) exceeds hard cap (0.15%).",
-        "Post-headline spread stabilization guard: spread (0.285%) exceeds threshold (0.10%) following surprise catalyst.",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity PLTR",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4).",
-        "Intraday market-breadth filter: 73% of watchlist is intraday bullish (>= 60%)",
+        "eToro spread (0.639%) exceeds hard cap (0.15%).",
+        "Post-headline spread stabilization guard: spread (0.639%) exceeds threshold (0.10%) following surprise catalyst.",
+        "Intraday market-breadth filter: 91% of watchlist is intraday bullish (>= 60%)",
         "blocking new equity short."
       ],
       "hasHardVetoes": true,
@@ -1013,7 +988,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_pltr_7991_20261204T132307Z",
+      "snapshotId": "snap_pltr_7991_20261204T133219Z",
       "status": "NO_ACTION",
       "symbol": "PLTR"
     },
@@ -1044,15 +1019,13 @@
       },
       "confluenceScore": 56.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9838,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
+      "convictionScore": 0.9859,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "buy",
       "hardVetoes": [
-        "Abnormal Oil Signal WTI vs eToro price divergence (3.56% > 2.50% limit).",
-        "eToro spread (0.422%) exceeds hard cap (0.15%).",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity QCOM",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4).",
-        "Equity trend-strength veto: ADX(14) 16.4 < 18.0 (choppy/range-bound market)."
+        "Abnormal Oil Signal WTI vs eToro price divergence (3.12% > 2.50% limit).",
+        "eToro spread (0.712%) exceeds hard cap (0.15%).",
+        "Equity trend-strength veto: ADX(14) 16.8 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1485,
@@ -1066,7 +1039,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_qcom_1485_20261204T132313Z",
+      "snapshotId": "snap_qcom_1485_20261204T133227Z",
       "status": "NO_ACTION",
       "symbol": "QCOM"
     },
@@ -1080,7 +1053,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 20.19
+          "score": 19.81
         },
         "spreadEfficiency": {
           "max": 15.0,
@@ -1088,23 +1061,21 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 4.0
+          "score": 20.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 15.0
         }
       },
-      "confluenceScore": 46.19,
+      "confluenceScore": 61.81,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8655,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
+      "convictionScore": 0.8407,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "sellShort",
       "hardVetoes": [
-        "eToro spread (1.118%) exceeds hard cap (0.15%).",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity SHOP",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4).",
-        "Intraday market-breadth filter: 73% of watchlist is intraday bullish (>= 60%)",
+        "eToro spread (2.417%) exceeds hard cap (0.15%).",
+        "Intraday market-breadth filter: 91% of watchlist is intraday bullish (>= 60%)",
         "blocking new equity short."
       ],
       "hasHardVetoes": true,
@@ -1119,7 +1090,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_shop_4148_20261204T132308Z",
+      "snapshotId": "snap_shop_4148_20261204T133220Z",
       "status": "NO_ACTION",
       "symbol": "SHOP"
     },
@@ -1141,23 +1112,23 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 4.0
+          "score": 20.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 3.0
         }
       },
-      "confluenceScore": 49.0,
+      "confluenceScore": 65.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8767,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
+      "convictionScore": 0.8768,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "buy",
       "hardVetoes": [
-        "Abnormal Oil Signal WTI vs eToro price divergence (3.38% > 2.50% limit).",
-        "eToro spread (0.466%) exceeds hard cap (0.15%).",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity TXN",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4)."
+        "Abnormal Oil Signal WTI vs eToro price divergence (2.80% > 2.50% limit).",
+        "eToro spread (0.706%) exceeds hard cap (0.15%).",
+        "Pullback proximity guard: TXN extended 1.09x ATR beyond EMA20 on high RVOL (1.45x, ADX=25.5)",
+        "wait for pullback <= 1.00x ATR."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1634,
@@ -1171,21 +1142,21 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_txn_1634_20261204T132310Z",
+      "snapshotId": "snap_txn_1634_20261204T133222Z",
       "status": "NO_ACTION",
       "symbol": "TXN"
     }
   },
   "executionMode": "auto_execute_all",
   "funnelMetrics": {
-    "actionableEntries": 0,
+    "actionableEntries": 1,
     "activeProtectiveActions": 0,
     "confluenceEligible": 5,
     "parityPassed": 22,
     "totalWatched": 22
   },
-  "instrument": "MU",
-  "instrumentId": 1130,
+  "instrument": "INTC",
+  "instrumentId": 1021,
   "orchestratorEnabled": true,
   "parityChecks": {
     "allPassed": true,
@@ -1203,7 +1174,7 @@
       "confluenceBreakdown": {
         "momentum": {
           "max": 15.0,
-          "score": 10.0
+          "score": 7.0
         },
         "regimeAndNews": {
           "max": 35.0,
@@ -1222,19 +1193,16 @@
           "score": 15.0
         }
       },
-      "confluenceScore": 92.0,
+      "confluenceScore": 89.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 1.0,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
+      "convictionScore": 0.9455,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "buy",
       "hardVetoes": [
-        "Abnormal Oil Signal WTI vs eToro price divergence (4.04% > 2.50% limit).",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity MU",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4).",
-        "Equity trend-strength veto: ADX(14) 16.4 < 18.0 (choppy/range-bound market)."
+        "Abnormal Oil Signal WTI vs eToro price divergence (4.12% > 2.50% limit)."
       ],
       "hasHardVetoes": true,
-      "instrumentId": 1130,
+      "instrumentId": 1021,
       "isFallbackSentiment": false,
       "parityChecks": {
         "allPassed": true,
@@ -1245,9 +1213,9 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_mu_1130_20261204T132301Z",
+      "snapshotId": "snap_intc_1021_20261204T133216Z",
       "status": "NO_ACTION",
-      "symbol": "MU"
+      "symbol": "INTC"
     },
     {
       "action": "open",
@@ -1277,13 +1245,10 @@
       "confluenceScore": 89.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.4,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T22:00:00+00:00 (8.6h remaining, lookahead=4.0h, mandatory=30m).",
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T22:00:00+00:00 (8.5h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "sellShort",
-      "hardVetoes": [
-        "Instrument OIL is in post-exit cooldown (59.6m < 60m",
-        "0.4m remaining)."
-      ],
-      "hasHardVetoes": true,
+      "hardVetoes": [],
+      "hasHardVetoes": false,
       "instrumentId": 17,
       "isFallbackSentiment": false,
       "parityChecks": {
@@ -1295,8 +1260,8 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_oil_17_20261204T132131Z",
-      "status": "NO_ACTION",
+      "snapshotId": "snap_oil_17_20261204T133123Z",
+      "status": "DECISION_EMITTED",
       "symbol": "OIL"
     },
     {
@@ -1326,65 +1291,12 @@
       },
       "confluenceScore": 81.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9463,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "buy",
-      "hardVetoes": [
-        "Abnormal Oil Signal WTI vs eToro price divergence (5.25% > 2.50% limit).",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity INTC",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4)."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1021,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_intc_1021_20261204T132305Z",
-      "status": "NO_ACTION",
-      "symbol": "INTC"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 15.0
-        }
-      },
-      "confluenceScore": 81.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.93,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
+      "convictionScore": 0.9045,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "sellShort",
       "hardVetoes": [
-        "Abnormal NVDA Signal vs eToro price divergence (4.41% > 2.50% limit).",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity NVDA",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4).",
-        "Intraday market-breadth filter: 73% of watchlist is intraday bullish (>= 60%)",
+        "Abnormal NVDA Signal vs eToro price divergence (4.21% > 2.50% limit).",
+        "Intraday market-breadth filter: 91% of watchlist is intraday bullish (>= 60%)",
         "blocking new equity short."
       ],
       "hasHardVetoes": true,
@@ -1399,118 +1311,11 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_nvda_1137_20261204T132300Z",
+      "snapshotId": "snap_nvda_1137_20261204T133213Z",
       "status": "NO_ACTION",
       "symbol": "NVDA"
     },
     {
-      "action": "hold",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 24.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 5.0
-        }
-      },
-      "confluenceScore": 79.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.12,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "neutral",
-      "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15).",
-        "Abnormal Oil Signal WTI vs eToro price divergence (5.76% > 2.50% limit).",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity ORCL",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4)."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1135,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_orcl_1135_20261204T132301Z",
-      "status": "NO_ACTION",
-      "symbol": "ORCL"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 0.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 15.0
-        }
-      },
-      "confluenceScore": 61.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.825,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "sellShort",
-      "hardVetoes": [
-        "eToro spread (0.333%) exceeds hard cap (0.15%).",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity HOOD",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4).",
-        "Short-entry 15m momentum guard: 15m trend is bullish and price (71.92) > EMA20 (71.70)",
-        "blocking short into intraday bounce.",
-        "Intraday market-breadth filter: 73% of watchlist is intraday bullish (>= 60%)",
-        "blocking new equity short."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 9272,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_hood_9272_20261204T132319Z",
-      "status": "NO_ACTION",
-      "symbol": "HOOD"
-    },
-    {
       "action": "open",
       "assessmentProvider": "llm",
       "confluenceBreakdown": {
@@ -1528,77 +1333,27 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 4.0
+          "score": 20.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 3.0
         }
       },
-      "confluenceScore": 61.0,
+      "confluenceScore": 77.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.4,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
+      "convictionScore": 0.5392,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "buy",
       "hardVetoes": [
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity GOOGL",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4)."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 6434,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_googl_6434_20261204T132312Z",
-      "status": "NO_ACTION",
-      "symbol": "GOOGL"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 0.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 12.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 3.0
-        }
-      },
-      "confluenceScore": 60.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.8766,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "buy",
-      "hardVetoes": [
-        "eToro spread (0.823%) exceeds hard cap (0.15%).",
-        "Overbought momentum veto: RSI(14) is 61.3 >= 60.0 without directional tier-1 catalyst",
+        "Abnormal Oil Signal WTI vs eToro price divergence (4.07% > 2.50% limit).",
+        "Overbought momentum veto: RSI(14) is 60.5 >= 60.0 without directional tier-1 catalyst",
         "blocking new long entry at extended levels.",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity CRWD",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4)."
+        "Pullback proximity guard: AMD extended 1.39x ATR beyond EMA20 on high RVOL (1.36x, ADX=24.0)",
+        "wait for pullback <= 1.25x ATR."
       ],
       "hasHardVetoes": true,
-      "instrumentId": 5506,
+      "instrumentId": 1832,
       "isFallbackSentiment": false,
       "parityChecks": {
         "allPassed": true,
@@ -1609,9 +1364,9 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_crwd_5506_20261204T132317Z",
+      "snapshotId": "snap_amd_1832_20261204T133221Z",
       "status": "NO_ACTION",
-      "symbol": "CRWD"
+      "symbol": "AMD"
     },
     {
       "action": "hold",
@@ -1631,73 +1386,20 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 5.0
-        }
-      },
-      "confluenceScore": 60.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.12,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "neutral",
-      "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15).",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity AMZN",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4)."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1005,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_amzn_1005_20261204T132314Z",
-      "status": "NO_ACTION",
-      "symbol": "AMZN"
-    },
-    {
-      "action": "hold",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 24.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
           "score": 20.0
         },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 4.0
-        },
         "windowAndHtf": {
           "max": 20.0,
           "score": 5.0
         }
       },
-      "confluenceScore": 60.0,
+      "confluenceScore": 76.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.12,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "neutral",
       "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15).",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity META",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4)."
+        "Signal direction is neutral (no directional edge > 0.15)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1003,
@@ -1711,7 +1413,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_meta_1003_20261204T132316Z",
+      "snapshotId": "snap_meta_1003_20261204T133229Z",
       "status": "NO_ACTION",
       "symbol": "META"
     },
@@ -1725,59 +1427,6 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 0.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 10.0
-        }
-      },
-      "confluenceScore": 56.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.9838,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "buy",
-      "hardVetoes": [
-        "Abnormal Oil Signal WTI vs eToro price divergence (3.56% > 2.50% limit).",
-        "eToro spread (0.422%) exceeds hard cap (0.15%).",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity QCOM",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4).",
-        "Equity trend-strength veto: ADX(14) 16.4 < 18.0 (choppy/range-bound market)."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1485,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_qcom_1485_20261204T132313Z",
-      "status": "NO_ACTION",
-      "symbol": "QCOM"
-    },
-    {
-      "action": "hold",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
           "score": 24.0
         },
         "spreadEfficiency": {
@@ -1787,182 +1436,21 @@
         "volatilityRvol": {
           "max": 15.0,
           "score": 20.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 5.0
-        }
-      },
-      "confluenceScore": 56.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.12,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "neutral",
-      "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15).",
-        "Abnormal Oil Signal WTI vs eToro price divergence (8.16% > 2.50% limit).",
-        "eToro spread (0.200%) exceeds hard cap (0.15%).",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity ARM",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4)."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1365,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_arm_1365_20261204T132309Z",
-      "status": "NO_ACTION",
-      "symbol": "ARM"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 19.8
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 3.0
-        }
-      },
-      "confluenceScore": 53.8,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.9018,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "buy",
-      "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 61.6 >= 60.0 without directional tier-1 catalyst",
-        "blocking new long entry at extended levels.",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity ASML",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4)."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 4244,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_asml_4244_20261204T132309Z",
-      "status": "NO_ACTION",
-      "symbol": "ASML"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 18.59
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 0.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 3.0
-        }
-      },
-      "confluenceScore": 51.59,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.4647,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "sellShort",
-      "hardVetoes": [
-        "eToro spread (0.285%) exceeds hard cap (0.15%).",
-        "Post-headline spread stabilization guard: spread (0.285%) exceeds threshold (0.10%) following surprise catalyst.",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity PLTR",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4).",
-        "Intraday market-breadth filter: 73% of watchlist is intraday bullish (>= 60%)",
-        "blocking new equity short."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 7991,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_pltr_7991_20261204T132307Z",
-      "status": "NO_ACTION",
-      "symbol": "PLTR"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 24.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 0.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 4.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 15.0
         }
       },
-      "confluenceScore": 50.0,
+      "confluenceScore": 66.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.4,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "sellShort",
       "hardVetoes": [
-        "eToro spread (0.458%) exceeds hard cap (0.15%).",
+        "eToro spread (0.405%) exceeds hard cap (0.15%).",
         "News-sentiment alignment guard: 24h net sentiment (+0.031 > +0.020) opposes short entry.",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity GS",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4).",
-        "Intraday market-breadth filter: 73% of watchlist is intraday bullish (>= 60%)",
+        "Intraday market-breadth filter: 91% of watchlist is intraday bullish (>= 60%)",
         "blocking new equity short."
       ],
       "hasHardVetoes": true,
@@ -1977,7 +1465,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_gs_1467_20261204T132304Z",
+      "snapshotId": "snap_gs_1467_20261204T133215Z",
       "status": "NO_ACTION",
       "symbol": "GS"
     },
@@ -1999,23 +1487,23 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 4.0
+          "score": 20.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 3.0
         }
       },
-      "confluenceScore": 49.0,
+      "confluenceScore": 65.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8767,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
+      "convictionScore": 0.8768,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "buy",
       "hardVetoes": [
-        "Abnormal Oil Signal WTI vs eToro price divergence (3.38% > 2.50% limit).",
-        "eToro spread (0.466%) exceeds hard cap (0.15%).",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity TXN",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4)."
+        "Abnormal Oil Signal WTI vs eToro price divergence (2.80% > 2.50% limit).",
+        "eToro spread (0.706%) exceeds hard cap (0.15%).",
+        "Pullback proximity guard: TXN extended 1.09x ATR beyond EMA20 on high RVOL (1.45x, ADX=25.5)",
+        "wait for pullback <= 1.00x ATR."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1634,
@@ -2029,9 +1517,362 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_txn_1634_20261204T132310Z",
+      "snapshotId": "snap_txn_1634_20261204T133222Z",
       "status": "NO_ACTION",
       "symbol": "TXN"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 0.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 15.0
+        }
+      },
+      "confluenceScore": 64.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.9593,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
+      "direction": "buy",
+      "hardVetoes": [
+        "eToro spread (0.179%) exceeds hard cap (0.15%).",
+        "Post-headline spread stabilization guard: spread (0.179%) exceeds threshold (0.10%) following surprise catalyst."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 6434,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_googl_6434_20261204T133225Z",
+      "status": "NO_ACTION",
+      "symbol": "GOOGL"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 19.81
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 0.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 15.0
+        }
+      },
+      "confluenceScore": 61.81,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.8407,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
+      "direction": "sellShort",
+      "hardVetoes": [
+        "eToro spread (2.417%) exceeds hard cap (0.15%).",
+        "Intraday market-breadth filter: 91% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 4148,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_shop_4148_20261204T133220Z",
+      "status": "NO_ACTION",
+      "symbol": "SHOP"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 0.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 12.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 3.0
+        }
+      },
+      "confluenceScore": 60.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.9377,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
+      "direction": "buy",
+      "hardVetoes": [
+        "Abnormal Oil Signal WTI vs eToro price divergence (2.91% > 2.50% limit).",
+        "eToro spread (0.150%) exceeds hard cap (0.15%).",
+        "Equity trend-strength veto: ADX(14) 16.6 < 18.0 (choppy/range-bound market)."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1130,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_mu_1130_20261204T133214Z",
+      "status": "NO_ACTION",
+      "symbol": "MU"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 0.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 10.0
+        }
+      },
+      "confluenceScore": 56.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.9859,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
+      "direction": "buy",
+      "hardVetoes": [
+        "Abnormal Oil Signal WTI vs eToro price divergence (3.12% > 2.50% limit).",
+        "eToro spread (0.712%) exceeds hard cap (0.15%).",
+        "Equity trend-strength veto: ADX(14) 16.8 < 18.0 (choppy/range-bound market)."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1485,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_qcom_1485_20261204T133227Z",
+      "status": "NO_ACTION",
+      "symbol": "QCOM"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 13.58
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 12.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 3.0
+        }
+      },
+      "confluenceScore": 55.58,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.4,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
+      "direction": "buy",
+      "hardVetoes": [
+        "Overbought momentum veto: RSI(14) is 70.0 >= 60.0 without directional tier-1 catalyst",
+        "blocking new long entry at extended levels."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 4244,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_asml_4244_20261204T133221Z",
+      "status": "NO_ACTION",
+      "symbol": "ASML"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 0.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 3.0
+        }
+      },
+      "confluenceScore": 52.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.8788,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
+      "direction": "buy",
+      "hardVetoes": [
+        "eToro spread (0.282%) exceeds hard cap (0.15%).",
+        "Overbought momentum veto: RSI(14) is 66.1 >= 60.0 without directional tier-1 catalyst",
+        "blocking new long entry at extended levels."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 5506,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_crwd_5506_20261204T133230Z",
+      "status": "NO_ACTION",
+      "symbol": "CRWD"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 20.87
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 0.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 3.0
+        }
+      },
+      "confluenceScore": 50.87,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.4,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
+      "direction": "buy",
+      "hardVetoes": [
+        "eToro spread (0.611%) exceeds hard cap (0.15%)."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1027,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_mrk_1027_20261204T133224Z",
+      "status": "NO_ACTION",
+      "symbol": "MRK"
     },
     {
       "action": "open",
@@ -2051,26 +1892,28 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 3.0
+          "score": 10.0
         }
       },
-      "confluenceScore": 49.0,
+      "confluenceScore": 48.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.5406,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "buy",
+      "convictionScore": 0.4,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
+      "direction": "sellShort",
       "hardVetoes": [
-        "Abnormal Oil Signal WTI vs eToro price divergence (4.76% > 2.50% limit).",
-        "eToro spread (0.229%) exceeds hard cap (0.15%).",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity AMD",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4)."
+        "eToro spread (0.771%) exceeds hard cap (0.15%).",
+        "Post-headline spread stabilization guard: spread (0.771%) exceeds threshold (0.10%) following surprise catalyst.",
+        "Short-entry 15m momentum guard: 15m trend is bullish and price (72.32) > EMA20 (71.75)",
+        "blocking short into intraday bounce.",
+        "Intraday market-breadth filter: 91% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
       ],
       "hasHardVetoes": true,
-      "instrumentId": 1832,
+      "instrumentId": 9272,
       "isFallbackSentiment": false,
       "parityChecks": {
         "allPassed": true,
@@ -2081,9 +1924,9 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_amd_1832_20261204T132308Z",
+      "snapshotId": "snap_hood_9272_20261204T133231Z",
       "status": "NO_ACTION",
-      "symbol": "AMD"
+      "symbol": "HOOD"
     },
     {
       "action": "open",
@@ -2091,11 +1934,11 @@
       "confluenceBreakdown": {
         "momentum": {
           "max": 15.0,
-          "score": 7.0
+          "score": 10.0
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 20.19
+          "score": 18.78
         },
         "spreadEfficiency": {
           "max": 15.0,
@@ -2110,20 +1953,19 @@
           "score": 15.0
         }
       },
-      "confluenceScore": 46.19,
+      "confluenceScore": 47.78,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8655,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
+      "convictionScore": 0.4,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "sellShort",
       "hardVetoes": [
-        "eToro spread (1.118%) exceeds hard cap (0.15%).",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity SHOP",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4).",
-        "Intraday market-breadth filter: 73% of watchlist is intraday bullish (>= 60%)",
+        "eToro spread (0.639%) exceeds hard cap (0.15%).",
+        "Post-headline spread stabilization guard: spread (0.639%) exceeds threshold (0.10%) following surprise catalyst.",
+        "Intraday market-breadth filter: 91% of watchlist is intraday bullish (>= 60%)",
         "blocking new equity short."
       ],
       "hasHardVetoes": true,
-      "instrumentId": 4148,
+      "instrumentId": 7991,
       "isFallbackSentiment": false,
       "parityChecks": {
         "allPassed": true,
@@ -2134,21 +1976,21 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_shop_4148_20261204T132308Z",
+      "snapshotId": "snap_pltr_7991_20261204T133219Z",
       "status": "NO_ACTION",
-      "symbol": "SHOP"
+      "symbol": "PLTR"
     },
     {
-      "action": "open",
+      "action": "hold",
       "assessmentProvider": "llm",
       "confluenceBreakdown": {
         "momentum": {
           "max": 15.0,
-          "score": 7.0
+          "score": 10.0
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 10.26
+          "score": 24.0
         },
         "spreadEfficiency": {
           "max": 15.0,
@@ -2156,25 +1998,26 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 15.0
+          "score": 5.0
         }
       },
-      "confluenceScore": 44.26,
+      "confluenceScore": 43.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9398,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "buy",
+      "convictionScore": 0.12,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
+      "direction": "neutral",
       "hardVetoes": [
-        "eToro spread (0.469%) exceeds hard cap (0.15%).",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity CAT",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4)."
+        "Signal direction is neutral (no directional edge > 0.15).",
+        "Abnormal Oil Signal WTI vs eToro price divergence (4.97% > 2.50% limit).",
+        "eToro spread (0.166%) exceeds hard cap (0.15%).",
+        "Post-headline spread stabilization guard: spread (0.166%) exceeds threshold (0.10%) following surprise catalyst."
       ],
       "hasHardVetoes": true,
-      "instrumentId": 1012,
+      "instrumentId": 1135,
       "isFallbackSentiment": false,
       "parityChecks": {
         "allPassed": true,
@@ -2185,9 +2028,9 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_cat_1012_20261204T132302Z",
+      "snapshotId": "snap_orcl_1135_20261204T133214Z",
       "status": "NO_ACTION",
-      "symbol": "CAT"
+      "symbol": "ORCL"
     },
     {
       "action": "hold",
@@ -2217,13 +2060,11 @@
       "confluenceScore": 40.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.12,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
-        "eToro spread (0.445%) exceeds hard cap (0.15%).",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity MS",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4)."
+        "eToro spread (0.286%) exceeds hard cap (0.15%)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1976,
@@ -2237,7 +2078,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_ms_1976_20261204T132305Z",
+      "snapshotId": "snap_ms_1976_20261204T133217Z",
       "status": "NO_ACTION",
       "symbol": "MS"
     },
@@ -2269,13 +2110,62 @@
       "confluenceScore": 40.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.12,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
-        "eToro spread (2.513%) exceeds hard cap (0.15%).",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity COP",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4)."
+        "Abnormal Oil Signal WTI vs eToro price divergence (7.37% > 2.50% limit).",
+        "eToro spread (0.480%) exceeds hard cap (0.15%)."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1365,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_arm_1365_20261204T133222Z",
+      "status": "NO_ACTION",
+      "symbol": "ARM"
+    },
+    {
+      "action": "hold",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 24.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 0.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 5.0
+        }
+      },
+      "confluenceScore": 40.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.12,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
+      "direction": "neutral",
+      "hardVetoes": [
+        "Signal direction is neutral (no directional edge > 0.15).",
+        "eToro spread (2.513%) exceeds hard cap (0.15%)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1510,
@@ -2289,7 +2179,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_cop_1510_20261204T132310Z",
+      "snapshotId": "snap_cop_1510_20261204T133223Z",
       "status": "NO_ACTION",
       "symbol": "COP"
     },
@@ -2303,7 +2193,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 20.87
+          "score": 24.0
         },
         "spreadEfficiency": {
           "max": 15.0,
@@ -2318,18 +2208,21 @@
           "score": 3.0
         }
       },
-      "confluenceScore": 34.87,
+      "confluenceScore": 38.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.4,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.6h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "buy",
+      "convictionScore": 0.3409,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
+      "direction": "sellShort",
       "hardVetoes": [
-        "eToro spread (0.564%) exceeds hard cap (0.15%).",
-        "Outside regular US cash market hours (13:30\u201321:00 UTC) for equity MRK",
-        "blocking new entry during illiquid/extended hours (current UTC=13:23, weekday=4)."
+        "eToro spread (0.315%) exceeds hard cap (0.15%).",
+        "News-sentiment alignment guard: 24h net sentiment (+0.095 > +0.020) opposes short entry.",
+        "Short-entry 15m momentum guard: 15m trend is bullish and price (257.15) > EMA20 (255.89)",
+        "blocking short into intraday bounce.",
+        "Intraday market-breadth filter: 91% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
       ],
       "hasHardVetoes": true,
-      "instrumentId": 1027,
+      "instrumentId": 1005,
       "isFallbackSentiment": false,
       "parityChecks": {
         "allPassed": true,
@@ -2340,14 +2233,63 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_mrk_1027_20261204T132312Z",
+      "snapshotId": "snap_amzn_1005_20261204T133228Z",
       "status": "NO_ACTION",
-      "symbol": "MRK"
+      "symbol": "AMZN"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 10.26
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 0.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 15.0
+        }
+      },
+      "confluenceScore": 36.26,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.9399,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (7.5h remaining, lookahead=4.0h, mandatory=30m).",
+      "direction": "buy",
+      "hardVetoes": [
+        "eToro spread (0.796%) exceeds hard cap (0.15%)."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1012,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_cat_1012_20261204T133215Z",
+      "status": "NO_ACTION",
+      "symbol": "CAT"
     }
   ],
-  "snapshotId": "snap_mu_1130_20261204T132301Z",
+  "snapshotId": "snap_intc_1021_20261204T133216Z",
   "status": "NO_ACTION",
-  "topCandidate": "MU",
+  "topCandidate": "INTC",
   "watchlist": [
     "OIL",
     "NVDA",
