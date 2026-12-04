@@ -24,7 +24,7 @@
   },
   "confluenceScore": 100.0,
   "confluenceThreshold": 75.0,
-  "cycleTimestamp": "2026-12-04T17:15:04Z",
+  "cycleTimestamp": "2026-12-04T17:18:43Z",
   "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T22:00:00+00:00 (4.7h remaining, lookahead=4.0h, mandatory=30m).",
   "dispatchChannel": "inline_prepare",
   "evaluations": {
@@ -50,16 +50,23 @@
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 3.0
+          "score": 10.0
         }
       },
-      "confluenceScore": 72.0,
+      "confluenceScore": 79.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.933,
+      "convictionScore": 0.9701,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "sellShort",
-      "hardVetoes": [],
-      "hasHardVetoes": false,
+      "hardVetoes": [
+        "Instrument AMD is in post-exit cooldown (3.5m < 60m",
+        "56.5m remaining).",
+        "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
+        "blocking new entries before weekend.",
+        "Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
+      ],
+      "hasHardVetoes": true,
       "instrumentId": 1832,
       "isFallbackSentiment": false,
       "parityChecks": {
@@ -71,8 +78,8 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_amd_1832_20261204T171254Z",
-      "status": "DECISION_EMITTED",
+      "snapshotId": "snap_amd_1832_20261204T171812Z",
+      "status": "NO_ACTION",
       "symbol": "AMD"
     },
     "AMZN": {
@@ -97,18 +104,19 @@
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 10.0
+          "score": 15.0
         }
       },
-      "confluenceScore": 65.0,
+      "confluenceScore": 70.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.4,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "sellShort",
       "hardVetoes": [
-        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'tech_software' (max=2).",
         "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
-        "blocking new entries before weekend."
+        "blocking new entries before weekend.",
+        "Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1005,
@@ -122,7 +130,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_amzn_1005_20261204T171300Z",
+      "snapshotId": "snap_amzn_1005_20261204T171819Z",
       "status": "NO_ACTION",
       "symbol": "AMZN"
     },
@@ -169,7 +177,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_arm_1365_20261204T171255Z",
+      "snapshotId": "snap_arm_1365_20261204T171813Z",
       "status": "NO_ACTION",
       "symbol": "ARM"
     },
@@ -187,7 +195,7 @@
         },
         "spreadEfficiency": {
           "max": 15.0,
-          "score": 20.0
+          "score": 0.0
         },
         "volatilityRvol": {
           "max": 15.0,
@@ -195,22 +203,24 @@
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 15.0
+          "score": 10.0
         }
       },
-      "confluenceScore": 70.0,
+      "confluenceScore": 45.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.4,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "sellShort",
       "hardVetoes": [
+        "eToro spread (0.164%) exceeds hard cap (0.15%).",
         "News-sentiment alignment guard: 24h net sentiment (+0.047 > +0.020) opposes short entry.",
-        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).",
         "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
         "blocking new entries before weekend.",
-        "Short-entry 15m momentum guard: 15m trend is bullish and price (1341.16) > EMA20 (1338.35)",
+        "Short-entry 15m momentum guard: 15m trend is bullish and price (1341.94) > EMA20 (1338.60)",
         "blocking short into intraday bounce.",
-        "Equity trend-strength veto: ADX(14) 16.2 < 18.0 (choppy/range-bound market)."
+        "Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short.",
+        "Equity trend-strength veto: ADX(14) 15.6 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 4244,
@@ -224,12 +234,12 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_asml_4244_20261204T171255Z",
+      "snapshotId": "snap_asml_4244_20261204T171813Z",
       "status": "NO_ACTION",
       "symbol": "ASML"
     },
     "CAT": {
-      "action": "hold",
+      "action": "open",
       "assessmentProvider": "llm",
       "confluenceBreakdown": {
         "momentum": {
@@ -238,7 +248,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 11.31
+          "score": 15.48
         },
         "spreadEfficiency": {
           "max": 15.0,
@@ -250,18 +260,22 @@
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 5.0
+          "score": 15.0
         }
       },
-      "confluenceScore": 50.31,
+      "confluenceScore": 64.48,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.12,
+      "convictionScore": 0.8604,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "neutral",
+      "direction": "sellShort",
       "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15).",
+        "News-sentiment alignment guard: 24h net sentiment (+0.092 > +0.020) opposes short entry.",
         "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
-        "blocking new entries before weekend."
+        "blocking new entries before weekend.",
+        "Short-entry 15m momentum guard: 15m trend is bullish and price (590.08) > EMA20 (586.40)",
+        "blocking short into intraday bounce.",
+        "Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1012,
@@ -275,7 +289,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_cat_1012_20261204T171249Z",
+      "snapshotId": "snap_cat_1012_20261204T171806Z",
       "status": "NO_ACTION",
       "symbol": "CAT"
     },
@@ -326,7 +340,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_cop_1510_20261204T171257Z",
+      "snapshotId": "snap_cop_1510_20261204T171815Z",
       "status": "NO_ACTION",
       "symbol": "COP"
     },
@@ -348,21 +362,20 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 5.0
         }
       },
-      "confluenceScore": 71.0,
+      "confluenceScore": 63.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.12,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
-        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'tech_software' (max=2).",
         "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
         "blocking new entries before weekend."
       ],
@@ -378,7 +391,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_crwd_5506_20261204T171302Z",
+      "snapshotId": "snap_crwd_5506_20261204T171821Z",
       "status": "NO_ACTION",
       "symbol": "CRWD"
     },
@@ -413,7 +426,11 @@
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "neutral",
       "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15)."
+        "Signal direction is neutral (no directional edge > 0.15).",
+        "Instrument GOOGL is in post-exit cooldown (3.4m < 60m",
+        "56.6m remaining).",
+        "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
+        "blocking new entries before weekend."
       ],
       "hasHardVetoes": true,
       "instrumentId": 6434,
@@ -427,8 +444,8 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_googl_6434_20261204T171258Z",
-      "status": "DECISION_EMITTED",
+      "snapshotId": "snap_googl_6434_20261204T171817Z",
+      "status": "NO_ACTION",
       "symbol": "GOOGL"
     },
     "GS": {
@@ -449,22 +466,24 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 3.0
+          "score": 15.0
         }
       },
-      "confluenceScore": 69.0,
+      "confluenceScore": 73.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.5264,
+      "convictionScore": 0.4,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "sellShort",
       "hardVetoes": [
-        "News-sentiment alignment guard: 24h net sentiment (+0.069 > +0.020) opposes short entry.",
+        "News-sentiment alignment guard: 24h net sentiment (+0.086 > +0.020) opposes short entry.",
         "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
-        "blocking new entries before weekend."
+        "blocking new entries before weekend.",
+        "Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1467,
@@ -478,7 +497,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_gs_1467_20261204T171250Z",
+      "snapshotId": "snap_gs_1467_20261204T171807Z",
       "status": "NO_ACTION",
       "symbol": "GS"
     },
@@ -509,11 +528,18 @@
       },
       "confluenceScore": 84.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9393,
+      "convictionScore": 0.9644,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "sellShort",
-      "hardVetoes": [],
-      "hasHardVetoes": false,
+      "hardVetoes": [
+        "Instrument HOOD is in post-exit cooldown (3.4m < 60m",
+        "56.6m remaining).",
+        "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
+        "blocking new entries before weekend.",
+        "Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
+      ],
+      "hasHardVetoes": true,
       "instrumentId": 9272,
       "isFallbackSentiment": false,
       "parityChecks": {
@@ -525,8 +551,8 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_hood_9272_20261204T171304Z",
-      "status": "DECISION_EMITTED",
+      "snapshotId": "snap_hood_9272_20261204T171822Z",
+      "status": "NO_ACTION",
       "symbol": "HOOD"
     },
     "INTC": {
@@ -551,18 +577,19 @@
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 3.0
+          "score": 5.0
         }
       },
-      "confluenceScore": 69.0,
+      "confluenceScore": 71.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8505,
+      "convictionScore": 0.868,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "sellShort",
       "hardVetoes": [
-        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).",
         "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
-        "blocking new entries before weekend."
+        "blocking new entries before weekend.",
+        "Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1021,
@@ -576,11 +603,61 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_intc_1021_20261204T171251Z",
+      "snapshotId": "snap_intc_1021_20261204T171808Z",
       "status": "NO_ACTION",
       "symbol": "INTC"
     },
     "META": {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 12.0
+        }
+      },
+      "confluenceScore": 81.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.9366,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
+      "direction": "buy",
+      "hardVetoes": [
+        "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
+        "blocking new entries before weekend."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1003,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_meta_1003_20261204T171820Z",
+      "status": "NO_ACTION",
+      "symbol": "META"
+    },
+    "MRK": {
       "action": "open",
       "assessmentProvider": "llm",
       "confluenceBreakdown": {
@@ -607,62 +684,16 @@
       },
       "confluenceScore": 84.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9953,
+      "convictionScore": 1.0,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "buy",
       "hardVetoes": [
-        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'tech_software' (max=2).",
+        "Instrument MRK is in post-exit cooldown (3.5m < 60m",
+        "56.5m remaining).",
         "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
         "blocking new entries before weekend."
       ],
       "hasHardVetoes": true,
-      "instrumentId": 1003,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_meta_1003_20261204T171302Z",
-      "status": "NO_ACTION",
-      "symbol": "META"
-    },
-    "MRK": {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 12.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 15.0
-        }
-      },
-      "confluenceScore": 92.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 1.0,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "buy",
-      "hardVetoes": [],
-      "hasHardVetoes": false,
       "instrumentId": 1027,
       "isFallbackSentiment": false,
       "parityChecks": {
@@ -674,8 +705,8 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_mrk_1027_20261204T171258Z",
-      "status": "DECISION_EMITTED",
+      "snapshotId": "snap_mrk_1027_20261204T171817Z",
+      "status": "NO_ACTION",
       "symbol": "MRK"
     },
     "MS": {
@@ -725,7 +756,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_ms_1976_20261204T171251Z",
+      "snapshotId": "snap_ms_1976_20261204T171809Z",
       "status": "NO_ACTION",
       "symbol": "MS"
     },
@@ -761,7 +792,6 @@
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
-        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).",
         "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
         "blocking new entries before weekend."
       ],
@@ -777,7 +807,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_mu_1130_20261204T171248Z",
+      "snapshotId": "snap_mu_1130_20261204T171805Z",
       "status": "NO_ACTION",
       "symbol": "MU"
     },
@@ -808,13 +838,14 @@
       },
       "confluenceScore": 79.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9827,
+      "convictionScore": 0.9849,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "sellShort",
       "hardVetoes": [
-        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).",
         "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
-        "blocking new entries before weekend."
+        "blocking new entries before weekend.",
+        "Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1137,
@@ -828,7 +859,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_nvda_1137_20261204T171247Z",
+      "snapshotId": "snap_nvda_1137_20261204T171804Z",
       "status": "NO_ACTION",
       "symbol": "NVDA"
     },
@@ -859,7 +890,7 @@
       },
       "confluenceScore": 100.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9157,
+      "convictionScore": 0.9156,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T22:00:00+00:00 (4.7h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "sellShort",
       "hardVetoes": [],
@@ -875,7 +906,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_oil_17_20261204T171058Z",
+      "snapshotId": "snap_oil_17_20261204T171554Z",
       "status": "NO_ACTION",
       "symbol": "OIL"
     },
@@ -901,16 +932,23 @@
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 5.0
+          "score": 15.0
         }
       },
-      "confluenceScore": 74.0,
+      "confluenceScore": 84.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.997,
+      "convictionScore": 1.0,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "sellShort",
-      "hardVetoes": [],
-      "hasHardVetoes": false,
+      "hardVetoes": [
+        "Instrument ORCL is in post-exit cooldown (3.6m < 60m",
+        "56.4m remaining).",
+        "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
+        "blocking new entries before weekend.",
+        "Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
+      ],
+      "hasHardVetoes": true,
       "instrumentId": 1135,
       "isFallbackSentiment": false,
       "parityChecks": {
@@ -922,8 +960,8 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_orcl_1135_20261204T171248Z",
-      "status": "DECISION_EMITTED",
+      "snapshotId": "snap_orcl_1135_20261204T171806Z",
+      "status": "NO_ACTION",
       "symbol": "ORCL"
     },
     "PLTR": {
@@ -936,7 +974,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 27.18
+          "score": 26.67
         },
         "spreadEfficiency": {
           "max": 15.0,
@@ -951,17 +989,18 @@
           "score": 15.0
         }
       },
-      "confluenceScore": 76.18,
+      "confluenceScore": 75.67,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8118,
+      "convictionScore": 0.8135,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "sellShort",
       "hardVetoes": [
-        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'tech_software' (max=2).",
         "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
         "blocking new entries before weekend.",
-        "Short-entry 15m momentum guard: 15m trend is bullish and price (179.15) > EMA20 (178.71)",
-        "blocking short into intraday bounce."
+        "Short-entry 15m momentum guard: 15m trend is bullish and price (179.52) > EMA20 (178.79)",
+        "blocking short into intraday bounce.",
+        "Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
       ],
       "hasHardVetoes": true,
       "instrumentId": 7991,
@@ -975,7 +1014,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_pltr_7991_20261204T171252Z",
+      "snapshotId": "snap_pltr_7991_20261204T171811Z",
       "status": "NO_ACTION",
       "symbol": "PLTR"
     },
@@ -993,7 +1032,7 @@
         },
         "spreadEfficiency": {
           "max": 15.0,
-          "score": 20.0
+          "score": 0.0
         },
         "volatilityRvol": {
           "max": 15.0,
@@ -1004,14 +1043,14 @@
           "score": 5.0
         }
       },
-      "confluenceScore": 60.0,
+      "confluenceScore": 40.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.12,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
-        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).",
+        "eToro spread (0.162%) exceeds hard cap (0.15%).",
         "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
         "blocking new entries before weekend."
       ],
@@ -1027,7 +1066,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_qcom_1485_20261204T171259Z",
+      "snapshotId": "snap_qcom_1485_20261204T171818Z",
       "status": "NO_ACTION",
       "symbol": "QCOM"
     },
@@ -1041,7 +1080,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 22.44
+          "score": 21.6
         },
         "spreadEfficiency": {
           "max": 15.0,
@@ -1049,22 +1088,21 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 5.0
         }
       },
-      "confluenceScore": 66.44,
+      "confluenceScore": 57.6,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8357,
+      "convictionScore": 0.8335,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "buy",
       "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 67.2 >= 60.0 without directional tier-1 catalyst",
+        "Overbought momentum veto: RSI(14) is 71.5 >= 60.0 without directional tier-1 catalyst",
         "blocking new long entry at extended levels.",
-        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'tech_software' (max=2).",
         "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
         "blocking new entries before weekend."
       ],
@@ -1080,7 +1118,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_shop_4148_20261204T171254Z",
+      "snapshotId": "snap_shop_4148_20261204T171812Z",
       "status": "NO_ACTION",
       "symbol": "SHOP"
     },
@@ -1116,7 +1154,6 @@
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
-        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).",
         "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
         "blocking new entries before weekend."
       ],
@@ -1132,16 +1169,16 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_txn_1634_20261204T171256Z",
+      "snapshotId": "snap_txn_1634_20261204T171814Z",
       "status": "NO_ACTION",
       "symbol": "TXN"
     }
   },
   "executionMode": "auto_execute_all",
   "funnelMetrics": {
-    "actionableEntries": 6,
+    "actionableEntries": 2,
     "activeProtectiveActions": 0,
-    "confluenceEligible": 7,
+    "confluenceEligible": 9,
     "parityPassed": 22,
     "totalWatched": 22
   },
@@ -1185,7 +1222,7 @@
       },
       "confluenceScore": 100.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9157,
+      "convictionScore": 0.9156,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T22:00:00+00:00 (4.7h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "sellShort",
       "hardVetoes": [],
@@ -1201,7 +1238,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_oil_17_20261204T171058Z",
+      "snapshotId": "snap_oil_17_20261204T171554Z",
       "status": "NO_ACTION",
       "symbol": "OIL"
     },
@@ -1223,21 +1260,28 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 15.0
         }
       },
-      "confluenceScore": 92.0,
+      "confluenceScore": 84.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 1.0,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "buy",
-      "hardVetoes": [],
-      "hasHardVetoes": false,
-      "instrumentId": 1027,
+      "direction": "sellShort",
+      "hardVetoes": [
+        "Instrument ORCL is in post-exit cooldown (3.6m < 60m",
+        "56.4m remaining).",
+        "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
+        "blocking new entries before weekend.",
+        "Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1135,
       "isFallbackSentiment": false,
       "parityChecks": {
         "allPassed": true,
@@ -1248,9 +1292,9 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_mrk_1027_20261204T171258Z",
-      "status": "DECISION_EMITTED",
-      "symbol": "MRK"
+      "snapshotId": "snap_orcl_1135_20261204T171806Z",
+      "status": "NO_ACTION",
+      "symbol": "ORCL"
     },
     {
       "action": "open",
@@ -1295,7 +1339,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_arm_1365_20261204T171255Z",
+      "snapshotId": "snap_arm_1365_20261204T171813Z",
       "status": "NO_ACTION",
       "symbol": "ARM"
     },
@@ -1326,16 +1370,17 @@
       },
       "confluenceScore": 84.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9953,
+      "convictionScore": 1.0,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "buy",
       "hardVetoes": [
-        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'tech_software' (max=2).",
+        "Instrument MRK is in post-exit cooldown (3.5m < 60m",
+        "56.5m remaining).",
         "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
         "blocking new entries before weekend."
       ],
       "hasHardVetoes": true,
-      "instrumentId": 1003,
+      "instrumentId": 1027,
       "isFallbackSentiment": false,
       "parityChecks": {
         "allPassed": true,
@@ -1346,9 +1391,9 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_meta_1003_20261204T171302Z",
+      "snapshotId": "snap_mrk_1027_20261204T171817Z",
       "status": "NO_ACTION",
-      "symbol": "META"
+      "symbol": "MRK"
     },
     {
       "action": "open",
@@ -1377,11 +1422,18 @@
       },
       "confluenceScore": 84.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9393,
+      "convictionScore": 0.9644,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "sellShort",
-      "hardVetoes": [],
-      "hasHardVetoes": false,
+      "hardVetoes": [
+        "Instrument HOOD is in post-exit cooldown (3.4m < 60m",
+        "56.6m remaining).",
+        "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
+        "blocking new entries before weekend.",
+        "Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
+      ],
+      "hasHardVetoes": true,
       "instrumentId": 9272,
       "isFallbackSentiment": false,
       "parityChecks": {
@@ -1393,9 +1445,59 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_hood_9272_20261204T171304Z",
-      "status": "DECISION_EMITTED",
+      "snapshotId": "snap_hood_9272_20261204T171822Z",
+      "status": "NO_ACTION",
       "symbol": "HOOD"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 12.0
+        }
+      },
+      "confluenceScore": 81.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.9366,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
+      "direction": "buy",
+      "hardVetoes": [
+        "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
+        "blocking new entries before weekend."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1003,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_meta_1003_20261204T171820Z",
+      "status": "NO_ACTION",
+      "symbol": "META"
     },
     {
       "action": "open",
@@ -1424,13 +1526,14 @@
       },
       "confluenceScore": 79.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9827,
+      "convictionScore": 0.9849,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "sellShort",
       "hardVetoes": [
-        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).",
         "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
-        "blocking new entries before weekend."
+        "blocking new entries before weekend.",
+        "Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1137,
@@ -1444,7 +1547,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_nvda_1137_20261204T171247Z",
+      "snapshotId": "snap_nvda_1137_20261204T171804Z",
       "status": "NO_ACTION",
       "symbol": "NVDA"
     },
@@ -1458,7 +1561,61 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 27.18
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 10.0
+        }
+      },
+      "confluenceScore": 79.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.9701,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
+      "direction": "sellShort",
+      "hardVetoes": [
+        "Instrument AMD is in post-exit cooldown (3.5m < 60m",
+        "56.5m remaining).",
+        "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
+        "blocking new entries before weekend.",
+        "Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1832,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_amd_1832_20261204T171812Z",
+      "status": "NO_ACTION",
+      "symbol": "AMD"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 26.67
         },
         "spreadEfficiency": {
           "max": 15.0,
@@ -1473,17 +1630,18 @@
           "score": 15.0
         }
       },
-      "confluenceScore": 76.18,
+      "confluenceScore": 75.67,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8118,
+      "convictionScore": 0.8135,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "sellShort",
       "hardVetoes": [
-        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'tech_software' (max=2).",
         "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
         "blocking new entries before weekend.",
-        "Short-entry 15m momentum guard: 15m trend is bullish and price (179.15) > EMA20 (178.71)",
-        "blocking short into intraday bounce."
+        "Short-entry 15m momentum guard: 15m trend is bullish and price (179.52) > EMA20 (178.79)",
+        "blocking short into intraday bounce.",
+        "Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
       ],
       "hasHardVetoes": true,
       "instrumentId": 7991,
@@ -1497,106 +1655,12 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_pltr_7991_20261204T171252Z",
+      "snapshotId": "snap_pltr_7991_20261204T171811Z",
       "status": "NO_ACTION",
       "symbol": "PLTR"
     },
     {
       "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 5.0
-        }
-      },
-      "confluenceScore": 74.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.997,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "sellShort",
-      "hardVetoes": [],
-      "hasHardVetoes": false,
-      "instrumentId": 1135,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_orcl_1135_20261204T171248Z",
-      "status": "DECISION_EMITTED",
-      "symbol": "ORCL"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 3.0
-        }
-      },
-      "confluenceScore": 72.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.933,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "sellShort",
-      "hardVetoes": [],
-      "hasHardVetoes": false,
-      "instrumentId": 1832,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_amd_1832_20261204T171254Z",
-      "status": "DECISION_EMITTED",
-      "symbol": "AMD"
-    },
-    {
-      "action": "hold",
       "assessmentProvider": "llm",
       "confluenceBreakdown": {
         "momentum": {
@@ -1613,26 +1677,27 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 5.0
+          "score": 15.0
         }
       },
-      "confluenceScore": 71.0,
+      "confluenceScore": 73.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.12,
+      "convictionScore": 0.4,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "neutral",
+      "direction": "sellShort",
       "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15).",
-        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'tech_software' (max=2).",
+        "News-sentiment alignment guard: 24h net sentiment (+0.086 > +0.020) opposes short entry.",
         "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
-        "blocking new entries before weekend."
+        "blocking new entries before weekend.",
+        "Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
       ],
       "hasHardVetoes": true,
-      "instrumentId": 5506,
+      "instrumentId": 1467,
       "isFallbackSentiment": false,
       "parityChecks": {
         "allPassed": true,
@@ -1643,9 +1708,61 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_crwd_5506_20261204T171302Z",
+      "snapshotId": "snap_gs_1467_20261204T171807Z",
       "status": "NO_ACTION",
-      "symbol": "CRWD"
+      "symbol": "GS"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 5.0
+        }
+      },
+      "confluenceScore": 71.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.868,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
+      "direction": "sellShort",
+      "hardVetoes": [
+        "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
+        "blocking new entries before weekend.",
+        "Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1021,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_intc_1021_20261204T171808Z",
+      "status": "NO_ACTION",
+      "symbol": "INTC"
     },
     {
       "action": "open",
@@ -1678,219 +1795,10 @@
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "sellShort",
       "hardVetoes": [
-        "News-sentiment alignment guard: 24h net sentiment (+0.047 > +0.020) opposes short entry.",
-        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).",
         "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
         "blocking new entries before weekend.",
-        "Short-entry 15m momentum guard: 15m trend is bullish and price (1341.16) > EMA20 (1338.35)",
-        "blocking short into intraday bounce.",
-        "Equity trend-strength veto: ADX(14) 16.2 < 18.0 (choppy/range-bound market)."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 4244,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_asml_4244_20261204T171255Z",
-      "status": "NO_ACTION",
-      "symbol": "ASML"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 3.0
-        }
-      },
-      "confluenceScore": 69.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.8505,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "sellShort",
-      "hardVetoes": [
-        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).",
-        "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
-        "blocking new entries before weekend."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1021,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_intc_1021_20261204T171251Z",
-      "status": "NO_ACTION",
-      "symbol": "INTC"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 24.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 12.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 3.0
-        }
-      },
-      "confluenceScore": 69.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.5264,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "sellShort",
-      "hardVetoes": [
-        "News-sentiment alignment guard: 24h net sentiment (+0.069 > +0.020) opposes short entry.",
-        "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
-        "blocking new entries before weekend."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1467,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_gs_1467_20261204T171250Z",
-      "status": "NO_ACTION",
-      "symbol": "GS"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 22.44
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 12.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 5.0
-        }
-      },
-      "confluenceScore": 66.44,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.8357,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "buy",
-      "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 67.2 >= 60.0 without directional tier-1 catalyst",
-        "blocking new long entry at extended levels.",
-        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'tech_software' (max=2).",
-        "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
-        "blocking new entries before weekend."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 4148,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_shop_4148_20261204T171254Z",
-      "status": "NO_ACTION",
-      "symbol": "SHOP"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 24.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 10.0
-        }
-      },
-      "confluenceScore": 65.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.4,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "sellShort",
-      "hardVetoes": [
-        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'tech_software' (max=2).",
-        "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
-        "blocking new entries before weekend."
+        "Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1005,
@@ -1904,9 +1812,115 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_amzn_1005_20261204T171300Z",
+      "snapshotId": "snap_amzn_1005_20261204T171819Z",
       "status": "NO_ACTION",
       "symbol": "AMZN"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 15.48
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 15.0
+        }
+      },
+      "confluenceScore": 64.48,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.8604,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
+      "direction": "sellShort",
+      "hardVetoes": [
+        "News-sentiment alignment guard: 24h net sentiment (+0.092 > +0.020) opposes short entry.",
+        "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
+        "blocking new entries before weekend.",
+        "Short-entry 15m momentum guard: 15m trend is bullish and price (590.08) > EMA20 (586.40)",
+        "blocking short into intraday bounce.",
+        "Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1012,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_cat_1012_20261204T171806Z",
+      "status": "NO_ACTION",
+      "symbol": "CAT"
+    },
+    {
+      "action": "hold",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 24.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 5.0
+        }
+      },
+      "confluenceScore": 63.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.12,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
+      "direction": "neutral",
+      "hardVetoes": [
+        "Signal direction is neutral (no directional edge > 0.15).",
+        "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
+        "blocking new entries before weekend."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 5506,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_crwd_5506_20261204T171821Z",
+      "status": "NO_ACTION",
+      "symbol": "CRWD"
     },
     {
       "action": "hold",
@@ -1940,7 +1954,6 @@
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
-        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).",
         "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
         "blocking new entries before weekend."
       ],
@@ -1956,7 +1969,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_mu_1130_20261204T171248Z",
+      "snapshotId": "snap_mu_1130_20261204T171805Z",
       "status": "NO_ACTION",
       "symbol": "MU"
     },
@@ -2007,7 +2020,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_ms_1976_20261204T171251Z",
+      "snapshotId": "snap_ms_1976_20261204T171809Z",
       "status": "NO_ACTION",
       "symbol": "MS"
     },
@@ -2043,7 +2056,6 @@
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
-        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).",
         "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
         "blocking new entries before weekend."
       ],
@@ -2059,7 +2071,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_txn_1634_20261204T171256Z",
+      "snapshotId": "snap_txn_1634_20261204T171814Z",
       "status": "NO_ACTION",
       "symbol": "TXN"
     },
@@ -2110,7 +2122,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_cop_1510_20261204T171257Z",
+      "snapshotId": "snap_cop_1510_20261204T171815Z",
       "status": "NO_ACTION",
       "symbol": "COP"
     },
@@ -2145,7 +2157,11 @@
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "neutral",
       "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15)."
+        "Signal direction is neutral (no directional edge > 0.15).",
+        "Instrument GOOGL is in post-exit cooldown (3.4m < 60m",
+        "56.6m remaining).",
+        "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
+        "blocking new entries before weekend."
       ],
       "hasHardVetoes": true,
       "instrumentId": 6434,
@@ -2159,9 +2175,118 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_googl_6434_20261204T171258Z",
-      "status": "DECISION_EMITTED",
+      "snapshotId": "snap_googl_6434_20261204T171817Z",
+      "status": "NO_ACTION",
       "symbol": "GOOGL"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 21.6
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 5.0
+        }
+      },
+      "confluenceScore": 57.6,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.8335,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
+      "direction": "buy",
+      "hardVetoes": [
+        "Overbought momentum veto: RSI(14) is 71.5 >= 60.0 without directional tier-1 catalyst",
+        "blocking new long entry at extended levels.",
+        "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
+        "blocking new entries before weekend."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 4148,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_shop_4148_20261204T171812Z",
+      "status": "NO_ACTION",
+      "symbol": "SHOP"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 24.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 0.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 10.0
+        }
+      },
+      "confluenceScore": 45.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.4,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
+      "direction": "sellShort",
+      "hardVetoes": [
+        "eToro spread (0.164%) exceeds hard cap (0.15%).",
+        "News-sentiment alignment guard: 24h net sentiment (+0.047 > +0.020) opposes short entry.",
+        "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
+        "blocking new entries before weekend.",
+        "Short-entry 15m momentum guard: 15m trend is bullish and price (1341.94) > EMA20 (1338.60)",
+        "blocking short into intraday bounce.",
+        "Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short.",
+        "Equity trend-strength veto: ADX(14) 15.6 < 18.0 (choppy/range-bound market)."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 4244,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_asml_4244_20261204T171813Z",
+      "status": "NO_ACTION",
+      "symbol": "ASML"
     },
     {
       "action": "hold",
@@ -2177,7 +2302,7 @@
         },
         "spreadEfficiency": {
           "max": 15.0,
-          "score": 20.0
+          "score": 0.0
         },
         "volatilityRvol": {
           "max": 15.0,
@@ -2188,14 +2313,14 @@
           "score": 5.0
         }
       },
-      "confluenceScore": 60.0,
+      "confluenceScore": 40.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.12,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
-        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).",
+        "eToro spread (0.162%) exceeds hard cap (0.15%).",
         "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
         "blocking new entries before weekend."
       ],
@@ -2211,63 +2336,12 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_qcom_1485_20261204T171259Z",
+      "snapshotId": "snap_qcom_1485_20261204T171818Z",
       "status": "NO_ACTION",
       "symbol": "QCOM"
-    },
-    {
-      "action": "hold",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 11.31
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 5.0
-        }
-      },
-      "confluenceScore": 50.31,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.12,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-04T21:00:00+00:00 (3.7h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "neutral",
-      "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15).",
-        "Weekend switch active: inside Friday pre-weekend liquidation lookahead window (3.7h until market close <= 4.0h lookahead)",
-        "blocking new entries before weekend."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1012,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_cat_1012_20261204T171249Z",
-      "status": "NO_ACTION",
-      "symbol": "CAT"
     }
   ],
-  "snapshotId": "snap_oil_17_20261204T171058Z",
+  "snapshotId": "snap_oil_17_20261204T171554Z",
   "status": "NO_ACTION",
   "topCandidate": "OIL",
   "watchlist": [
