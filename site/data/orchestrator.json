@@ -15,20 +15,382 @@
     },
     "volatilityRvol": {
       "max": 15.0,
-      "score": 20.0
+      "score": 12.0
     },
     "windowAndHtf": {
       "max": 20.0,
       "score": 15.0
     }
   },
-  "confluenceScore": 97.0,
+  "confluenceScore": 89.0,
   "confluenceThreshold": 75.0,
-  "cycleTimestamp": "2026-12-08T20:46:54Z",
-  "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
+  "cycleTimestamp": "2026-12-08T20:58:48Z",
+  "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
   "dispatchChannel": "inline_prepare",
   "evaluations": {
     "AMD": {
+      "action": "hold",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 24.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 5.0
+        }
+      },
+      "confluenceScore": 60.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.12,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
+      "direction": "neutral",
+      "hardVetoes": [
+        "Signal direction is neutral (no directional edge > 0.15).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1832,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_amd_1832_20261208T205819Z",
+      "status": "NO_ACTION",
+      "symbol": "AMD"
+    },
+    "AMZN": {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 15.0
+        }
+      },
+      "confluenceScore": 81.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.9746,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
+      "direction": "buy",
+      "hardVetoes": [
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1005,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_amzn_1005_20261208T205825Z",
+      "status": "NO_ACTION",
+      "symbol": "AMZN"
+    },
+    "ARM": {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 12.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 5.0
+        }
+      },
+      "confluenceScore": 82.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.892,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
+      "direction": "sellShort",
+      "hardVetoes": [
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry.",
+        "Intraday market-breadth filter: 68% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1365,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_arm_1365_20261208T205820Z",
+      "status": "NO_ACTION",
+      "symbol": "ARM"
+    },
+    "ASML": {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 24.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 3.0
+        }
+      },
+      "confluenceScore": 58.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.4,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
+      "direction": "sellShort",
+      "hardVetoes": [
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry.",
+        "Intraday market-breadth filter: 68% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short.",
+        "Equity trend-strength veto: ADX(14) 13.3 < 18.0 (choppy/range-bound market)."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 4244,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_asml_4244_20261208T205819Z",
+      "status": "NO_ACTION",
+      "symbol": "ASML"
+    },
+    "CAT": {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 25.57
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 15.0
+        }
+      },
+      "confluenceScore": 71.57,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.8561,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
+      "direction": "sellShort",
+      "hardVetoes": [
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry.",
+        "Short-entry 15m momentum guard: 15m trend is bullish and price (562.77) > EMA20 (561.81)",
+        "blocking short into intraday bounce.",
+        "Intraday market-breadth filter: 68% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1012,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_cat_1012_20261208T205814Z",
+      "status": "NO_ACTION",
+      "symbol": "CAT"
+    },
+    "COP": {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 12.8
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 3.0
+        }
+      },
+      "confluenceScore": 46.8,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.4,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
+      "direction": "buy",
+      "hardVetoes": [
+        "Overbought momentum veto: RSI(14) is 63.9 >= 60.0 without directional tier-1 catalyst",
+        "blocking new long entry at extended levels.",
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1510,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_cop_1510_20261208T205821Z",
+      "status": "NO_ACTION",
+      "symbol": "COP"
+    },
+    "CRWD": {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 24.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 3.0
+        }
+      },
+      "confluenceScore": 58.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.7447,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
+      "direction": "buy",
+      "hardVetoes": [
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 5506,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_crwd_5506_20261208T205826Z",
+      "status": "NO_ACTION",
+      "symbol": "CRWD"
+    },
+    "GOOGL": {
       "action": "hold",
       "assessmentProvider": "llm",
       "confluenceBreakdown": {
@@ -56,371 +418,13 @@
       "confluenceScore": 68.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.12,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
-        "blocking new overnight equity entry."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1832,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_amd_1832_20261208T204626Z",
-      "status": "NO_ACTION",
-      "symbol": "AMD"
-    },
-    "AMZN": {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 15.0
-        }
-      },
-      "confluenceScore": 97.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.9749,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
-      "direction": "buy",
-      "hardVetoes": [
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
-        "blocking new overnight equity entry."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1005,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_amzn_1005_20261208T204632Z",
-      "status": "NO_ACTION",
-      "symbol": "AMZN"
-    },
-    "ARM": {
-      "action": "hold",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 24.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 5.0
-        }
-      },
-      "confluenceScore": 79.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.12,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
-      "direction": "neutral",
-      "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15).",
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
-        "blocking new overnight equity entry."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1365,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_arm_1365_20261208T204627Z",
-      "status": "NO_ACTION",
-      "symbol": "ARM"
-    },
-    "ASML": {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 24.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 3.0
-        }
-      },
-      "confluenceScore": 74.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.4,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
-      "direction": "sellShort",
-      "hardVetoes": [
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
-        "blocking new overnight equity entry.",
-        "Intraday market-breadth filter: 82% of watchlist is intraday bullish (>= 60%)",
-        "blocking new equity short.",
-        "Equity trend-strength veto: ADX(14) 12.9 < 18.0 (choppy/range-bound market)."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 4244,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_asml_4244_20261208T204627Z",
-      "status": "NO_ACTION",
-      "symbol": "ASML"
-    },
-    "CAT": {
-      "action": "hold",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 17.78
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 5.0
-        }
-      },
-      "confluenceScore": 69.78,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.12,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
-      "direction": "neutral",
-      "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15).",
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
-        "blocking new overnight equity entry."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1012,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_cat_1012_20261208T204620Z",
-      "status": "NO_ACTION",
-      "symbol": "CAT"
-    },
-    "COP": {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 12.8
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 12.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 3.0
-        }
-      },
-      "confluenceScore": 54.8,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.4,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
-      "direction": "buy",
-      "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 65.3 >= 60.0 without directional tier-1 catalyst",
-        "blocking new long entry at extended levels.",
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
-        "blocking new overnight equity entry."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1510,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_cop_1510_20261208T204628Z",
-      "status": "NO_ACTION",
-      "symbol": "COP"
-    },
-    "CRWD": {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 24.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 12.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 3.0
-        }
-      },
-      "confluenceScore": 66.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.744,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
-      "direction": "buy",
-      "hardVetoes": [
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
-        "blocking new overnight equity entry."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 5506,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_crwd_5506_20261208T204634Z",
-      "status": "NO_ACTION",
-      "symbol": "CRWD"
-    },
-    "GOOGL": {
-      "action": "hold",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 24.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 5.0
-        }
-      },
-      "confluenceScore": 76.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.12,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
-      "direction": "neutral",
-      "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15).",
-        "Instrument GOOGL is in post-exit cooldown (29.6m < 60m",
-        "30.4m remaining).",
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
+        "Instrument GOOGL is in post-exit cooldown (41.5m < 60m",
+        "18.5m remaining).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
         "blocking new overnight equity entry."
       ],
       "hasHardVetoes": true,
@@ -435,7 +439,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_googl_6434_20261208T204630Z",
+      "snapshotId": "snap_googl_6434_20261208T205823Z",
       "status": "NO_ACTION",
       "symbol": "GOOGL"
     },
@@ -457,24 +461,24 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 15.0
         }
       },
-      "confluenceScore": 89.0,
+      "confluenceScore": 81.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9237,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
+      "convictionScore": 0.9278,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
       "direction": "buy",
       "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 60.1 >= 60.0 without directional tier-1 catalyst",
+        "Overbought momentum veto: RSI(14) is 60.2 >= 60.0 without directional tier-1 catalyst",
         "blocking new long entry at extended levels.",
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
         "blocking new overnight equity entry.",
-        "Equity trend-strength veto: ADX(14) 14.9 < 18.0 (choppy/range-bound market)."
+        "Equity trend-strength veto: ADX(14) 14.5 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1467,
@@ -488,7 +492,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_gs_1467_20261208T204622Z",
+      "snapshotId": "snap_gs_1467_20261208T205815Z",
       "status": "NO_ACTION",
       "symbol": "GS"
     },
@@ -510,22 +514,22 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 3.0
         }
       },
-      "confluenceScore": 77.0,
+      "confluenceScore": 69.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9029,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
+      "convictionScore": 0.9101,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
       "direction": "buy",
       "hardVetoes": [
-        "Instrument HOOD is in post-exit cooldown (29.6m < 60m",
-        "30.4m remaining).",
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
+        "Instrument HOOD is in post-exit cooldown (41.5m < 60m",
+        "18.5m remaining).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
         "blocking new overnight equity entry."
       ],
       "hasHardVetoes": true,
@@ -540,7 +544,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_hood_9272_20261208T204635Z",
+      "snapshotId": "snap_hood_9272_20261208T205828Z",
       "status": "NO_ACTION",
       "symbol": "HOOD"
     },
@@ -562,22 +566,22 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 3.0
         }
       },
-      "confluenceScore": 77.0,
+      "confluenceScore": 69.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8404,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
+      "convictionScore": 0.813,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
       "direction": "sellShort",
       "hardVetoes": [
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
         "blocking new overnight equity entry.",
-        "Intraday market-breadth filter: 82% of watchlist is intraday bullish (>= 60%)",
+        "Intraday market-breadth filter: 68% of watchlist is intraday bullish (>= 60%)",
         "blocking new equity short."
       ],
       "hasHardVetoes": true,
@@ -592,7 +596,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_intc_1021_20261208T204623Z",
+      "snapshotId": "snap_intc_1021_20261208T205815Z",
       "status": "NO_ACTION",
       "symbol": "INTC"
     },
@@ -602,7 +606,7 @@
       "confluenceBreakdown": {
         "momentum": {
           "max": 15.0,
-          "score": 7.0
+          "score": 10.0
         },
         "regimeAndNews": {
           "max": 35.0,
@@ -614,24 +618,24 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 3.0
         }
       },
-      "confluenceScore": 77.0,
+      "confluenceScore": 72.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
       "direction": "neutral",
       "hardVetoes": [
-        "Instrument META is in post-exit cooldown (29.6m < 60m",
-        "30.4m remaining).",
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
+        "Instrument META is in post-exit cooldown (41.5m < 60m",
+        "18.5m remaining).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
         "blocking new overnight equity entry.",
-        "Equity trend-strength veto: ADX(14) 16.3 < 18.0 (choppy/range-bound market)."
+        "Equity trend-strength veto: ADX(14) 16.5 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1003,
@@ -645,7 +649,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_meta_1003_20261208T204633Z",
+      "snapshotId": "snap_meta_1003_20261208T205826Z",
       "status": "NO_ACTION",
       "symbol": "META"
     },
@@ -659,7 +663,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 16.2
+          "score": 11.11
         },
         "spreadEfficiency": {
           "max": 15.0,
@@ -667,22 +671,22 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 20.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 12.0
         }
       },
-      "confluenceScore": 78.2,
+      "confluenceScore": 57.11,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8634,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
+      "convictionScore": 0.7661,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
       "direction": "buy",
       "hardVetoes": [
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
         "blocking new overnight equity entry.",
-        "Equity trend-strength veto: ADX(14) 7.3 < 18.0 (choppy/range-bound market)."
+        "Equity trend-strength veto: ADX(14) 7.0 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1027,
@@ -696,7 +700,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_mrk_1027_20261208T204629Z",
+      "snapshotId": "snap_mrk_1027_20261208T205822Z",
       "status": "NO_ACTION",
       "symbol": "MRK"
     },
@@ -718,22 +722,22 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 20.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 3.0
         }
       },
-      "confluenceScore": 85.0,
+      "confluenceScore": 69.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8314,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
+      "convictionScore": 0.8345,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
       "direction": "buy",
       "hardVetoes": [
-        "Instrument MS is in post-exit cooldown (29.7m < 60m",
-        "30.3m remaining).",
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
+        "Instrument MS is in post-exit cooldown (41.6m < 60m",
+        "18.4m remaining).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
         "blocking new overnight equity entry."
       ],
       "hasHardVetoes": true,
@@ -748,7 +752,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_ms_1976_20261208T204623Z",
+      "snapshotId": "snap_ms_1976_20261208T205816Z",
       "status": "NO_ACTION",
       "symbol": "MS"
     },
@@ -770,20 +774,27 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 5.0
+          "score": 10.0
         }
       },
-      "confluenceScore": 82.0,
+      "confluenceScore": 79.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9102,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
+      "convictionScore": 0.9143,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
       "direction": "sellShort",
-      "hardVetoes": [],
-      "hasHardVetoes": false,
+      "hardVetoes": [
+        "Instrument MU is in post-exit cooldown (11.8m < 150m",
+        "138.2m remaining).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry.",
+        "Intraday market-breadth filter: 68% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
+      ],
+      "hasHardVetoes": true,
       "instrumentId": 1130,
       "isFallbackSentiment": false,
       "parityChecks": {
@@ -795,8 +806,8 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_mu_1130_20261208T204620Z",
-      "status": "DECISION_EMITTED",
+      "snapshotId": "snap_mu_1130_20261208T205400Z",
+      "status": "NO_ACTION",
       "symbol": "MU"
     },
     "NVDA": {
@@ -817,22 +828,22 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 15.0
         }
       },
-      "confluenceScore": 92.0,
+      "confluenceScore": 84.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 1.0,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
       "direction": "sellShort",
       "hardVetoes": [
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
         "blocking new overnight equity entry.",
-        "Intraday market-breadth filter: 82% of watchlist is intraday bullish (>= 60%)",
+        "Intraday market-breadth filter: 68% of watchlist is intraday bullish (>= 60%)",
         "blocking new equity short."
       ],
       "hasHardVetoes": true,
@@ -847,7 +858,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_nvda_1137_20261208T204619Z",
+      "snapshotId": "snap_nvda_1137_20261208T205240Z",
       "status": "NO_ACTION",
       "symbol": "NVDA"
     },
@@ -896,7 +907,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_oil_17_20261208T204429Z",
+      "snapshotId": "snap_oil_17_20261208T205103Z",
       "status": "NO_ACTION",
       "symbol": "OIL"
     },
@@ -918,21 +929,21 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 20.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 5.0
         }
       },
-      "confluenceScore": 79.0,
+      "confluenceScore": 63.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.12,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
         "blocking new overnight equity entry."
       ],
       "hasHardVetoes": true,
@@ -947,7 +958,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_orcl_1135_20261208T204620Z",
+      "snapshotId": "snap_orcl_1135_20261208T205559Z",
       "status": "NO_ACTION",
       "symbol": "ORCL"
     },
@@ -969,22 +980,22 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 3.0
         }
       },
-      "confluenceScore": 80.0,
+      "confluenceScore": 72.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.916,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
+      "convictionScore": 0.9133,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
       "direction": "buy",
       "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 67.6 >= 60.0 without directional tier-1 catalyst",
+        "Overbought momentum veto: RSI(14) is 66.8 >= 60.0 without directional tier-1 catalyst",
         "blocking new long entry at extended levels.",
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
         "blocking new overnight equity entry."
       ],
       "hasHardVetoes": true,
@@ -999,7 +1010,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_pltr_7991_20261208T204625Z",
+      "snapshotId": "snap_pltr_7991_20261208T205817Z",
       "status": "NO_ACTION",
       "symbol": "PLTR"
     },
@@ -1021,22 +1032,22 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 20.0
+          "score": 12.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 15.0
         }
       },
-      "confluenceScore": 97.0,
+      "confluenceScore": 89.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9523,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
+      "convictionScore": 0.8694,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
       "direction": "buy",
       "hardVetoes": [
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
         "blocking new overnight equity entry.",
-        "Equity trend-strength veto: ADX(14) 11.9 < 18.0 (choppy/range-bound market)."
+        "Equity trend-strength veto: ADX(14) 12.6 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1485,
@@ -1050,7 +1061,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_qcom_1485_20261208T204631Z",
+      "snapshotId": "snap_qcom_1485_20261208T205824Z",
       "status": "NO_ACTION",
       "symbol": "QCOM"
     },
@@ -1072,22 +1083,22 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 20.0
+          "score": 12.0
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 15.0
+          "score": 12.0
         }
       },
-      "confluenceScore": 97.0,
+      "confluenceScore": 86.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9425,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
+      "convictionScore": 0.9235,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
       "direction": "buy",
       "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 61.8 >= 60.0 without directional tier-1 catalyst",
+        "Overbought momentum veto: RSI(14) is 63.3 >= 60.0 without directional tier-1 catalyst",
         "blocking new long entry at extended levels.",
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
         "blocking new overnight equity entry."
       ],
       "hasHardVetoes": true,
@@ -1102,7 +1113,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_shop_4148_20261208T204626Z",
+      "snapshotId": "snap_shop_4148_20261208T205818Z",
       "status": "NO_ACTION",
       "symbol": "SHOP"
     },
@@ -1124,22 +1135,22 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 20.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 12.0
         }
       },
-      "confluenceScore": 94.0,
+      "confluenceScore": 78.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8335,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
+      "convictionScore": 0.8337,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
       "direction": "buy",
       "hardVetoes": [
-        "Instrument TXN is in post-exit cooldown (29.6m < 150m",
-        "120.4m remaining).",
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
+        "Instrument TXN is in post-exit cooldown (41.5m < 150m",
+        "108.5m remaining).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
         "blocking new overnight equity entry."
       ],
       "hasHardVetoes": true,
@@ -1154,21 +1165,21 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_txn_1634_20261208T204628Z",
+      "snapshotId": "snap_txn_1634_20261208T205820Z",
       "status": "NO_ACTION",
       "symbol": "TXN"
     }
   },
   "executionMode": "auto_execute_all",
   "funnelMetrics": {
-    "actionableEntries": 1,
+    "actionableEntries": 0,
     "activeProtectiveActions": 0,
-    "confluenceEligible": 17,
+    "confluenceEligible": 9,
     "parityPassed": 22,
     "totalWatched": 22
   },
-  "instrument": "AMZN",
-  "instrumentId": 1005,
+  "instrument": "QCOM",
+  "instrumentId": 1485,
   "orchestratorEnabled": true,
   "parityChecks": {
     "allPassed": true,
@@ -1198,72 +1209,22 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 20.0
+          "score": 12.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 15.0
         }
       },
-      "confluenceScore": 97.0,
+      "confluenceScore": 89.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9749,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
+      "convictionScore": 0.8694,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
       "direction": "buy",
       "hardVetoes": [
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
-        "blocking new overnight equity entry."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1005,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_amzn_1005_20261208T204632Z",
-      "status": "NO_ACTION",
-      "symbol": "AMZN"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 15.0
-        }
-      },
-      "confluenceScore": 97.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.9523,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
-      "direction": "buy",
-      "hardVetoes": [
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
         "blocking new overnight equity entry.",
-        "Equity trend-strength veto: ADX(14) 11.9 < 18.0 (choppy/range-bound market)."
+        "Equity trend-strength veto: ADX(14) 12.6 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1485,
@@ -1277,7 +1238,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_qcom_1485_20261208T204631Z",
+      "snapshotId": "snap_qcom_1485_20261208T205824Z",
       "status": "NO_ACTION",
       "symbol": "QCOM"
     },
@@ -1299,22 +1260,22 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 20.0
+          "score": 12.0
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 15.0
+          "score": 12.0
         }
       },
-      "confluenceScore": 97.0,
+      "confluenceScore": 86.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9425,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
+      "convictionScore": 0.9235,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
       "direction": "buy",
       "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 61.8 >= 60.0 without directional tier-1 catalyst",
+        "Overbought momentum veto: RSI(14) is 63.3 >= 60.0 without directional tier-1 catalyst",
         "blocking new long entry at extended levels.",
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
         "blocking new overnight equity entry."
       ],
       "hasHardVetoes": true,
@@ -1329,61 +1290,9 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_shop_4148_20261208T204626Z",
+      "snapshotId": "snap_shop_4148_20261208T205818Z",
       "status": "NO_ACTION",
       "symbol": "SHOP"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 12.0
-        }
-      },
-      "confluenceScore": 94.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.8335,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
-      "direction": "buy",
-      "hardVetoes": [
-        "Instrument TXN is in post-exit cooldown (29.6m < 150m",
-        "120.4m remaining).",
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
-        "blocking new overnight equity entry."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1634,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_txn_1634_20261208T204628Z",
-      "status": "NO_ACTION",
-      "symbol": "TXN"
     },
     {
       "action": "open",
@@ -1403,22 +1312,22 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 15.0
         }
       },
-      "confluenceScore": 92.0,
+      "confluenceScore": 84.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 1.0,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
       "direction": "sellShort",
       "hardVetoes": [
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
         "blocking new overnight equity entry.",
-        "Intraday market-breadth filter: 82% of watchlist is intraday bullish (>= 60%)",
+        "Intraday market-breadth filter: 68% of watchlist is intraday bullish (>= 60%)",
         "blocking new equity short."
       ],
       "hasHardVetoes": true,
@@ -1433,114 +1342,9 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_nvda_1137_20261208T204619Z",
+      "snapshotId": "snap_nvda_1137_20261208T205240Z",
       "status": "NO_ACTION",
       "symbol": "NVDA"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 12.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 15.0
-        }
-      },
-      "confluenceScore": 89.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.9237,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
-      "direction": "buy",
-      "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 60.1 >= 60.0 without directional tier-1 catalyst",
-        "blocking new long entry at extended levels.",
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
-        "blocking new overnight equity entry.",
-        "Equity trend-strength veto: ADX(14) 14.9 < 18.0 (choppy/range-bound market)."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1467,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_gs_1467_20261208T204622Z",
-      "status": "NO_ACTION",
-      "symbol": "GS"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 3.0
-        }
-      },
-      "confluenceScore": 85.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.8314,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
-      "direction": "buy",
-      "hardVetoes": [
-        "Instrument MS is in post-exit cooldown (29.7m < 60m",
-        "30.3m remaining).",
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
-        "blocking new overnight equity entry."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1976,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_ms_1976_20261208T204623Z",
-      "status": "NO_ACTION",
-      "symbol": "MS"
     },
     {
       "action": "open",
@@ -1569,163 +1373,14 @@
       },
       "confluenceScore": 82.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9102,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
+      "convictionScore": 0.892,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
       "direction": "sellShort",
-      "hardVetoes": [],
-      "hasHardVetoes": false,
-      "instrumentId": 1130,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_mu_1130_20261208T204620Z",
-      "status": "DECISION_EMITTED",
-      "symbol": "MU"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 12.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 3.0
-        }
-      },
-      "confluenceScore": 80.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.916,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
-      "direction": "buy",
       "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 67.6 >= 60.0 without directional tier-1 catalyst",
-        "blocking new long entry at extended levels.",
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
-        "blocking new overnight equity entry."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 7991,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_pltr_7991_20261208T204625Z",
-      "status": "NO_ACTION",
-      "symbol": "PLTR"
-    },
-    {
-      "action": "hold",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 24.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 5.0
-        }
-      },
-      "confluenceScore": 79.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.12,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
-      "direction": "neutral",
-      "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15).",
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
-        "blocking new overnight equity entry."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1135,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_orcl_1135_20261208T204620Z",
-      "status": "NO_ACTION",
-      "symbol": "ORCL"
-    },
-    {
-      "action": "hold",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 24.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 5.0
-        }
-      },
-      "confluenceScore": 79.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.12,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
-      "direction": "neutral",
-      "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15).",
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
-        "blocking new overnight equity entry."
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry.",
+        "Intraday market-breadth filter: 68% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1365,
@@ -1739,9 +1394,112 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_arm_1365_20261208T204627Z",
+      "snapshotId": "snap_arm_1365_20261208T205820Z",
       "status": "NO_ACTION",
       "symbol": "ARM"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 15.0
+        }
+      },
+      "confluenceScore": 81.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.9746,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
+      "direction": "buy",
+      "hardVetoes": [
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1005,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_amzn_1005_20261208T205825Z",
+      "status": "NO_ACTION",
+      "symbol": "AMZN"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 15.0
+        }
+      },
+      "confluenceScore": 81.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.9278,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
+      "direction": "buy",
+      "hardVetoes": [
+        "Overbought momentum veto: RSI(14) is 60.2 >= 60.0 without directional tier-1 catalyst",
+        "blocking new long entry at extended levels.",
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry.",
+        "Equity trend-strength veto: ADX(14) 14.5 < 18.0 (choppy/range-bound market)."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1467,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_gs_1467_20261208T205815Z",
+      "status": "NO_ACTION",
+      "symbol": "GS"
     },
     {
       "action": "open",
@@ -1753,57 +1511,6 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 16.2
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 12.0
-        }
-      },
-      "confluenceScore": 78.2,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.8634,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
-      "direction": "buy",
-      "hardVetoes": [
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
-        "blocking new overnight equity entry.",
-        "Equity trend-strength veto: ADX(14) 7.3 < 18.0 (choppy/range-bound market)."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1027,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_mrk_1027_20261208T204629Z",
-      "status": "NO_ACTION",
-      "symbol": "MRK"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
           "score": 35.0
         },
         "spreadEfficiency": {
@@ -1812,78 +1519,28 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 3.0
+          "score": 10.0
         }
       },
-      "confluenceScore": 77.0,
+      "confluenceScore": 79.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9029,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
-      "direction": "buy",
-      "hardVetoes": [
-        "Instrument HOOD is in post-exit cooldown (29.6m < 60m",
-        "30.4m remaining).",
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
-        "blocking new overnight equity entry."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 9272,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_hood_9272_20261208T204635Z",
-      "status": "NO_ACTION",
-      "symbol": "HOOD"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 12.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 3.0
-        }
-      },
-      "confluenceScore": 77.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.8404,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
+      "convictionScore": 0.9143,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
       "direction": "sellShort",
       "hardVetoes": [
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
+        "Instrument MU is in post-exit cooldown (11.8m < 150m",
+        "138.2m remaining).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
         "blocking new overnight equity entry.",
-        "Intraday market-breadth filter: 82% of watchlist is intraday bullish (>= 60%)",
+        "Intraday market-breadth filter: 68% of watchlist is intraday bullish (>= 60%)",
         "blocking new equity short."
       ],
       "hasHardVetoes": true,
-      "instrumentId": 1021,
+      "instrumentId": 1130,
       "isFallbackSentiment": false,
       "parityChecks": {
         "allPassed": true,
@@ -1894,12 +1551,12 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_intc_1021_20261208T204623Z",
+      "snapshotId": "snap_mu_1130_20261208T205400Z",
       "status": "NO_ACTION",
-      "symbol": "INTC"
+      "symbol": "MU"
     },
     {
-      "action": "hold",
+      "action": "open",
       "assessmentProvider": "llm",
       "confluenceBreakdown": {
         "momentum": {
@@ -1916,27 +1573,26 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 3.0
+          "score": 12.0
         }
       },
-      "confluenceScore": 77.0,
+      "confluenceScore": 78.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.0,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
-      "direction": "neutral",
+      "convictionScore": 0.8337,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
+      "direction": "buy",
       "hardVetoes": [
-        "Instrument META is in post-exit cooldown (29.6m < 60m",
-        "30.4m remaining).",
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
-        "blocking new overnight equity entry.",
-        "Equity trend-strength veto: ADX(14) 16.3 < 18.0 (choppy/range-bound market)."
+        "Instrument TXN is in post-exit cooldown (41.5m < 150m",
+        "108.5m remaining).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry."
       ],
       "hasHardVetoes": true,
-      "instrumentId": 1003,
+      "instrumentId": 1634,
       "isFallbackSentiment": false,
       "parityChecks": {
         "allPassed": true,
@@ -1947,9 +1603,9 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_meta_1003_20261208T204633Z",
+      "snapshotId": "snap_txn_1634_20261208T205820Z",
       "status": "NO_ACTION",
-      "symbol": "META"
+      "symbol": "TXN"
     },
     {
       "action": "hold",
@@ -1996,21 +1652,21 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_oil_17_20261208T204429Z",
+      "snapshotId": "snap_oil_17_20261208T205103Z",
       "status": "NO_ACTION",
       "symbol": "OIL"
     },
     {
-      "action": "hold",
+      "action": "open",
       "assessmentProvider": "llm",
       "confluenceBreakdown": {
         "momentum": {
           "max": 15.0,
-          "score": 7.0
+          "score": 10.0
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 24.0
+          "score": 35.0
         },
         "spreadEfficiency": {
           "max": 15.0,
@@ -2018,27 +1674,26 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 20.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 5.0
+          "score": 3.0
         }
       },
-      "confluenceScore": 76.0,
+      "confluenceScore": 72.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.12,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
-      "direction": "neutral",
+      "convictionScore": 0.9133,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
+      "direction": "buy",
       "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15).",
-        "Instrument GOOGL is in post-exit cooldown (29.6m < 60m",
-        "30.4m remaining).",
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
+        "Overbought momentum veto: RSI(14) is 66.8 >= 60.0 without directional tier-1 catalyst",
+        "blocking new long entry at extended levels.",
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
         "blocking new overnight equity entry."
       ],
       "hasHardVetoes": true,
-      "instrumentId": 6434,
+      "instrumentId": 7991,
       "isFallbackSentiment": false,
       "parityChecks": {
         "allPassed": true,
@@ -2049,9 +1704,62 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_googl_6434_20261208T204630Z",
+      "snapshotId": "snap_pltr_7991_20261208T205817Z",
       "status": "NO_ACTION",
-      "symbol": "GOOGL"
+      "symbol": "PLTR"
+    },
+    {
+      "action": "hold",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 3.0
+        }
+      },
+      "confluenceScore": 72.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.0,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
+      "direction": "neutral",
+      "hardVetoes": [
+        "Instrument META is in post-exit cooldown (41.5m < 60m",
+        "18.5m remaining).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry.",
+        "Equity trend-strength veto: ADX(14) 16.5 < 18.0 (choppy/range-bound market)."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1003,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_meta_1003_20261208T205826Z",
+      "status": "NO_ACTION",
+      "symbol": "META"
     },
     {
       "action": "open",
@@ -2063,7 +1771,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 24.0
+          "score": 25.57
         },
         "spreadEfficiency": {
           "max": 15.0,
@@ -2071,75 +1779,25 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 20.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 3.0
+          "score": 15.0
         }
       },
-      "confluenceScore": 74.0,
+      "confluenceScore": 71.57,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.4,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
+      "convictionScore": 0.8561,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
       "direction": "sellShort",
       "hardVetoes": [
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
         "blocking new overnight equity entry.",
-        "Intraday market-breadth filter: 82% of watchlist is intraday bullish (>= 60%)",
-        "blocking new equity short.",
-        "Equity trend-strength veto: ADX(14) 12.9 < 18.0 (choppy/range-bound market)."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 4244,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_asml_4244_20261208T204627Z",
-      "status": "NO_ACTION",
-      "symbol": "ASML"
-    },
-    {
-      "action": "hold",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 17.78
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 5.0
-        }
-      },
-      "confluenceScore": 69.78,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.12,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
-      "direction": "neutral",
-      "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15).",
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
-        "blocking new overnight equity entry."
+        "Short-entry 15m momentum guard: 15m trend is bullish and price (562.77) > EMA20 (561.81)",
+        "blocking short into intraday bounce.",
+        "Intraday market-breadth filter: 68% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1012,
@@ -2153,9 +1811,165 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_cat_1012_20261208T204620Z",
+      "snapshotId": "snap_cat_1012_20261208T205814Z",
       "status": "NO_ACTION",
       "symbol": "CAT"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 3.0
+        }
+      },
+      "confluenceScore": 69.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.9101,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
+      "direction": "buy",
+      "hardVetoes": [
+        "Instrument HOOD is in post-exit cooldown (41.5m < 60m",
+        "18.5m remaining).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 9272,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_hood_9272_20261208T205828Z",
+      "status": "NO_ACTION",
+      "symbol": "HOOD"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 3.0
+        }
+      },
+      "confluenceScore": 69.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.8345,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
+      "direction": "buy",
+      "hardVetoes": [
+        "Instrument MS is in post-exit cooldown (41.6m < 60m",
+        "18.4m remaining).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1976,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_ms_1976_20261208T205816Z",
+      "status": "NO_ACTION",
+      "symbol": "MS"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 3.0
+        }
+      },
+      "confluenceScore": 69.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.813,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
+      "direction": "sellShort",
+      "hardVetoes": [
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry.",
+        "Intraday market-breadth filter: 68% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1021,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_intc_1021_20261208T205815Z",
+      "status": "NO_ACTION",
+      "symbol": "INTC"
     },
     {
       "action": "hold",
@@ -2185,11 +1999,115 @@
       "confluenceScore": 68.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.12,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
+        "Instrument GOOGL is in post-exit cooldown (41.5m < 60m",
+        "18.5m remaining).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 6434,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_googl_6434_20261208T205823Z",
+      "status": "NO_ACTION",
+      "symbol": "GOOGL"
+    },
+    {
+      "action": "hold",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 24.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 5.0
+        }
+      },
+      "confluenceScore": 63.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.12,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
+      "direction": "neutral",
+      "hardVetoes": [
+        "Signal direction is neutral (no directional edge > 0.15).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1135,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_orcl_1135_20261208T205559Z",
+      "status": "NO_ACTION",
+      "symbol": "ORCL"
+    },
+    {
+      "action": "hold",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 24.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 5.0
+        }
+      },
+      "confluenceScore": 60.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.12,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
+      "direction": "neutral",
+      "hardVetoes": [
+        "Signal direction is neutral (no directional edge > 0.15).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
         "blocking new overnight equity entry."
       ],
       "hasHardVetoes": true,
@@ -2204,7 +2122,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_amd_1832_20261208T204626Z",
+      "snapshotId": "snap_amd_1832_20261208T205819Z",
       "status": "NO_ACTION",
       "symbol": "AMD"
     },
@@ -2226,20 +2144,20 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 3.0
         }
       },
-      "confluenceScore": 66.0,
+      "confluenceScore": 58.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.744,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
+      "convictionScore": 0.7447,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
       "direction": "buy",
       "hardVetoes": [
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
         "blocking new overnight equity entry."
       ],
       "hasHardVetoes": true,
@@ -2254,9 +2172,113 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_crwd_5506_20261208T204634Z",
+      "snapshotId": "snap_crwd_5506_20261208T205826Z",
       "status": "NO_ACTION",
       "symbol": "CRWD"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 24.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 3.0
+        }
+      },
+      "confluenceScore": 58.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.4,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
+      "direction": "sellShort",
+      "hardVetoes": [
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry.",
+        "Intraday market-breadth filter: 68% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short.",
+        "Equity trend-strength veto: ADX(14) 13.3 < 18.0 (choppy/range-bound market)."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 4244,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_asml_4244_20261208T205819Z",
+      "status": "NO_ACTION",
+      "symbol": "ASML"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 11.11
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 12.0
+        }
+      },
+      "confluenceScore": 57.11,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.7661,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
+      "direction": "buy",
+      "hardVetoes": [
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry.",
+        "Equity trend-strength veto: ADX(14) 7.0 < 18.0 (choppy/range-bound market)."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1027,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_mrk_1027_20261208T205822Z",
+      "status": "NO_ACTION",
+      "symbol": "MRK"
     },
     {
       "action": "open",
@@ -2276,22 +2298,22 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 3.0
         }
       },
-      "confluenceScore": 54.8,
+      "confluenceScore": 46.8,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.4,
-      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (13m remaining, lookahead=45m, mandatory=15m).",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-08T21:00:00+00:00 (1m remaining, lookahead=45m, mandatory=15m).",
       "direction": "buy",
       "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 65.3 >= 60.0 without directional tier-1 catalyst",
+        "Overbought momentum veto: RSI(14) is 63.9 >= 60.0 without directional tier-1 catalyst",
         "blocking new long entry at extended levels.",
-        "Daily equity EOD switch active: inside pre-close lookahead window (13m until 16:00 ET close <= 45m)",
+        "Daily equity EOD switch active: inside pre-close lookahead window (1m until 16:00 ET close <= 45m)",
         "blocking new overnight equity entry."
       ],
       "hasHardVetoes": true,
@@ -2306,14 +2328,14 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_cop_1510_20261208T204628Z",
+      "snapshotId": "snap_cop_1510_20261208T205821Z",
       "status": "NO_ACTION",
       "symbol": "COP"
     }
   ],
-  "snapshotId": "snap_amzn_1005_20261208T204632Z",
+  "snapshotId": "snap_qcom_1485_20261208T205824Z",
   "status": "NO_ACTION",
-  "topCandidate": "AMZN",
+  "topCandidate": "QCOM",
   "watchlist": [
     "OIL",
     "NVDA",
