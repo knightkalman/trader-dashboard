@@ -24,12 +24,12 @@
   },
   "confluenceScore": 100.0,
   "confluenceThreshold": 75.0,
-  "cycleTimestamp": "2026-12-11T14:52:19Z",
+  "cycleTimestamp": "2026-12-11T14:56:48Z",
   "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
   "dispatchChannel": "inline_prepare",
   "evaluations": {
     "AMD": {
-      "action": "open",
+      "action": "hold",
       "assessmentProvider": "llm",
       "confluenceBreakdown": {
         "momentum": {
@@ -38,7 +38,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 35.0
+          "score": 24.0
         },
         "spreadEfficiency": {
           "max": 15.0,
@@ -50,16 +50,18 @@
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 15.0
+          "score": 5.0
         }
       },
-      "confluenceScore": 100.0,
+      "confluenceScore": 79.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9979,
+      "convictionScore": 0.12,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "sellShort",
-      "hardVetoes": [],
-      "hasHardVetoes": false,
+      "direction": "neutral",
+      "hardVetoes": [
+        "Signal direction is neutral (no directional edge > 0.15)."
+      ],
+      "hasHardVetoes": true,
       "instrumentId": 1832,
       "isFallbackSentiment": false,
       "parityChecks": {
@@ -71,8 +73,8 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_amd_1832_20261211T145035Z",
-      "status": "DECISION_EMITTED",
+      "snapshotId": "snap_amd_1832_20261211T145619Z",
+      "status": "NO_ACTION",
       "symbol": "AMD"
     },
     "AMZN": {
@@ -102,12 +104,12 @@
       },
       "confluenceScore": 100.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8209,
+      "convictionScore": 0.8111,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "buy",
       "hardVetoes": [
-        "Macro-bearish long gating: RSI(14) 68.5 >= 60.0 while 86% of watchlist is 4h-bearish.",
-        "VIX backwardation long gating: VIX/VIX3M=1.01 > 1.0 with RSI(14) 68.5 >= 55.0."
+        "Macro-bearish long gating: RSI(14) 66.9 >= 60.0 while 82% of watchlist is 4h-bearish.",
+        "VIX backwardation long gating: VIX/VIX3M=1.01 > 1.0 with RSI(14) 66.9 >= 55.0."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1005,
@@ -121,7 +123,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_amzn_1005_20261211T145040Z",
+      "snapshotId": "snap_amzn_1005_20261211T145625Z",
       "status": "NO_ACTION",
       "symbol": "AMZN"
     },
@@ -135,7 +137,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 24.0
+          "score": 35.0
         },
         "spreadEfficiency": {
           "max": 15.0,
@@ -147,16 +149,23 @@
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 3.0
+          "score": 15.0
         }
       },
-      "confluenceScore": 54.0,
+      "confluenceScore": 77.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.5109,
+      "convictionScore": 0.8609,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "sellShort",
+      "direction": "buy",
       "hardVetoes": [
-        "eToro spread (0.272%) exceeds hard cap (0.15%)."
+        "eToro spread (0.162%) exceeds hard cap (0.15%).",
+        "Overbought momentum veto: RSI(14) is 62.9 >= 60.0 without directional tier-1 catalyst",
+        "blocking new long entry at extended levels.",
+        "News-sentiment alignment guard: 24h net sentiment (-0.023 < -0.020) opposes long entry.",
+        "Pullback proximity guard: ARM extended 1.01x ATR beyond EMA20 on high RVOL (3.00x, ADX=29.3)",
+        "wait for pullback <= 1.00x ATR.",
+        "Macro-bearish long gating: RSI(14) 62.9 >= 60.0 while 82% of watchlist is 4h-bearish.",
+        "VIX backwardation long gating: VIX/VIX3M=1.01 > 1.0 with RSI(14) 62.9 >= 55.0."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1365,
@@ -170,7 +179,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_arm_1365_20261211T145036Z",
+      "snapshotId": "snap_arm_1365_20261211T145620Z",
       "status": "NO_ACTION",
       "symbol": "ARM"
     },
@@ -219,7 +228,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_asml_4244_20261211T145036Z",
+      "snapshotId": "snap_asml_4244_20261211T145620Z",
       "status": "NO_ACTION",
       "symbol": "ASML"
     },
@@ -255,7 +264,7 @@
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
-        "eToro spread (0.179%) exceeds hard cap (0.15%)."
+        "eToro spread (0.158%) exceeds hard cap (0.15%)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1012,
@@ -269,7 +278,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_cat_1012_20261211T145029Z",
+      "snapshotId": "snap_cat_1012_20261211T145613Z",
       "status": "NO_ACTION",
       "symbol": "CAT"
     },
@@ -318,7 +327,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_cop_1510_20261211T145037Z",
+      "snapshotId": "snap_cop_1510_20261211T145622Z",
       "status": "NO_ACTION",
       "symbol": "COP"
     },
@@ -336,7 +345,7 @@
         },
         "spreadEfficiency": {
           "max": 15.0,
-          "score": 20.0
+          "score": 0.0
         },
         "volatilityRvol": {
           "max": 15.0,
@@ -344,17 +353,17 @@
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 3.0
+          "score": 15.0
         }
       },
-      "confluenceScore": 74.0,
+      "confluenceScore": 66.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.5498,
+      "convictionScore": 0.7448,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "sellShort",
+      "direction": "buy",
       "hardVetoes": [
-        "Pullback proximity guard: CRWD extended 1.07x ATR beyond EMA20 on high RVOL (3.00x, ADX=30.2)",
-        "wait for pullback <= 1.00x ATR."
+        "eToro spread (0.178%) exceeds hard cap (0.15%).",
+        "News-sentiment alignment guard: 24h net sentiment (-0.042 < -0.020) opposes long entry."
       ],
       "hasHardVetoes": true,
       "instrumentId": 5506,
@@ -368,7 +377,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_crwd_5506_20261211T145041Z",
+      "snapshotId": "snap_crwd_5506_20261211T145626Z",
       "status": "NO_ACTION",
       "symbol": "CRWD"
     },
@@ -378,7 +387,7 @@
       "confluenceBreakdown": {
         "momentum": {
           "max": 15.0,
-          "score": 10.0
+          "score": 7.0
         },
         "regimeAndNews": {
           "max": 35.0,
@@ -397,13 +406,18 @@
           "score": 15.0
         }
       },
-      "confluenceScore": 100.0,
+      "confluenceScore": 97.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9389,
+      "convictionScore": 0.9503,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "sellShort",
-      "hardVetoes": [],
-      "hasHardVetoes": false,
+      "hardVetoes": [
+        "Oversold momentum veto: RSI(14) is 33.5 <= 35.0 without directional tier-1 catalyst",
+        "blocking new short entry at depressed levels.",
+        "Intraday market-breadth filter: 82% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
+      ],
+      "hasHardVetoes": true,
       "instrumentId": 6434,
       "isFallbackSentiment": false,
       "parityChecks": {
@@ -415,12 +429,12 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_googl_6434_20261211T145039Z",
-      "status": "DECISION_EMITTED",
+      "snapshotId": "snap_googl_6434_20261211T145623Z",
+      "status": "NO_ACTION",
       "symbol": "GOOGL"
     },
     "GS": {
-      "action": "open",
+      "action": "hold",
       "assessmentProvider": "llm",
       "confluenceBreakdown": {
         "momentum": {
@@ -429,11 +443,11 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 35.0
+          "score": 24.0
         },
         "spreadEfficiency": {
           "max": 15.0,
-          "score": 0.0
+          "score": 20.0
         },
         "volatilityRvol": {
           "max": 15.0,
@@ -441,17 +455,17 @@
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 15.0
+          "score": 5.0
         }
       },
-      "confluenceScore": 80.0,
+      "confluenceScore": 79.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 1.0,
+      "convictionScore": 0.12,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "sellShort",
+      "direction": "neutral",
       "hardVetoes": [
-        "eToro spread (0.329%) exceeds hard cap (0.15%).",
-        "Post-headline spread stabilization guard: spread (0.329%) exceeds threshold (0.10%) following surprise catalyst."
+        "Signal direction is neutral (no directional edge > 0.15).",
+        "Post-headline spread stabilization guard: spread (0.145%) exceeds threshold (0.10%) following surprise catalyst."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1467,
@@ -465,7 +479,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_gs_1467_20261211T145030Z",
+      "snapshotId": "snap_gs_1467_20261211T145614Z",
       "status": "NO_ACTION",
       "symbol": "GS"
     },
@@ -476,55 +490,6 @@
         "momentum": {
           "max": 15.0,
           "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 24.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 0.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 3.0
-        }
-      },
-      "confluenceScore": 54.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.5458,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "sellShort",
-      "hardVetoes": [
-        "eToro spread (0.222%) exceeds hard cap (0.15%)."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 9272,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_hood_9272_20261211T145043Z",
-      "status": "NO_ACTION",
-      "symbol": "HOOD"
-    },
-    "INTC": {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 10.0
         },
         "regimeAndNews": {
           "max": 35.0,
@@ -543,14 +508,63 @@
           "score": 15.0
         }
       },
-      "confluenceScore": 100.0,
+      "confluenceScore": 97.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 1.0,
+      "convictionScore": 0.9003,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "sellShort",
       "hardVetoes": [
-        "Pullback proximity guard: INTC extended 1.07x ATR beyond EMA20 on high RVOL (3.00x, ADX=31.6)",
-        "wait for pullback <= 1.00x ATR."
+        "Intraday market-breadth filter: 82% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 9272,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_hood_9272_20261211T145628Z",
+      "status": "NO_ACTION",
+      "symbol": "HOOD"
+    },
+    "INTC": {
+      "action": "hold",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 24.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 5.0
+        }
+      },
+      "confluenceScore": 79.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.12,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
+      "direction": "neutral",
+      "hardVetoes": [
+        "Signal direction is neutral (no directional edge > 0.15)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1021,
@@ -564,7 +578,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_intc_1021_20261211T145031Z",
+      "snapshotId": "snap_intc_1021_20261211T145616Z",
       "status": "NO_ACTION",
       "symbol": "INTC"
     },
@@ -613,7 +627,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_meta_1003_20261211T145041Z",
+      "snapshotId": "snap_meta_1003_20261211T145626Z",
       "status": "NO_ACTION",
       "symbol": "META"
     },
@@ -644,7 +658,7 @@
       },
       "confluenceScore": 97.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8384,
+      "convictionScore": 0.835,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "buy",
       "hardVetoes": [
@@ -662,7 +676,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_mrk_1027_20261211T145038Z",
+      "snapshotId": "snap_mrk_1027_20261211T145623Z",
       "status": "NO_ACTION",
       "symbol": "MRK"
     },
@@ -680,7 +694,7 @@
         },
         "spreadEfficiency": {
           "max": 15.0,
-          "score": 0.0
+          "score": 20.0
         },
         "volatilityRvol": {
           "max": 15.0,
@@ -691,13 +705,14 @@
           "score": 15.0
         }
       },
-      "confluenceScore": 80.0,
+      "confluenceScore": 100.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 1.0,
+      "convictionScore": 0.9948,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "sellShort",
       "hardVetoes": [
-        "eToro spread (0.180%) exceeds hard cap (0.15%)."
+        "Intraday market-breadth filter: 82% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1976,
@@ -711,7 +726,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_ms_1976_20261211T145032Z",
+      "snapshotId": "snap_ms_1976_20261211T145616Z",
       "status": "NO_ACTION",
       "symbol": "MS"
     },
@@ -742,11 +757,14 @@
       },
       "confluenceScore": 93.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8194,
+      "convictionScore": 0.9219,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "buy",
       "hardVetoes": [
-        "VIX backwardation long gating: VIX/VIX3M=1.01 > 1.0 with RSI(14) 55.3 >= 55.0."
+        "Pullback proximity guard: MU extended 1.19x ATR beyond EMA20 on high RVOL (3.00x, ADX=40.5)",
+        "wait for pullback <= 1.00x ATR.",
+        "Macro-bearish long gating: RSI(14) 70.5 >= 60.0 while 82% of watchlist is 4h-bearish.",
+        "VIX backwardation long gating: VIX/VIX3M=1.01 > 1.0 with RSI(14) 70.5 >= 55.0."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1130,
@@ -760,7 +778,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_mu_1130_20261211T144550Z",
+      "snapshotId": "snap_mu_1130_20261211T145613Z",
       "status": "NO_ACTION",
       "symbol": "MU"
     },
@@ -770,7 +788,7 @@
       "confluenceBreakdown": {
         "momentum": {
           "max": 15.0,
-          "score": 10.0
+          "score": 7.0
         },
         "regimeAndNews": {
           "max": 35.0,
@@ -786,16 +804,19 @@
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 10.0
+          "score": 15.0
         }
       },
-      "confluenceScore": 95.0,
+      "confluenceScore": 97.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9868,
+      "convictionScore": 1.0,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "sellShort",
-      "hardVetoes": [],
-      "hasHardVetoes": false,
+      "hardVetoes": [
+        "Intraday market-breadth filter: 82% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
+      ],
+      "hasHardVetoes": true,
       "instrumentId": 1137,
       "isFallbackSentiment": false,
       "parityChecks": {
@@ -807,8 +828,8 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_nvda_1137_20261211T144407Z",
-      "status": "DECISION_EMITTED",
+      "snapshotId": "snap_nvda_1137_20261211T145612Z",
+      "status": "NO_ACTION",
       "symbol": "NVDA"
     },
     "OIL": {
@@ -842,10 +863,12 @@
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T22:00:00+00:00 (7.1h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "sellShort",
       "hardVetoes": [
-        "Oversold momentum veto: RSI(14) is 27.0 <= 35.0 without directional tier-1 catalyst",
+        "Oversold momentum veto: RSI(14) is 26.2 <= 35.0 without directional tier-1 catalyst",
         "blocking new short entry at depressed levels.",
-        "Pullback proximity guard: OIL extended 1.88x ATR beyond EMA20 on high RVOL (3.00x, ADX=35.5)",
-        "wait for pullback <= 1.00x ATR."
+        "Pullback proximity guard: OIL extended 1.98x ATR beyond EMA20 on high RVOL (3.00x, ADX=35.7)",
+        "wait for pullback <= 1.00x ATR.",
+        "Instrument OIL is in post-exit cooldown (2.8m < 60m",
+        "57.2m remaining)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 17,
@@ -859,8 +882,8 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_oil_17_20261211T145219Z",
-      "status": "DECISION_EMITTED",
+      "snapshotId": "snap_oil_17_20261211T145435Z",
+      "status": "NO_ACTION",
       "symbol": "OIL"
     },
     "ORCL": {
@@ -895,7 +918,7 @@
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
-        "eToro spread (0.196%) exceeds hard cap (0.15%)."
+        "eToro spread (0.234%) exceeds hard cap (0.15%)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1135,
@@ -909,7 +932,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_orcl_1135_20261211T144755Z",
+      "snapshotId": "snap_orcl_1135_20261211T145613Z",
       "status": "NO_ACTION",
       "symbol": "ORCL"
     },
@@ -958,7 +981,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_pltr_7991_20261211T145034Z",
+      "snapshotId": "snap_pltr_7991_20261211T145618Z",
       "status": "NO_ACTION",
       "symbol": "PLTR"
     },
@@ -976,7 +999,7 @@
         },
         "spreadEfficiency": {
           "max": 15.0,
-          "score": 0.0
+          "score": 20.0
         },
         "volatilityRvol": {
           "max": 15.0,
@@ -987,14 +1010,17 @@
           "score": 3.0
         }
       },
-      "confluenceScore": 57.0,
+      "confluenceScore": 77.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.4,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "buy",
       "hardVetoes": [
-        "eToro spread (0.183%) exceeds hard cap (0.15%).",
-        "Macro-bearish long gating: 1h news velocity (-0.599 <= 0) is not accelerating while 86% of watchlist is 4h-bearish."
+        "Overbought momentum veto: RSI(14) is 63.5 >= 60.0 without directional tier-1 catalyst",
+        "blocking new long entry at extended levels.",
+        "Macro-bearish long gating: RSI(14) 63.5 >= 60.0 while 82% of watchlist is 4h-bearish.",
+        "Macro-bearish long gating: 1h news velocity (-0.603 <= 0) is not accelerating while 82% of watchlist is 4h-bearish.",
+        "VIX backwardation long gating: VIX/VIX3M=1.01 > 1.0 with RSI(14) 63.5 >= 55.0."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1485,
@@ -1008,7 +1034,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_qcom_1485_20261211T145040Z",
+      "snapshotId": "snap_qcom_1485_20261211T145625Z",
       "status": "NO_ACTION",
       "symbol": "QCOM"
     },
@@ -1039,11 +1065,16 @@
       },
       "confluenceScore": 97.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9475,
+      "convictionScore": 0.9505,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "buy",
       "hardVetoes": [
-        "VIX backwardation long gating: VIX/VIX3M=1.01 > 1.0 with RSI(14) 56.2 >= 55.0."
+        "Overbought momentum veto: RSI(14) is 66.3 >= 60.0 without directional tier-1 catalyst",
+        "blocking new long entry at extended levels.",
+        "Pullback proximity guard: SHOP extended 2.04x ATR beyond EMA20 on high RVOL (3.00x, ADX=23.1)",
+        "wait for pullback <= 1.25x ATR.",
+        "Macro-bearish long gating: RSI(14) 66.3 >= 60.0 while 82% of watchlist is 4h-bearish.",
+        "VIX backwardation long gating: VIX/VIX3M=1.01 > 1.0 with RSI(14) 66.3 >= 55.0."
       ],
       "hasHardVetoes": true,
       "instrumentId": 4148,
@@ -1057,7 +1088,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_shop_4148_20261211T145035Z",
+      "snapshotId": "snap_shop_4148_20261211T145619Z",
       "status": "NO_ACTION",
       "symbol": "SHOP"
     },
@@ -1075,7 +1106,7 @@
         },
         "spreadEfficiency": {
           "max": 15.0,
-          "score": 0.0
+          "score": 20.0
         },
         "volatilityRvol": {
           "max": 15.0,
@@ -1086,15 +1117,14 @@
           "score": 5.0
         }
       },
-      "confluenceScore": 59.0,
+      "confluenceScore": 79.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.12,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
-        "eToro spread (0.221%) exceeds hard cap (0.15%).",
-        "Post-headline spread stabilization guard: spread (0.221%) exceeds threshold (0.10%) following surprise catalyst."
+        "Post-headline spread stabilization guard: spread (0.117%) exceeds threshold (0.10%) following surprise catalyst."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1634,
@@ -1108,21 +1138,21 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_txn_1634_20261211T145036Z",
+      "snapshotId": "snap_txn_1634_20261211T145621Z",
       "status": "NO_ACTION",
       "symbol": "TXN"
     }
   },
   "executionMode": "auto_execute_all",
   "funnelMetrics": {
-    "actionableEntries": 3,
+    "actionableEntries": 0,
     "activeProtectiveActions": 0,
-    "confluenceEligible": 14,
+    "confluenceEligible": 18,
     "parityPassed": 22,
     "totalWatched": 22
   },
-  "instrument": "INTC",
-  "instrumentId": 1021,
+  "instrument": "MS",
+  "instrumentId": 1976,
   "orchestratorEnabled": true,
   "parityChecks": {
     "allPassed": true,
@@ -1161,15 +1191,15 @@
       },
       "confluenceScore": 100.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 1.0,
+      "convictionScore": 0.9948,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "sellShort",
       "hardVetoes": [
-        "Pullback proximity guard: INTC extended 1.07x ATR beyond EMA20 on high RVOL (3.00x, ADX=31.6)",
-        "wait for pullback <= 1.00x ATR."
+        "Intraday market-breadth filter: 82% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
       ],
       "hasHardVetoes": true,
-      "instrumentId": 1021,
+      "instrumentId": 1976,
       "isFallbackSentiment": false,
       "parityChecks": {
         "allPassed": true,
@@ -1180,9 +1210,9 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_intc_1021_20261211T145031Z",
+      "snapshotId": "snap_ms_1976_20261211T145616Z",
       "status": "NO_ACTION",
-      "symbol": "INTC"
+      "symbol": "MS"
     },
     {
       "action": "open",
@@ -1211,106 +1241,12 @@
       },
       "confluenceScore": 100.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9979,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "sellShort",
-      "hardVetoes": [],
-      "hasHardVetoes": false,
-      "instrumentId": 1832,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_amd_1832_20261211T145035Z",
-      "status": "DECISION_EMITTED",
-      "symbol": "AMD"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 15.0
-        }
-      },
-      "confluenceScore": 100.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.9389,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "sellShort",
-      "hardVetoes": [],
-      "hasHardVetoes": false,
-      "instrumentId": 6434,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_googl_6434_20261211T145039Z",
-      "status": "DECISION_EMITTED",
-      "symbol": "GOOGL"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 15.0
-        }
-      },
-      "confluenceScore": 100.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.8209,
+      "convictionScore": 0.8111,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "buy",
       "hardVetoes": [
-        "Macro-bearish long gating: RSI(14) 68.5 >= 60.0 while 86% of watchlist is 4h-bearish.",
-        "VIX backwardation long gating: VIX/VIX3M=1.01 > 1.0 with RSI(14) 68.5 >= 55.0."
+        "Macro-bearish long gating: RSI(14) 66.9 >= 60.0 while 82% of watchlist is 4h-bearish.",
+        "VIX backwardation long gating: VIX/VIX3M=1.01 > 1.0 with RSI(14) 66.9 >= 55.0."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1005,
@@ -1324,7 +1260,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_amzn_1005_20261211T145040Z",
+      "snapshotId": "snap_amzn_1005_20261211T145625Z",
       "status": "NO_ACTION",
       "symbol": "AMZN"
     },
@@ -1355,11 +1291,66 @@
       },
       "confluenceScore": 97.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9475,
+      "convictionScore": 1.0,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
+      "direction": "sellShort",
+      "hardVetoes": [
+        "Intraday market-breadth filter: 82% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1137,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_nvda_1137_20261211T145612Z",
+      "status": "NO_ACTION",
+      "symbol": "NVDA"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 15.0
+        }
+      },
+      "confluenceScore": 97.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.9505,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "buy",
       "hardVetoes": [
-        "VIX backwardation long gating: VIX/VIX3M=1.01 > 1.0 with RSI(14) 56.2 >= 55.0."
+        "Overbought momentum veto: RSI(14) is 66.3 >= 60.0 without directional tier-1 catalyst",
+        "blocking new long entry at extended levels.",
+        "Pullback proximity guard: SHOP extended 2.04x ATR beyond EMA20 on high RVOL (3.00x, ADX=23.1)",
+        "wait for pullback <= 1.25x ATR.",
+        "Macro-bearish long gating: RSI(14) 66.3 >= 60.0 while 82% of watchlist is 4h-bearish.",
+        "VIX backwardation long gating: VIX/VIX3M=1.01 > 1.0 with RSI(14) 66.3 >= 55.0."
       ],
       "hasHardVetoes": true,
       "instrumentId": 4148,
@@ -1373,7 +1364,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_shop_4148_20261211T145035Z",
+      "snapshotId": "snap_shop_4148_20261211T145619Z",
       "status": "NO_ACTION",
       "symbol": "SHOP"
     },
@@ -1404,7 +1395,109 @@
       },
       "confluenceScore": 97.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8384,
+      "convictionScore": 0.9503,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
+      "direction": "sellShort",
+      "hardVetoes": [
+        "Oversold momentum veto: RSI(14) is 33.5 <= 35.0 without directional tier-1 catalyst",
+        "blocking new short entry at depressed levels.",
+        "Intraday market-breadth filter: 82% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 6434,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_googl_6434_20261211T145623Z",
+      "status": "NO_ACTION",
+      "symbol": "GOOGL"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 15.0
+        }
+      },
+      "confluenceScore": 97.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.9003,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
+      "direction": "sellShort",
+      "hardVetoes": [
+        "Intraday market-breadth filter: 82% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 9272,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_hood_9272_20261211T145628Z",
+      "status": "NO_ACTION",
+      "symbol": "HOOD"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 15.0
+        }
+      },
+      "confluenceScore": 97.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.835,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "buy",
       "hardVetoes": [
@@ -1422,56 +1515,9 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_mrk_1027_20261211T145038Z",
+      "snapshotId": "snap_mrk_1027_20261211T145623Z",
       "status": "NO_ACTION",
       "symbol": "MRK"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 10.0
-        }
-      },
-      "confluenceScore": 95.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.9868,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "sellShort",
-      "hardVetoes": [],
-      "hasHardVetoes": false,
-      "instrumentId": 1137,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_nvda_1137_20261211T144407Z",
-      "status": "DECISION_EMITTED",
-      "symbol": "NVDA"
     },
     {
       "action": "open",
@@ -1500,11 +1546,14 @@
       },
       "confluenceScore": 93.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8194,
+      "convictionScore": 0.9219,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "buy",
       "hardVetoes": [
-        "VIX backwardation long gating: VIX/VIX3M=1.01 > 1.0 with RSI(14) 55.3 >= 55.0."
+        "Pullback proximity guard: MU extended 1.19x ATR beyond EMA20 on high RVOL (3.00x, ADX=40.5)",
+        "wait for pullback <= 1.00x ATR.",
+        "Macro-bearish long gating: RSI(14) 70.5 >= 60.0 while 82% of watchlist is 4h-bearish.",
+        "VIX backwardation long gating: VIX/VIX3M=1.01 > 1.0 with RSI(14) 70.5 >= 55.0."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1130,
@@ -1518,12 +1567,12 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_mu_1130_20261211T144550Z",
+      "snapshotId": "snap_mu_1130_20261211T145613Z",
       "status": "NO_ACTION",
       "symbol": "MU"
     },
     {
-      "action": "open",
+      "action": "hold",
       "assessmentProvider": "llm",
       "confluenceBreakdown": {
         "momentum": {
@@ -1532,11 +1581,11 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 35.0
+          "score": 24.0
         },
         "spreadEfficiency": {
           "max": 15.0,
-          "score": 0.0
+          "score": 20.0
         },
         "volatilityRvol": {
           "max": 15.0,
@@ -1544,17 +1593,17 @@
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 15.0
+          "score": 5.0
         }
       },
-      "confluenceScore": 80.0,
+      "confluenceScore": 79.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 1.0,
+      "convictionScore": 0.12,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "sellShort",
+      "direction": "neutral",
       "hardVetoes": [
-        "eToro spread (0.329%) exceeds hard cap (0.15%).",
-        "Post-headline spread stabilization guard: spread (0.329%) exceeds threshold (0.10%) following surprise catalyst."
+        "Signal direction is neutral (no directional edge > 0.15).",
+        "Post-headline spread stabilization guard: spread (0.145%) exceeds threshold (0.10%) following surprise catalyst."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1467,
@@ -1568,12 +1617,12 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_gs_1467_20261211T145030Z",
+      "snapshotId": "snap_gs_1467_20261211T145614Z",
       "status": "NO_ACTION",
       "symbol": "GS"
     },
     {
-      "action": "open",
+      "action": "hold",
       "assessmentProvider": "llm",
       "confluenceBreakdown": {
         "momentum": {
@@ -1582,11 +1631,11 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 35.0
+          "score": 24.0
         },
         "spreadEfficiency": {
           "max": 15.0,
-          "score": 0.0
+          "score": 20.0
         },
         "volatilityRvol": {
           "max": 15.0,
@@ -1594,19 +1643,19 @@
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 15.0
+          "score": 5.0
         }
       },
-      "confluenceScore": 80.0,
+      "confluenceScore": 79.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 1.0,
+      "convictionScore": 0.12,
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "sellShort",
+      "direction": "neutral",
       "hardVetoes": [
-        "eToro spread (0.180%) exceeds hard cap (0.15%)."
+        "Signal direction is neutral (no directional edge > 0.15)."
       ],
       "hasHardVetoes": true,
-      "instrumentId": 1976,
+      "instrumentId": 1021,
       "isFallbackSentiment": false,
       "parityChecks": {
         "allPassed": true,
@@ -1617,9 +1666,108 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_ms_1976_20261211T145032Z",
+      "snapshotId": "snap_intc_1021_20261211T145616Z",
       "status": "NO_ACTION",
-      "symbol": "MS"
+      "symbol": "INTC"
+    },
+    {
+      "action": "hold",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 24.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 5.0
+        }
+      },
+      "confluenceScore": 79.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.12,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
+      "direction": "neutral",
+      "hardVetoes": [
+        "Signal direction is neutral (no directional edge > 0.15)."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1832,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_amd_1832_20261211T145619Z",
+      "status": "NO_ACTION",
+      "symbol": "AMD"
+    },
+    {
+      "action": "hold",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 24.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 5.0
+        }
+      },
+      "confluenceScore": 79.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.12,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
+      "direction": "neutral",
+      "hardVetoes": [
+        "Signal direction is neutral (no directional edge > 0.15).",
+        "Post-headline spread stabilization guard: spread (0.117%) exceeds threshold (0.10%) following surprise catalyst."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1634,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_txn_1634_20261211T145621Z",
+      "status": "NO_ACTION",
+      "symbol": "TXN"
     },
     {
       "action": "hold",
@@ -1666,9 +1814,118 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_meta_1003_20261211T145041Z",
+      "snapshotId": "snap_meta_1003_20261211T145626Z",
       "status": "NO_ACTION",
       "symbol": "META"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 0.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 15.0
+        }
+      },
+      "confluenceScore": 77.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.8609,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
+      "direction": "buy",
+      "hardVetoes": [
+        "eToro spread (0.162%) exceeds hard cap (0.15%).",
+        "Overbought momentum veto: RSI(14) is 62.9 >= 60.0 without directional tier-1 catalyst",
+        "blocking new long entry at extended levels.",
+        "News-sentiment alignment guard: 24h net sentiment (-0.023 < -0.020) opposes long entry.",
+        "Pullback proximity guard: ARM extended 1.01x ATR beyond EMA20 on high RVOL (3.00x, ADX=29.3)",
+        "wait for pullback <= 1.00x ATR.",
+        "Macro-bearish long gating: RSI(14) 62.9 >= 60.0 while 82% of watchlist is 4h-bearish.",
+        "VIX backwardation long gating: VIX/VIX3M=1.01 > 1.0 with RSI(14) 62.9 >= 55.0."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1365,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_arm_1365_20261211T145620Z",
+      "status": "NO_ACTION",
+      "symbol": "ARM"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 24.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 3.0
+        }
+      },
+      "confluenceScore": 77.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.4,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
+      "direction": "buy",
+      "hardVetoes": [
+        "Overbought momentum veto: RSI(14) is 63.5 >= 60.0 without directional tier-1 catalyst",
+        "blocking new long entry at extended levels.",
+        "Macro-bearish long gating: RSI(14) 63.5 >= 60.0 while 82% of watchlist is 4h-bearish.",
+        "Macro-bearish long gating: 1h news velocity (-0.603 <= 0) is not accelerating while 82% of watchlist is 4h-bearish.",
+        "VIX backwardation long gating: VIX/VIX3M=1.01 > 1.0 with RSI(14) 63.5 >= 55.0."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1485,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_qcom_1485_20261211T145625Z",
+      "status": "NO_ACTION",
+      "symbol": "QCOM"
     },
     {
       "action": "hold",
@@ -1715,7 +1972,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_pltr_7991_20261211T145034Z",
+      "snapshotId": "snap_pltr_7991_20261211T145618Z",
       "status": "NO_ACTION",
       "symbol": "PLTR"
     },
@@ -1764,7 +2021,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_asml_4244_20261211T145036Z",
+      "snapshotId": "snap_asml_4244_20261211T145620Z",
       "status": "NO_ACTION",
       "symbol": "ASML"
     },
@@ -1813,59 +2070,9 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_cop_1510_20261211T145037Z",
+      "snapshotId": "snap_cop_1510_20261211T145622Z",
       "status": "NO_ACTION",
       "symbol": "COP"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 24.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 3.0
-        }
-      },
-      "confluenceScore": 74.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.5498,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "sellShort",
-      "hardVetoes": [
-        "Pullback proximity guard: CRWD extended 1.07x ATR beyond EMA20 on high RVOL (3.00x, ADX=30.2)",
-        "wait for pullback <= 1.00x ATR."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 5506,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_crwd_5506_20261211T145041Z",
-      "status": "NO_ACTION",
-      "symbol": "CRWD"
     },
     {
       "action": "open",
@@ -1898,10 +2105,12 @@
       "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T22:00:00+00:00 (7.1h remaining, lookahead=4.0h, mandatory=30m).",
       "direction": "sellShort",
       "hardVetoes": [
-        "Oversold momentum veto: RSI(14) is 27.0 <= 35.0 without directional tier-1 catalyst",
+        "Oversold momentum veto: RSI(14) is 26.2 <= 35.0 without directional tier-1 catalyst",
         "blocking new short entry at depressed levels.",
-        "Pullback proximity guard: OIL extended 1.88x ATR beyond EMA20 on high RVOL (3.00x, ADX=35.5)",
-        "wait for pullback <= 1.00x ATR."
+        "Pullback proximity guard: OIL extended 1.98x ATR beyond EMA20 on high RVOL (3.00x, ADX=35.7)",
+        "wait for pullback <= 1.00x ATR.",
+        "Instrument OIL is in post-exit cooldown (2.8m < 60m",
+        "57.2m remaining)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 17,
@@ -1915,9 +2124,59 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_oil_17_20261211T145219Z",
-      "status": "DECISION_EMITTED",
+      "snapshotId": "snap_oil_17_20261211T145435Z",
+      "status": "NO_ACTION",
       "symbol": "OIL"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 24.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 0.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 15.0
+        }
+      },
+      "confluenceScore": 66.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.7448,
+      "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
+      "direction": "buy",
+      "hardVetoes": [
+        "eToro spread (0.178%) exceeds hard cap (0.15%).",
+        "News-sentiment alignment guard: 24h net sentiment (-0.042 < -0.020) opposes long entry."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 5506,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_crwd_5506_20261211T145626Z",
+      "status": "NO_ACTION",
+      "symbol": "CRWD"
     },
     {
       "action": "hold",
@@ -1951,7 +2210,7 @@
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
-        "eToro spread (0.196%) exceeds hard cap (0.15%)."
+        "eToro spread (0.234%) exceeds hard cap (0.15%)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1135,
@@ -1965,7 +2224,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_orcl_1135_20261211T144755Z",
+      "snapshotId": "snap_orcl_1135_20261211T145613Z",
       "status": "NO_ACTION",
       "symbol": "ORCL"
     },
@@ -2001,7 +2260,7 @@
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
-        "eToro spread (0.179%) exceeds hard cap (0.15%)."
+        "eToro spread (0.158%) exceeds hard cap (0.15%)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1012,
@@ -2015,213 +2274,14 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_cat_1012_20261211T145029Z",
+      "snapshotId": "snap_cat_1012_20261211T145613Z",
       "status": "NO_ACTION",
       "symbol": "CAT"
-    },
-    {
-      "action": "hold",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 24.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 0.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 5.0
-        }
-      },
-      "confluenceScore": 59.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.12,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "neutral",
-      "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15).",
-        "eToro spread (0.221%) exceeds hard cap (0.15%).",
-        "Post-headline spread stabilization guard: spread (0.221%) exceeds threshold (0.10%) following surprise catalyst."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1634,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_txn_1634_20261211T145036Z",
-      "status": "NO_ACTION",
-      "symbol": "TXN"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 24.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 0.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 3.0
-        }
-      },
-      "confluenceScore": 57.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.4,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "buy",
-      "hardVetoes": [
-        "eToro spread (0.183%) exceeds hard cap (0.15%).",
-        "Macro-bearish long gating: 1h news velocity (-0.599 <= 0) is not accelerating while 86% of watchlist is 4h-bearish."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1485,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_qcom_1485_20261211T145040Z",
-      "status": "NO_ACTION",
-      "symbol": "QCOM"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 24.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 0.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 3.0
-        }
-      },
-      "confluenceScore": 54.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.5458,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "sellShort",
-      "hardVetoes": [
-        "eToro spread (0.222%) exceeds hard cap (0.15%)."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 9272,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_hood_9272_20261211T145043Z",
-      "status": "NO_ACTION",
-      "symbol": "HOOD"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 24.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 0.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 3.0
-        }
-      },
-      "confluenceScore": 54.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.5109,
-      "diagnostic": "Weekend switch active: Friday session, close=2026-12-11T21:00:00+00:00 (6.1h remaining, lookahead=4.0h, mandatory=30m).",
-      "direction": "sellShort",
-      "hardVetoes": [
-        "eToro spread (0.272%) exceeds hard cap (0.15%)."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1365,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_arm_1365_20261211T145036Z",
-      "status": "NO_ACTION",
-      "symbol": "ARM"
     }
   ],
-  "snapshotId": "snap_intc_1021_20261211T145031Z",
+  "snapshotId": "snap_ms_1976_20261211T145616Z",
   "status": "NO_ACTION",
-  "topCandidate": "INTC",
+  "topCandidate": "MS",
   "watchlist": [
     "OIL",
     "NVDA",
