@@ -24,8 +24,8 @@
   },
   "confluenceScore": 100.0,
   "confluenceThreshold": 75.0,
-  "cycleTimestamp": "2026-12-16T18:48:46Z",
-  "diagnostic": "**`DECISION_EMITTED`** (`MODIFY`)",
+  "cycleTimestamp": "2026-12-16T18:53:27Z",
+  "diagnostic": "New OIL entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 68.0 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'News-sentiment alignment guard: decay-weighted sentiment (-0.073 <= -0.020) opposes long entry.']",
   "dispatchChannel": "inline_prepare",
   "evaluations": {
     "AMD": {
@@ -46,24 +46,24 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 20.0
+          "score": 12.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 15.0
         }
       },
-      "confluenceScore": 100.0,
+      "confluenceScore": 92.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 1.0,
-      "diagnostic": "**`DECISION_EMITTED`** (`MODIFY`)",
+      "diagnostic": "Open AMD position 3657948096 (buy, P/L=+5.47%, R=+0.59) is healthy; holding.",
       "direction": "buy",
       "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 67.9 >= 60.0 without directional tier-1 catalyst",
-        "blocking new long entry at extended levels.",
-        "Pullback proximity guard: AMD extended 1.40x ATR beyond EMA20 (RVOL=1.67x, ADX=21.2)",
+        "Overbought momentum veto: RSI(14) is 72.0 >= 70.0 (extreme exhaustion)",
+        "blocking new long entry.",
+        "Pullback proximity guard: AMD extended 1.43x ATR beyond EMA20 (RVOL=1.20x, ADX=23.6)",
         "wait for pullback <= 1.25x ATR.",
-        "Intraday extension guard: AMD already up +7.58% today (>= +2.5% chasing limit, RSI=67.9)",
+        "Intraday extension guard: AMD already up +9.86% today (>= +2.5% chasing limit, RSI=72.0)",
         "blocking extended long entry."
       ],
       "hasHardVetoes": true,
@@ -78,8 +78,8 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_amd_1832_20261216T184805Z",
-      "status": "DECISION_EMITTED",
+      "snapshotId": "snap_amd_1832_20261216T185245Z",
+      "status": "NO_ACTION",
       "symbol": "AMD"
     },
     "AMZN": {
@@ -110,10 +110,11 @@
       "confluenceScore": 63.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.12,
-      "diagnostic": "New AMZN entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).']",
+      "diagnostic": "New AMZN entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).']",
       "direction": "neutral",
       "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15)."
+        "Signal direction is neutral (no directional edge > 0.15).",
+        "Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1005,
@@ -127,7 +128,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_amzn_1005_20261216T184811Z",
+      "snapshotId": "snap_amzn_1005_20261216T185251Z",
       "status": "NO_ACTION",
       "symbol": "AMZN"
     },
@@ -158,16 +159,21 @@
       },
       "confluenceScore": 69.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9528,
-      "diagnostic": "New ARM entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 61.5 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', '1h sentiment velocity guard: velocity_1h (-0.253 <= -0.250) opposes long entry.', 'Intraday extension guard: ARM already up +7.38% today (>= +2.5% chasing limit, RSI=61.5); blocking extended long entry.', \"Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).\"]",
+      "convictionScore": 0.9524,
+      "diagnostic": "New ARM entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 69.5 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', '1h sentiment velocity guard: velocity_1h (-0.255 <= -0.250) opposes long entry.', 'Pullback proximity guard: ARM extended 1.36x ATR beyond EMA20 (RVOL=0.80x, ADX=38.1); wait for pullback <= 1.00x ATR.', 'Intraday extension guard: ARM already up +9.16% today (>= +2.5% chasing limit, RSI=69.5); blocking extended long entry.', \"Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).\", 'Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on ARM.']",
       "direction": "buy",
       "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 61.5 >= 60.0 without directional tier-1 catalyst",
+        "Overbought momentum veto: RSI(14) is 69.5 >= 60.0 without directional tier-1 catalyst",
         "blocking new long entry at extended levels.",
-        "1h sentiment velocity guard: velocity_1h (-0.253 <= -0.250) opposes long entry.",
-        "Intraday extension guard: ARM already up +7.38% today (>= +2.5% chasing limit, RSI=61.5)",
+        "1h sentiment velocity guard: velocity_1h (-0.255 <= -0.250) opposes long entry.",
+        "Pullback proximity guard: ARM extended 1.36x ATR beyond EMA20 (RVOL=0.80x, ADX=38.1)",
+        "wait for pullback <= 1.00x ATR.",
+        "Intraday extension guard: ARM already up +9.16% today (>= +2.5% chasing limit, RSI=69.5)",
         "blocking extended long entry.",
-        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2)."
+        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).",
+        "Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).",
+        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
+        "pacing correlated equity entries on ARM."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1365,
@@ -181,7 +187,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_arm_1365_20261216T184806Z",
+      "snapshotId": "snap_arm_1365_20261216T185246Z",
       "status": "NO_ACTION",
       "symbol": "ARM"
     },
@@ -207,19 +213,24 @@
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 12.0
+          "score": 15.0
         }
       },
-      "confluenceScore": 78.0,
+      "confluenceScore": 81.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9145,
-      "diagnostic": "New ASML entry blocked by hard veto(es): ['Intraday extension guard: ASML already up +3.84% today (>= +3.0% chasing limit, RSI=53.2); blocking extended long entry.', \"Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).\", 'Equity trend-strength veto: ADX(14) 15.2 < 18.0 (choppy/range-bound market).']",
+      "convictionScore": 0.9149,
+      "diagnostic": "New ASML entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 60.2 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Intraday extension guard: ASML already up +4.71% today (>= +2.5% chasing limit, RSI=60.2); blocking extended long entry.', \"Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).\", 'Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on ASML.', 'Equity trend-strength veto: ADX(14) 16.4 < 18.0 (choppy/range-bound market).']",
       "direction": "buy",
       "hardVetoes": [
-        "Intraday extension guard: ASML already up +3.84% today (>= +3.0% chasing limit, RSI=53.2)",
+        "Overbought momentum veto: RSI(14) is 60.2 >= 60.0 without directional tier-1 catalyst",
+        "blocking new long entry at extended levels.",
+        "Intraday extension guard: ASML already up +4.71% today (>= +2.5% chasing limit, RSI=60.2)",
         "blocking extended long entry.",
         "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).",
-        "Equity trend-strength veto: ADX(14) 15.2 < 18.0 (choppy/range-bound market)."
+        "Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).",
+        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
+        "pacing correlated equity entries on ASML.",
+        "Equity trend-strength veto: ADX(14) 16.4 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 4244,
@@ -233,7 +244,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_asml_4244_20261216T184806Z",
+      "snapshotId": "snap_asml_4244_20261216T185245Z",
       "status": "NO_ACTION",
       "symbol": "ASML"
     },
@@ -265,7 +276,7 @@
       "confluenceScore": 81.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 1.0,
-      "diagnostic": "Open CAT position 3657945186 (buy, P/L=-2.55%, R=-0.47) is healthy; holding.",
+      "diagnostic": "Open CAT position 3657945186 (buy, P/L=-2.07%, R=-0.38) is healthy; holding.",
       "direction": "buy",
       "hardVetoes": [],
       "hasHardVetoes": false,
@@ -280,7 +291,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_cat_1012_20261216T184800Z",
+      "snapshotId": "snap_cat_1012_20261216T185239Z",
       "status": "NO_ACTION",
       "symbol": "CAT"
     },
@@ -294,7 +305,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 18.3
+          "score": 18.67
         },
         "spreadEfficiency": {
           "max": 15.0,
@@ -302,20 +313,22 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 3.0
         }
       },
-      "confluenceScore": 60.3,
+      "confluenceScore": 52.67,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8388,
-      "diagnostic": "New COP entry blocked by hard veto(es): ['Equity trend-strength veto: ADX(14) 13.8 < 18.0 (choppy/range-bound market).', 'Equity 4h HTF alignment veto: 4h trend is bearish; blocking counter-trend long entry on COP.']",
+      "convictionScore": 0.839,
+      "diagnostic": "New COP entry blocked by hard veto(es): ['Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on COP.', 'Equity trend-strength veto: ADX(14) 13.9 < 18.0 (choppy/range-bound market).', 'Equity 4h HTF alignment veto: 4h trend is bearish; blocking counter-trend long entry on COP.']",
       "direction": "buy",
       "hardVetoes": [
-        "Equity trend-strength veto: ADX(14) 13.8 < 18.0 (choppy/range-bound market).",
+        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
+        "pacing correlated equity entries on COP.",
+        "Equity trend-strength veto: ADX(14) 13.9 < 18.0 (choppy/range-bound market).",
         "Equity 4h HTF alignment veto: 4h trend is bearish",
         "blocking counter-trend long entry on COP."
       ],
@@ -331,7 +344,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_cop_1510_20261216T184808Z",
+      "snapshotId": "snap_cop_1510_20261216T185247Z",
       "status": "NO_ACTION",
       "symbol": "COP"
     },
@@ -362,11 +375,15 @@
       },
       "confluenceScore": 77.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8985,
-      "diagnostic": "Ranked #2 open candidate (confluence=77.00); deferred behind #1 ORCL (confluence=84.00) for this cycle.",
+      "convictionScore": 0.9678,
+      "diagnostic": "New CRWD entry blocked by hard veto(es): ['Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on CRWD.']",
       "direction": "buy",
-      "hardVetoes": [],
-      "hasHardVetoes": false,
+      "hardVetoes": [
+        "Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).",
+        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
+        "pacing correlated equity entries on CRWD."
+      ],
+      "hasHardVetoes": true,
       "instrumentId": 5506,
       "isFallbackSentiment": false,
       "parityChecks": {
@@ -378,8 +395,8 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_crwd_5506_20261216T184812Z",
-      "status": "DECISION_EMITTED",
+      "snapshotId": "snap_crwd_5506_20261216T185252Z",
+      "status": "NO_ACTION",
       "symbol": "CRWD"
     },
     "GOOGL": {
@@ -404,15 +421,20 @@
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 15.0
+          "score": 10.0
         }
       },
-      "confluenceScore": 81.0,
+      "confluenceScore": 76.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8014,
-      "diagnostic": "New GOOGL entry blocked by hard veto(es): ['Equity 4h HTF alignment veto: 4h trend is bearish; blocking counter-trend long entry on GOOGL.']",
+      "convictionScore": 0.8893,
+      "diagnostic": "New GOOGL entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 63.3 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on GOOGL.', 'Equity 4h HTF alignment veto: 4h trend is bearish; blocking counter-trend long entry on GOOGL.']",
       "direction": "buy",
       "hardVetoes": [
+        "Overbought momentum veto: RSI(14) is 63.3 >= 60.0 without directional tier-1 catalyst",
+        "blocking new long entry at extended levels.",
+        "Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).",
+        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
+        "pacing correlated equity entries on GOOGL.",
         "Equity 4h HTF alignment veto: 4h trend is bearish",
         "blocking counter-trend long entry on GOOGL."
       ],
@@ -428,7 +450,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_googl_6434_20261216T184809Z",
+      "snapshotId": "snap_googl_6434_20261216T185249Z",
       "status": "NO_ACTION",
       "symbol": "GOOGL"
     },
@@ -454,17 +476,20 @@
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 12.0
+          "score": 3.0
         }
       },
-      "confluenceScore": 78.0,
+      "confluenceScore": 69.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9124,
-      "diagnostic": "Open GS position 3657972350 (buy, P/L=+1.86%, R=+0.51) is healthy; holding.",
+      "convictionScore": 0.8873,
+      "diagnostic": "Open GS position 3657972350 (buy, P/L=+2.34%, R=+0.64) is healthy; holding.",
       "direction": "buy",
       "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 65.7 >= 60.0 without directional tier-1 catalyst",
-        "blocking new long entry at extended levels."
+        "Overbought momentum veto: RSI(14) is 71.9 >= 70.0 (extreme exhaustion)",
+        "blocking new long entry.",
+        "1h sentiment velocity guard: velocity_1h (-0.366 <= -0.250) opposes long entry.",
+        "Pullback proximity guard: GS extended 1.46x ATR beyond EMA20 (RVOL=0.80x, ADX=20.5)",
+        "wait for pullback <= 1.25x ATR."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1467,
@@ -478,12 +503,12 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_gs_1467_20261216T184801Z",
+      "snapshotId": "snap_gs_1467_20261216T185240Z",
       "status": "NO_ACTION",
       "symbol": "GS"
     },
     "HOOD": {
-      "action": "hold",
+      "action": "open",
       "assessmentProvider": "llm",
       "confluenceBreakdown": {
         "momentum": {
@@ -492,7 +517,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 24.0
+          "score": 35.0
         },
         "spreadEfficiency": {
           "max": 15.0,
@@ -500,21 +525,24 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 5.0
+          "score": 15.0
         }
       },
-      "confluenceScore": 71.0,
+      "confluenceScore": 84.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.12,
-      "diagnostic": "New HOOD entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'Equity trend-strength veto: ADX(14) 14.9 < 18.0 (choppy/range-bound market).']",
-      "direction": "neutral",
+      "convictionScore": 0.8588,
+      "diagnostic": "New HOOD entry blocked by hard veto(es): ['Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on HOOD.', 'Equity trend-strength veto: ADX(14) 16.2 < 18.0 (choppy/range-bound market).', 'Equity 4h HTF alignment veto: 4h trend is bearish; blocking counter-trend long entry on HOOD.']",
+      "direction": "buy",
       "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15).",
-        "Equity trend-strength veto: ADX(14) 14.9 < 18.0 (choppy/range-bound market)."
+        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
+        "pacing correlated equity entries on HOOD.",
+        "Equity trend-strength veto: ADX(14) 16.2 < 18.0 (choppy/range-bound market).",
+        "Equity 4h HTF alignment veto: 4h trend is bearish",
+        "blocking counter-trend long entry on HOOD."
       ],
       "hasHardVetoes": true,
       "instrumentId": 9272,
@@ -528,7 +556,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_hood_9272_20261216T184813Z",
+      "snapshotId": "snap_hood_9272_20261216T185253Z",
       "status": "NO_ACTION",
       "symbol": "HOOD"
     },
@@ -560,10 +588,14 @@
       "confluenceScore": 58.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.4,
-      "diagnostic": "Open INTC position 3657939750 (buy, P/L=-0.94%, R=-0.14) is healthy; holding.",
+      "diagnostic": "Open INTC position 3657939750 (buy, P/L=+0.07%, R=+0.01) is healthy; holding.",
       "direction": "buy",
       "hardVetoes": [
-        "1h sentiment velocity guard: velocity_1h (-1.544 <= -0.250) opposes long entry."
+        "Overbought momentum veto: RSI(14) is 61.3 >= 60.0 without directional tier-1 catalyst",
+        "blocking new long entry at extended levels.",
+        "1h sentiment velocity guard: velocity_1h (-1.538 <= -0.250) opposes long entry.",
+        "Intraday extension guard: INTC already up +3.89% today (>= +2.5% chasing limit, RSI=61.3)",
+        "blocking extended long entry."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1021,
@@ -577,7 +609,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_intc_1021_20261216T184802Z",
+      "snapshotId": "snap_intc_1021_20261216T185241Z",
       "status": "NO_ACTION",
       "symbol": "INTC"
     },
@@ -608,11 +640,16 @@
       },
       "confluenceScore": 81.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9899,
-      "diagnostic": "New META entry blocked by hard veto(es): ['Equity trend-strength veto: ADX(14) 12.8 < 18.0 (choppy/range-bound market).']",
+      "convictionScore": 1.0,
+      "diagnostic": "New META entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 61.0 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on META.', 'Equity trend-strength veto: ADX(14) 14.0 < 18.0 (choppy/range-bound market).']",
       "direction": "buy",
       "hardVetoes": [
-        "Equity trend-strength veto: ADX(14) 12.8 < 18.0 (choppy/range-bound market)."
+        "Overbought momentum veto: RSI(14) is 61.0 >= 60.0 without directional tier-1 catalyst",
+        "blocking new long entry at extended levels.",
+        "Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).",
+        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
+        "pacing correlated equity entries on META.",
+        "Equity trend-strength veto: ADX(14) 14.0 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1003,
@@ -626,7 +663,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_meta_1003_20261216T184811Z",
+      "snapshotId": "snap_meta_1003_20261216T185251Z",
       "status": "NO_ACTION",
       "symbol": "META"
     },
@@ -648,24 +685,26 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 12.0
+          "score": 20.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 15.0
         }
       },
-      "confluenceScore": 92.0,
+      "confluenceScore": 100.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8898,
-      "diagnostic": "New MRK entry blocked by hard veto(es): ['News-sentiment alignment guard: 24h net sentiment (+0.082 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: decay-weighted sentiment (+0.376 >= +0.020) opposes short entry.', 'Intraday market-breadth filter: 91% of watchlist is intraday bullish (>= 60%); blocking new equity short.', 'Equity trend-strength veto: ADX(14) 16.5 < 18.0 (choppy/range-bound market).']",
+      "convictionScore": 0.8932,
+      "diagnostic": "New MRK entry blocked by hard veto(es): ['News-sentiment alignment guard: 24h net sentiment (+0.049 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: decay-weighted sentiment (+0.349 >= +0.020) opposes short entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on MRK.', 'Intraday market-breadth filter: 100% of watchlist is intraday bullish (>= 60%); blocking new equity short.', 'Equity trend-strength veto: ADX(14) 16.0 < 18.0 (choppy/range-bound market).']",
       "direction": "sellShort",
       "hardVetoes": [
-        "News-sentiment alignment guard: 24h net sentiment (+0.082 >= +0.020) opposes short entry.",
-        "News-sentiment alignment guard: decay-weighted sentiment (+0.376 >= +0.020) opposes short entry.",
-        "Intraday market-breadth filter: 91% of watchlist is intraday bullish (>= 60%)",
+        "News-sentiment alignment guard: 24h net sentiment (+0.049 >= +0.020) opposes short entry.",
+        "News-sentiment alignment guard: decay-weighted sentiment (+0.349 >= +0.020) opposes short entry.",
+        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
+        "pacing correlated equity entries on MRK.",
+        "Intraday market-breadth filter: 100% of watchlist is intraday bullish (>= 60%)",
         "blocking new equity short.",
-        "Equity trend-strength veto: ADX(14) 16.5 < 18.0 (choppy/range-bound market)."
+        "Equity trend-strength veto: ADX(14) 16.0 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1027,
@@ -679,7 +718,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_mrk_1027_20261216T184809Z",
+      "snapshotId": "snap_mrk_1027_20261216T185249Z",
       "status": "NO_ACTION",
       "symbol": "MRK"
     },
@@ -728,7 +767,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_ms_1976_20261216T184802Z",
+      "snapshotId": "snap_ms_1976_20261216T185241Z",
       "status": "NO_ACTION",
       "symbol": "MS"
     },
@@ -750,24 +789,27 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 4.0
+          "score": 12.0
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 5.0
+          "score": 10.0
         }
       },
-      "confluenceScore": 74.0,
+      "confluenceScore": 87.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 1.0,
-      "diagnostic": "New MU entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 62.1 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Intraday extension guard: MU already up +6.73% today (>= +2.5% chasing limit, RSI=62.1); blocking extended long entry.', \"Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).\"]",
+      "diagnostic": "New MU entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 65.9 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Intraday extension guard: MU already up +7.62% today (>= +2.5% chasing limit, RSI=65.9); blocking extended long entry.', \"Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).\", 'Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on MU.']",
       "direction": "buy",
       "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 62.1 >= 60.0 without directional tier-1 catalyst",
+        "Overbought momentum veto: RSI(14) is 65.9 >= 60.0 without directional tier-1 catalyst",
         "blocking new long entry at extended levels.",
-        "Intraday extension guard: MU already up +6.73% today (>= +2.5% chasing limit, RSI=62.1)",
+        "Intraday extension guard: MU already up +7.62% today (>= +2.5% chasing limit, RSI=65.9)",
         "blocking extended long entry.",
-        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2)."
+        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).",
+        "Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).",
+        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
+        "pacing correlated equity entries on MU."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1130,
@@ -781,7 +823,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_mu_1130_20261216T184758Z",
+      "snapshotId": "snap_mu_1130_20261216T185238Z",
       "status": "NO_ACTION",
       "symbol": "MU"
     },
@@ -813,12 +855,13 @@
       "confluenceScore": 63.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.12,
-      "diagnostic": "New NVDA entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', \"Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).\", 'Equity trend-strength veto: ADX(14) 15.5 < 18.0 (choppy/range-bound market).']",
+      "diagnostic": "New NVDA entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', \"Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).\", 'Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).', 'Equity trend-strength veto: ADX(14) 17.8 < 18.0 (choppy/range-bound market).']",
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
         "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).",
-        "Equity trend-strength veto: ADX(14) 15.5 < 18.0 (choppy/range-bound market)."
+        "Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).",
+        "Equity trend-strength veto: ADX(14) 17.8 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1137,
@@ -832,7 +875,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_nvda_1137_20261216T184545Z",
+      "snapshotId": "snap_nvda_1137_20261216T185237Z",
       "status": "NO_ACTION",
       "symbol": "NVDA"
     },
@@ -864,12 +907,12 @@
       "confluenceScore": 100.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.8933,
-      "diagnostic": "New OIL entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 65.4 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'News-sentiment alignment guard: decay-weighted sentiment (-0.072 <= -0.020) opposes long entry.']",
+      "diagnostic": "New OIL entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 68.0 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'News-sentiment alignment guard: decay-weighted sentiment (-0.073 <= -0.020) opposes long entry.']",
       "direction": "buy",
       "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 65.4 >= 60.0 without directional tier-1 catalyst",
+        "Overbought momentum veto: RSI(14) is 68.0 >= 60.0 without directional tier-1 catalyst",
         "blocking new long entry at extended levels.",
-        "News-sentiment alignment guard: decay-weighted sentiment (-0.072 <= -0.020) opposes long entry."
+        "News-sentiment alignment guard: decay-weighted sentiment (-0.073 <= -0.020) opposes long entry."
       ],
       "hasHardVetoes": true,
       "instrumentId": 17,
@@ -883,7 +926,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_oil_17_20261216T184318Z",
+      "snapshotId": "snap_oil_17_20261216T185237Z",
       "status": "NO_ACTION",
       "symbol": "OIL"
     },
@@ -914,8 +957,8 @@
       },
       "confluenceScore": 84.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9434,
-      "diagnostic": "**`DECISION_EMITTED`** (`OPEN`)",
+      "convictionScore": 1.0,
+      "diagnostic": "Open ORCL position 3658031089 (buy, P/L=+0.26%, R=+0.02) is healthy; holding.",
       "direction": "buy",
       "hardVetoes": [],
       "hasHardVetoes": false,
@@ -930,8 +973,8 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_orcl_1135_20261216T184759Z",
-      "status": "DECISION_EMITTED",
+      "snapshotId": "snap_orcl_1135_20261216T185238Z",
+      "status": "NO_ACTION",
       "symbol": "ORCL"
     },
     "PLTR": {
@@ -944,7 +987,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 22.85
+          "score": 23.57
         },
         "spreadEfficiency": {
           "max": 15.0,
@@ -956,16 +999,19 @@
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 3.0
+          "score": 10.0
         }
       },
-      "confluenceScore": 59.85,
+      "confluenceScore": 67.57,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8975,
-      "diagnostic": "New PLTR entry blocked by hard veto(es): ['1h sentiment velocity guard: velocity_1h (-0.501 <= -0.250) opposes long entry.']",
+      "convictionScore": 0.964,
+      "diagnostic": "New PLTR entry blocked by hard veto(es): ['Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on PLTR.', 'Equity trend-strength veto: ADX(14) 17.9 < 18.0 (choppy/range-bound market).']",
       "direction": "buy",
       "hardVetoes": [
-        "1h sentiment velocity guard: velocity_1h (-0.501 <= -0.250) opposes long entry."
+        "Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).",
+        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
+        "pacing correlated equity entries on PLTR.",
+        "Equity trend-strength veto: ADX(14) 17.9 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 7991,
@@ -979,7 +1025,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_pltr_7991_20261216T184804Z",
+      "snapshotId": "snap_pltr_7991_20261216T185243Z",
       "status": "NO_ACTION",
       "symbol": "PLTR"
     },
@@ -1010,15 +1056,20 @@
       },
       "confluenceScore": 69.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9049,
-      "diagnostic": "New QCOM entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 67.3 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Intraday extension guard: QCOM already up +5.78% today (>= +2.5% chasing limit, RSI=67.3); blocking extended long entry.', \"Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).\"]",
+      "convictionScore": 0.9367,
+      "diagnostic": "New QCOM entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 72.8 >= 70.0 (extreme exhaustion); blocking new long entry.', 'Pullback proximity guard: QCOM extended 1.13x ATR beyond EMA20 (RVOL=0.80x, ADX=34.4); wait for pullback <= 1.00x ATR.', 'Intraday extension guard: QCOM already up +6.67% today (>= +2.5% chasing limit, RSI=72.8); blocking extended long entry.', \"Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).\", 'Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on QCOM.']",
       "direction": "buy",
       "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 67.3 >= 60.0 without directional tier-1 catalyst",
-        "blocking new long entry at extended levels.",
-        "Intraday extension guard: QCOM already up +5.78% today (>= +2.5% chasing limit, RSI=67.3)",
+        "Overbought momentum veto: RSI(14) is 72.8 >= 70.0 (extreme exhaustion)",
+        "blocking new long entry.",
+        "Pullback proximity guard: QCOM extended 1.13x ATR beyond EMA20 (RVOL=0.80x, ADX=34.4)",
+        "wait for pullback <= 1.00x ATR.",
+        "Intraday extension guard: QCOM already up +6.67% today (>= +2.5% chasing limit, RSI=72.8)",
         "blocking extended long entry.",
-        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2)."
+        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).",
+        "Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).",
+        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
+        "pacing correlated equity entries on QCOM."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1485,
@@ -1032,7 +1083,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_qcom_1485_20261216T184810Z",
+      "snapshotId": "snap_qcom_1485_20261216T185250Z",
       "status": "NO_ACTION",
       "symbol": "QCOM"
     },
@@ -1046,7 +1097,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 19.74
+          "score": 19.0
         },
         "spreadEfficiency": {
           "max": 15.0,
@@ -1061,13 +1112,14 @@
           "score": 5.0
         }
       },
-      "confluenceScore": 58.74,
+      "confluenceScore": 58.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.12,
-      "diagnostic": "New SHOP entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).']",
+      "diagnostic": "New SHOP entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).']",
       "direction": "neutral",
       "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15)."
+        "Signal direction is neutral (no directional edge > 0.15).",
+        "Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 4148,
@@ -1081,7 +1133,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_shop_4148_20261216T184805Z",
+      "snapshotId": "snap_shop_4148_20261216T185244Z",
       "status": "NO_ACTION",
       "symbol": "SHOP"
     },
@@ -1112,17 +1164,21 @@
       },
       "confluenceScore": 84.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8004,
-      "diagnostic": "New TXN entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 60.5 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'News-sentiment alignment guard: 24h net sentiment (-0.146 <= -0.020) opposes long entry.', 'News-sentiment alignment guard: decay-weighted sentiment (-0.104 <= -0.020) opposes long entry.', 'Intraday extension guard: TXN already up +4.45% today (>= +2.5% chasing limit, RSI=60.5); blocking extended long entry.', \"Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).\"]",
+      "convictionScore": 0.8003,
+      "diagnostic": "New TXN entry blocked by hard veto(es): ['Post-headline spread stabilization guard: spread (0.117%) exceeds threshold (0.10%) following surprise catalyst.', 'Overbought momentum veto: RSI(14) is 65.7 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'News-sentiment alignment guard: 24h net sentiment (-0.146 <= -0.020) opposes long entry.', 'News-sentiment alignment guard: decay-weighted sentiment (-0.104 <= -0.020) opposes long entry.', 'Intraday extension guard: TXN already up +5.22% today (>= +2.5% chasing limit, RSI=65.7); blocking extended long entry.', \"Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).\", 'Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on TXN.']",
       "direction": "buy",
       "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 60.5 >= 60.0 without directional tier-1 catalyst",
+        "Post-headline spread stabilization guard: spread (0.117%) exceeds threshold (0.10%) following surprise catalyst.",
+        "Overbought momentum veto: RSI(14) is 65.7 >= 60.0 without directional tier-1 catalyst",
         "blocking new long entry at extended levels.",
         "News-sentiment alignment guard: 24h net sentiment (-0.146 <= -0.020) opposes long entry.",
         "News-sentiment alignment guard: decay-weighted sentiment (-0.104 <= -0.020) opposes long entry.",
-        "Intraday extension guard: TXN already up +4.45% today (>= +2.5% chasing limit, RSI=60.5)",
+        "Intraday extension guard: TXN already up +5.22% today (>= +2.5% chasing limit, RSI=65.7)",
         "blocking extended long entry.",
-        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2)."
+        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).",
+        "Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).",
+        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
+        "pacing correlated equity entries on TXN."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1634,
@@ -1136,21 +1192,21 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_txn_1634_20261216T184807Z",
+      "snapshotId": "snap_txn_1634_20261216T185247Z",
       "status": "NO_ACTION",
       "symbol": "TXN"
     }
   },
   "executionMode": "auto_execute_all",
   "funnelMetrics": {
-    "actionableEntries": 3,
+    "actionableEntries": 2,
     "activeProtectiveActions": 0,
-    "confluenceEligible": 11,
+    "confluenceEligible": 12,
     "parityPassed": 22,
     "totalWatched": 22
   },
-  "instrument": "AMD",
-  "instrumentId": 1832,
+  "instrument": "OIL",
+  "instrumentId": 17,
   "orchestratorEnabled": true,
   "parityChecks": {
     "allPassed": true,
@@ -1189,19 +1245,16 @@
       },
       "confluenceScore": 100.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 1.0,
-      "diagnostic": "**`DECISION_EMITTED`** (`MODIFY`)",
+      "convictionScore": 0.8933,
+      "diagnostic": "New OIL entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 68.0 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'News-sentiment alignment guard: decay-weighted sentiment (-0.073 <= -0.020) opposes long entry.']",
       "direction": "buy",
       "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 67.9 >= 60.0 without directional tier-1 catalyst",
+        "Overbought momentum veto: RSI(14) is 68.0 >= 60.0 without directional tier-1 catalyst",
         "blocking new long entry at extended levels.",
-        "Pullback proximity guard: AMD extended 1.40x ATR beyond EMA20 (RVOL=1.67x, ADX=21.2)",
-        "wait for pullback <= 1.25x ATR.",
-        "Intraday extension guard: AMD already up +7.58% today (>= +2.5% chasing limit, RSI=67.9)",
-        "blocking extended long entry."
+        "News-sentiment alignment guard: decay-weighted sentiment (-0.073 <= -0.020) opposes long entry."
       ],
       "hasHardVetoes": true,
-      "instrumentId": 1832,
+      "instrumentId": 17,
       "isFallbackSentiment": false,
       "parityChecks": {
         "allPassed": true,
@@ -1212,9 +1265,9 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_amd_1832_20261216T184805Z",
-      "status": "DECISION_EMITTED",
-      "symbol": "AMD"
+      "snapshotId": "snap_oil_17_20261216T185237Z",
+      "status": "NO_ACTION",
+      "symbol": "OIL"
     },
     {
       "action": "open",
@@ -1243,16 +1296,20 @@
       },
       "confluenceScore": 100.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8933,
-      "diagnostic": "New OIL entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 65.4 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'News-sentiment alignment guard: decay-weighted sentiment (-0.072 <= -0.020) opposes long entry.']",
-      "direction": "buy",
+      "convictionScore": 0.8932,
+      "diagnostic": "New MRK entry blocked by hard veto(es): ['News-sentiment alignment guard: 24h net sentiment (+0.049 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: decay-weighted sentiment (+0.349 >= +0.020) opposes short entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on MRK.', 'Intraday market-breadth filter: 100% of watchlist is intraday bullish (>= 60%); blocking new equity short.', 'Equity trend-strength veto: ADX(14) 16.0 < 18.0 (choppy/range-bound market).']",
+      "direction": "sellShort",
       "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 65.4 >= 60.0 without directional tier-1 catalyst",
-        "blocking new long entry at extended levels.",
-        "News-sentiment alignment guard: decay-weighted sentiment (-0.072 <= -0.020) opposes long entry."
+        "News-sentiment alignment guard: 24h net sentiment (+0.049 >= +0.020) opposes short entry.",
+        "News-sentiment alignment guard: decay-weighted sentiment (+0.349 >= +0.020) opposes short entry.",
+        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
+        "pacing correlated equity entries on MRK.",
+        "Intraday market-breadth filter: 100% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short.",
+        "Equity trend-strength veto: ADX(14) 16.0 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
-      "instrumentId": 17,
+      "instrumentId": 1027,
       "isFallbackSentiment": false,
       "parityChecks": {
         "allPassed": true,
@@ -1263,9 +1320,9 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_oil_17_20261216T184318Z",
+      "snapshotId": "snap_mrk_1027_20261216T185249Z",
       "status": "NO_ACTION",
-      "symbol": "OIL"
+      "symbol": "MRK"
     },
     {
       "action": "open",
@@ -1294,18 +1351,19 @@
       },
       "confluenceScore": 92.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8898,
-      "diagnostic": "New MRK entry blocked by hard veto(es): ['News-sentiment alignment guard: 24h net sentiment (+0.082 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: decay-weighted sentiment (+0.376 >= +0.020) opposes short entry.', 'Intraday market-breadth filter: 91% of watchlist is intraday bullish (>= 60%); blocking new equity short.', 'Equity trend-strength veto: ADX(14) 16.5 < 18.0 (choppy/range-bound market).']",
-      "direction": "sellShort",
+      "convictionScore": 1.0,
+      "diagnostic": "Open AMD position 3657948096 (buy, P/L=+5.47%, R=+0.59) is healthy; holding.",
+      "direction": "buy",
       "hardVetoes": [
-        "News-sentiment alignment guard: 24h net sentiment (+0.082 >= +0.020) opposes short entry.",
-        "News-sentiment alignment guard: decay-weighted sentiment (+0.376 >= +0.020) opposes short entry.",
-        "Intraday market-breadth filter: 91% of watchlist is intraday bullish (>= 60%)",
-        "blocking new equity short.",
-        "Equity trend-strength veto: ADX(14) 16.5 < 18.0 (choppy/range-bound market)."
+        "Overbought momentum veto: RSI(14) is 72.0 >= 70.0 (extreme exhaustion)",
+        "blocking new long entry.",
+        "Pullback proximity guard: AMD extended 1.43x ATR beyond EMA20 (RVOL=1.20x, ADX=23.6)",
+        "wait for pullback <= 1.25x ATR.",
+        "Intraday extension guard: AMD already up +9.86% today (>= +2.5% chasing limit, RSI=72.0)",
+        "blocking extended long entry."
       ],
       "hasHardVetoes": true,
-      "instrumentId": 1027,
+      "instrumentId": 1832,
       "isFallbackSentiment": false,
       "parityChecks": {
         "allPassed": true,
@@ -1316,9 +1374,65 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_mrk_1027_20261216T184809Z",
+      "snapshotId": "snap_amd_1832_20261216T185245Z",
       "status": "NO_ACTION",
-      "symbol": "MRK"
+      "symbol": "AMD"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 12.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 10.0
+        }
+      },
+      "confluenceScore": 87.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 1.0,
+      "diagnostic": "New MU entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 65.9 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Intraday extension guard: MU already up +7.62% today (>= +2.5% chasing limit, RSI=65.9); blocking extended long entry.', \"Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).\", 'Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on MU.']",
+      "direction": "buy",
+      "hardVetoes": [
+        "Overbought momentum veto: RSI(14) is 65.9 >= 60.0 without directional tier-1 catalyst",
+        "blocking new long entry at extended levels.",
+        "Intraday extension guard: MU already up +7.62% today (>= +2.5% chasing limit, RSI=65.9)",
+        "blocking extended long entry.",
+        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).",
+        "Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).",
+        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
+        "pacing correlated equity entries on MU."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1130,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_mu_1130_20261216T185238Z",
+      "status": "NO_ACTION",
+      "symbol": "MU"
     },
     {
       "action": "open",
@@ -1347,8 +1461,8 @@
       },
       "confluenceScore": 84.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9434,
-      "diagnostic": "**`DECISION_EMITTED`** (`OPEN`)",
+      "convictionScore": 1.0,
+      "diagnostic": "Open ORCL position 3658031089 (buy, P/L=+0.26%, R=+0.02) is healthy; holding.",
       "direction": "buy",
       "hardVetoes": [],
       "hasHardVetoes": false,
@@ -1363,8 +1477,8 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_orcl_1135_20261216T184759Z",
-      "status": "DECISION_EMITTED",
+      "snapshotId": "snap_orcl_1135_20261216T185238Z",
+      "status": "NO_ACTION",
       "symbol": "ORCL"
     },
     {
@@ -1394,17 +1508,74 @@
       },
       "confluenceScore": 84.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8004,
-      "diagnostic": "New TXN entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 60.5 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'News-sentiment alignment guard: 24h net sentiment (-0.146 <= -0.020) opposes long entry.', 'News-sentiment alignment guard: decay-weighted sentiment (-0.104 <= -0.020) opposes long entry.', 'Intraday extension guard: TXN already up +4.45% today (>= +2.5% chasing limit, RSI=60.5); blocking extended long entry.', \"Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).\"]",
+      "convictionScore": 0.8588,
+      "diagnostic": "New HOOD entry blocked by hard veto(es): ['Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on HOOD.', 'Equity trend-strength veto: ADX(14) 16.2 < 18.0 (choppy/range-bound market).', 'Equity 4h HTF alignment veto: 4h trend is bearish; blocking counter-trend long entry on HOOD.']",
       "direction": "buy",
       "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 60.5 >= 60.0 without directional tier-1 catalyst",
+        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
+        "pacing correlated equity entries on HOOD.",
+        "Equity trend-strength veto: ADX(14) 16.2 < 18.0 (choppy/range-bound market).",
+        "Equity 4h HTF alignment veto: 4h trend is bearish",
+        "blocking counter-trend long entry on HOOD."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 9272,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_hood_9272_20261216T185253Z",
+      "status": "NO_ACTION",
+      "symbol": "HOOD"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 15.0
+        }
+      },
+      "confluenceScore": 84.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.8003,
+      "diagnostic": "New TXN entry blocked by hard veto(es): ['Post-headline spread stabilization guard: spread (0.117%) exceeds threshold (0.10%) following surprise catalyst.', 'Overbought momentum veto: RSI(14) is 65.7 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'News-sentiment alignment guard: 24h net sentiment (-0.146 <= -0.020) opposes long entry.', 'News-sentiment alignment guard: decay-weighted sentiment (-0.104 <= -0.020) opposes long entry.', 'Intraday extension guard: TXN already up +5.22% today (>= +2.5% chasing limit, RSI=65.7); blocking extended long entry.', \"Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).\", 'Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on TXN.']",
+      "direction": "buy",
+      "hardVetoes": [
+        "Post-headline spread stabilization guard: spread (0.117%) exceeds threshold (0.10%) following surprise catalyst.",
+        "Overbought momentum veto: RSI(14) is 65.7 >= 60.0 without directional tier-1 catalyst",
         "blocking new long entry at extended levels.",
         "News-sentiment alignment guard: 24h net sentiment (-0.146 <= -0.020) opposes long entry.",
         "News-sentiment alignment guard: decay-weighted sentiment (-0.104 <= -0.020) opposes long entry.",
-        "Intraday extension guard: TXN already up +4.45% today (>= +2.5% chasing limit, RSI=60.5)",
+        "Intraday extension guard: TXN already up +5.22% today (>= +2.5% chasing limit, RSI=65.7)",
         "blocking extended long entry.",
-        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2)."
+        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).",
+        "Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).",
+        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
+        "pacing correlated equity entries on TXN."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1634,
@@ -1418,7 +1589,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_txn_1634_20261216T184807Z",
+      "snapshotId": "snap_txn_1634_20261216T185247Z",
       "status": "NO_ACTION",
       "symbol": "TXN"
     },
@@ -1450,7 +1621,7 @@
       "confluenceScore": 81.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 1.0,
-      "diagnostic": "Open CAT position 3657945186 (buy, P/L=-2.55%, R=-0.47) is healthy; holding.",
+      "diagnostic": "Open CAT position 3657945186 (buy, P/L=-2.07%, R=-0.38) is healthy; holding.",
       "direction": "buy",
       "hardVetoes": [],
       "hasHardVetoes": false,
@@ -1465,7 +1636,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_cat_1012_20261216T184800Z",
+      "snapshotId": "snap_cat_1012_20261216T185239Z",
       "status": "NO_ACTION",
       "symbol": "CAT"
     },
@@ -1496,11 +1667,16 @@
       },
       "confluenceScore": 81.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9899,
-      "diagnostic": "New META entry blocked by hard veto(es): ['Equity trend-strength veto: ADX(14) 12.8 < 18.0 (choppy/range-bound market).']",
+      "convictionScore": 1.0,
+      "diagnostic": "New META entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 61.0 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on META.', 'Equity trend-strength veto: ADX(14) 14.0 < 18.0 (choppy/range-bound market).']",
       "direction": "buy",
       "hardVetoes": [
-        "Equity trend-strength veto: ADX(14) 12.8 < 18.0 (choppy/range-bound market)."
+        "Overbought momentum veto: RSI(14) is 61.0 >= 60.0 without directional tier-1 catalyst",
+        "blocking new long entry at extended levels.",
+        "Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).",
+        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
+        "pacing correlated equity entries on META.",
+        "Equity trend-strength veto: ADX(14) 14.0 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1003,
@@ -1514,7 +1690,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_meta_1003_20261216T184811Z",
+      "snapshotId": "snap_meta_1003_20261216T185251Z",
       "status": "NO_ACTION",
       "symbol": "META"
     },
@@ -1545,64 +1721,19 @@
       },
       "confluenceScore": 81.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8014,
-      "diagnostic": "New GOOGL entry blocked by hard veto(es): ['Equity 4h HTF alignment veto: 4h trend is bearish; blocking counter-trend long entry on GOOGL.']",
+      "convictionScore": 0.9149,
+      "diagnostic": "New ASML entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 60.2 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Intraday extension guard: ASML already up +4.71% today (>= +2.5% chasing limit, RSI=60.2); blocking extended long entry.', \"Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).\", 'Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on ASML.', 'Equity trend-strength veto: ADX(14) 16.4 < 18.0 (choppy/range-bound market).']",
       "direction": "buy",
       "hardVetoes": [
-        "Equity 4h HTF alignment veto: 4h trend is bearish",
-        "blocking counter-trend long entry on GOOGL."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 6434,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_googl_6434_20261216T184809Z",
-      "status": "NO_ACTION",
-      "symbol": "GOOGL"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 12.0
-        }
-      },
-      "confluenceScore": 78.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.9145,
-      "diagnostic": "New ASML entry blocked by hard veto(es): ['Intraday extension guard: ASML already up +3.84% today (>= +3.0% chasing limit, RSI=53.2); blocking extended long entry.', \"Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).\", 'Equity trend-strength veto: ADX(14) 15.2 < 18.0 (choppy/range-bound market).']",
-      "direction": "buy",
-      "hardVetoes": [
-        "Intraday extension guard: ASML already up +3.84% today (>= +3.0% chasing limit, RSI=53.2)",
+        "Overbought momentum veto: RSI(14) is 60.2 >= 60.0 without directional tier-1 catalyst",
+        "blocking new long entry at extended levels.",
+        "Intraday extension guard: ASML already up +4.71% today (>= +2.5% chasing limit, RSI=60.2)",
         "blocking extended long entry.",
         "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).",
-        "Equity trend-strength veto: ADX(14) 15.2 < 18.0 (choppy/range-bound market)."
+        "Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).",
+        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
+        "pacing correlated equity entries on ASML.",
+        "Equity trend-strength veto: ADX(14) 16.4 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 4244,
@@ -1616,59 +1747,9 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_asml_4244_20261216T184806Z",
+      "snapshotId": "snap_asml_4244_20261216T185245Z",
       "status": "NO_ACTION",
       "symbol": "ASML"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 12.0
-        }
-      },
-      "confluenceScore": 78.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.9124,
-      "diagnostic": "Open GS position 3657972350 (buy, P/L=+1.86%, R=+0.51) is healthy; holding.",
-      "direction": "buy",
-      "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 65.7 >= 60.0 without directional tier-1 catalyst",
-        "blocking new long entry at extended levels."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1467,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_gs_1467_20261216T184801Z",
-      "status": "NO_ACTION",
-      "symbol": "GS"
     },
     {
       "action": "open",
@@ -1697,11 +1778,15 @@
       },
       "confluenceScore": 77.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8985,
-      "diagnostic": "Ranked #2 open candidate (confluence=77.00); deferred behind #1 ORCL (confluence=84.00) for this cycle.",
+      "convictionScore": 0.9678,
+      "diagnostic": "New CRWD entry blocked by hard veto(es): ['Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on CRWD.']",
       "direction": "buy",
-      "hardVetoes": [],
-      "hasHardVetoes": false,
+      "hardVetoes": [
+        "Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).",
+        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
+        "pacing correlated equity entries on CRWD."
+      ],
+      "hasHardVetoes": true,
       "instrumentId": 5506,
       "isFallbackSentiment": false,
       "parityChecks": {
@@ -1713,8 +1798,8 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_crwd_5506_20261216T184812Z",
-      "status": "DECISION_EMITTED",
+      "snapshotId": "snap_crwd_5506_20261216T185252Z",
+      "status": "NO_ACTION",
       "symbol": "CRWD"
     },
     {
@@ -1723,7 +1808,7 @@
       "confluenceBreakdown": {
         "momentum": {
           "max": 15.0,
-          "score": 10.0
+          "score": 7.0
         },
         "regimeAndNews": {
           "max": 35.0,
@@ -1739,23 +1824,25 @@
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 5.0
+          "score": 10.0
         }
       },
-      "confluenceScore": 74.0,
+      "confluenceScore": 76.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 1.0,
-      "diagnostic": "New MU entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 62.1 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Intraday extension guard: MU already up +6.73% today (>= +2.5% chasing limit, RSI=62.1); blocking extended long entry.', \"Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).\"]",
+      "convictionScore": 0.8893,
+      "diagnostic": "New GOOGL entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 63.3 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on GOOGL.', 'Equity 4h HTF alignment veto: 4h trend is bearish; blocking counter-trend long entry on GOOGL.']",
       "direction": "buy",
       "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 62.1 >= 60.0 without directional tier-1 catalyst",
+        "Overbought momentum veto: RSI(14) is 63.3 >= 60.0 without directional tier-1 catalyst",
         "blocking new long entry at extended levels.",
-        "Intraday extension guard: MU already up +6.73% today (>= +2.5% chasing limit, RSI=62.1)",
-        "blocking extended long entry.",
-        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2)."
+        "Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).",
+        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
+        "pacing correlated equity entries on GOOGL.",
+        "Equity 4h HTF alignment veto: 4h trend is bearish",
+        "blocking counter-trend long entry on GOOGL."
       ],
       "hasHardVetoes": true,
-      "instrumentId": 1130,
+      "instrumentId": 6434,
       "isFallbackSentiment": false,
       "parityChecks": {
         "allPassed": true,
@@ -1766,59 +1853,9 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_mu_1130_20261216T184758Z",
+      "snapshotId": "snap_googl_6434_20261216T185249Z",
       "status": "NO_ACTION",
-      "symbol": "MU"
-    },
-    {
-      "action": "hold",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 24.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 12.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 5.0
-        }
-      },
-      "confluenceScore": 71.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.12,
-      "diagnostic": "New HOOD entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'Equity trend-strength veto: ADX(14) 14.9 < 18.0 (choppy/range-bound market).']",
-      "direction": "neutral",
-      "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15).",
-        "Equity trend-strength veto: ADX(14) 14.9 < 18.0 (choppy/range-bound market)."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 9272,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_hood_9272_20261216T184813Z",
-      "status": "NO_ACTION",
-      "symbol": "HOOD"
+      "symbol": "GOOGL"
     },
     {
       "action": "open",
@@ -1847,16 +1884,21 @@
       },
       "confluenceScore": 69.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9528,
-      "diagnostic": "New ARM entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 61.5 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', '1h sentiment velocity guard: velocity_1h (-0.253 <= -0.250) opposes long entry.', 'Intraday extension guard: ARM already up +7.38% today (>= +2.5% chasing limit, RSI=61.5); blocking extended long entry.', \"Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).\"]",
+      "convictionScore": 0.9524,
+      "diagnostic": "New ARM entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 69.5 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', '1h sentiment velocity guard: velocity_1h (-0.255 <= -0.250) opposes long entry.', 'Pullback proximity guard: ARM extended 1.36x ATR beyond EMA20 (RVOL=0.80x, ADX=38.1); wait for pullback <= 1.00x ATR.', 'Intraday extension guard: ARM already up +9.16% today (>= +2.5% chasing limit, RSI=69.5); blocking extended long entry.', \"Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).\", 'Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on ARM.']",
       "direction": "buy",
       "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 61.5 >= 60.0 without directional tier-1 catalyst",
+        "Overbought momentum veto: RSI(14) is 69.5 >= 60.0 without directional tier-1 catalyst",
         "blocking new long entry at extended levels.",
-        "1h sentiment velocity guard: velocity_1h (-0.253 <= -0.250) opposes long entry.",
-        "Intraday extension guard: ARM already up +7.38% today (>= +2.5% chasing limit, RSI=61.5)",
+        "1h sentiment velocity guard: velocity_1h (-0.255 <= -0.250) opposes long entry.",
+        "Pullback proximity guard: ARM extended 1.36x ATR beyond EMA20 (RVOL=0.80x, ADX=38.1)",
+        "wait for pullback <= 1.00x ATR.",
+        "Intraday extension guard: ARM already up +9.16% today (>= +2.5% chasing limit, RSI=69.5)",
         "blocking extended long entry.",
-        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2)."
+        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).",
+        "Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).",
+        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
+        "pacing correlated equity entries on ARM."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1365,
@@ -1870,7 +1912,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_arm_1365_20261216T184806Z",
+      "snapshotId": "snap_arm_1365_20261216T185246Z",
       "status": "NO_ACTION",
       "symbol": "ARM"
     },
@@ -1901,15 +1943,20 @@
       },
       "confluenceScore": 69.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9049,
-      "diagnostic": "New QCOM entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 67.3 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Intraday extension guard: QCOM already up +5.78% today (>= +2.5% chasing limit, RSI=67.3); blocking extended long entry.', \"Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).\"]",
+      "convictionScore": 0.9367,
+      "diagnostic": "New QCOM entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 72.8 >= 70.0 (extreme exhaustion); blocking new long entry.', 'Pullback proximity guard: QCOM extended 1.13x ATR beyond EMA20 (RVOL=0.80x, ADX=34.4); wait for pullback <= 1.00x ATR.', 'Intraday extension guard: QCOM already up +6.67% today (>= +2.5% chasing limit, RSI=72.8); blocking extended long entry.', \"Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).\", 'Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on QCOM.']",
       "direction": "buy",
       "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 67.3 >= 60.0 without directional tier-1 catalyst",
-        "blocking new long entry at extended levels.",
-        "Intraday extension guard: QCOM already up +5.78% today (>= +2.5% chasing limit, RSI=67.3)",
+        "Overbought momentum veto: RSI(14) is 72.8 >= 70.0 (extreme exhaustion)",
+        "blocking new long entry.",
+        "Pullback proximity guard: QCOM extended 1.13x ATR beyond EMA20 (RVOL=0.80x, ADX=34.4)",
+        "wait for pullback <= 1.00x ATR.",
+        "Intraday extension guard: QCOM already up +6.67% today (>= +2.5% chasing limit, RSI=72.8)",
         "blocking extended long entry.",
-        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2)."
+        "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).",
+        "Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).",
+        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
+        "pacing correlated equity entries on QCOM."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1485,
@@ -1923,9 +1970,114 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_qcom_1485_20261216T184810Z",
+      "snapshotId": "snap_qcom_1485_20261216T185250Z",
       "status": "NO_ACTION",
       "symbol": "QCOM"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 3.0
+        }
+      },
+      "confluenceScore": 69.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.8873,
+      "diagnostic": "Open GS position 3657972350 (buy, P/L=+2.34%, R=+0.64) is healthy; holding.",
+      "direction": "buy",
+      "hardVetoes": [
+        "Overbought momentum veto: RSI(14) is 71.9 >= 70.0 (extreme exhaustion)",
+        "blocking new long entry.",
+        "1h sentiment velocity guard: velocity_1h (-0.366 <= -0.250) opposes long entry.",
+        "Pullback proximity guard: GS extended 1.46x ATR beyond EMA20 (RVOL=0.80x, ADX=20.5)",
+        "wait for pullback <= 1.25x ATR."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1467,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_gs_1467_20261216T185240Z",
+      "status": "NO_ACTION",
+      "symbol": "GS"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 23.57
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 10.0
+        }
+      },
+      "confluenceScore": 67.57,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.964,
+      "diagnostic": "New PLTR entry blocked by hard veto(es): ['Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on PLTR.', 'Equity trend-strength veto: ADX(14) 17.9 < 18.0 (choppy/range-bound market).']",
+      "direction": "buy",
+      "hardVetoes": [
+        "Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).",
+        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
+        "pacing correlated equity entries on PLTR.",
+        "Equity trend-strength veto: ADX(14) 17.9 < 18.0 (choppy/range-bound market)."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 7991,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_pltr_7991_20261216T185243Z",
+      "status": "NO_ACTION",
+      "symbol": "PLTR"
     },
     {
       "action": "hold",
@@ -1955,12 +2107,13 @@
       "confluenceScore": 63.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.12,
-      "diagnostic": "New NVDA entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', \"Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).\", 'Equity trend-strength veto: ADX(14) 15.5 < 18.0 (choppy/range-bound market).']",
+      "diagnostic": "New NVDA entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', \"Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).\", 'Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).', 'Equity trend-strength veto: ADX(14) 17.8 < 18.0 (choppy/range-bound market).']",
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
         "Sector concentration veto: 2 open position(s) and 0 pending order(s) already active in sector 'semiconductors' (max=2).",
-        "Equity trend-strength veto: ADX(14) 15.5 < 18.0 (choppy/range-bound market)."
+        "Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).",
+        "Equity trend-strength veto: ADX(14) 17.8 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1137,
@@ -1974,7 +2127,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_nvda_1137_20261216T184545Z",
+      "snapshotId": "snap_nvda_1137_20261216T185237Z",
       "status": "NO_ACTION",
       "symbol": "NVDA"
     },
@@ -2006,10 +2159,11 @@
       "confluenceScore": 63.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.12,
-      "diagnostic": "New AMZN entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).']",
+      "diagnostic": "New AMZN entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).']",
       "direction": "neutral",
       "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15)."
+        "Signal direction is neutral (no directional edge > 0.15).",
+        "Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1005,
@@ -2023,60 +2177,9 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_amzn_1005_20261216T184811Z",
+      "snapshotId": "snap_amzn_1005_20261216T185251Z",
       "status": "NO_ACTION",
       "symbol": "AMZN"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 18.3
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 12.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 3.0
-        }
-      },
-      "confluenceScore": 60.3,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.8388,
-      "diagnostic": "New COP entry blocked by hard veto(es): ['Equity trend-strength veto: ADX(14) 13.8 < 18.0 (choppy/range-bound market).', 'Equity 4h HTF alignment veto: 4h trend is bearish; blocking counter-trend long entry on COP.']",
-      "direction": "buy",
-      "hardVetoes": [
-        "Equity trend-strength veto: ADX(14) 13.8 < 18.0 (choppy/range-bound market).",
-        "Equity 4h HTF alignment veto: 4h trend is bearish",
-        "blocking counter-trend long entry on COP."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1510,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_cop_1510_20261216T184808Z",
-      "status": "NO_ACTION",
-      "symbol": "COP"
     },
     {
       "action": "hold",
@@ -2123,107 +2226,9 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_ms_1976_20261216T184802Z",
+      "snapshotId": "snap_ms_1976_20261216T185241Z",
       "status": "NO_ACTION",
       "symbol": "MS"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 22.85
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 3.0
-        }
-      },
-      "confluenceScore": 59.85,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.8975,
-      "diagnostic": "New PLTR entry blocked by hard veto(es): ['1h sentiment velocity guard: velocity_1h (-0.501 <= -0.250) opposes long entry.']",
-      "direction": "buy",
-      "hardVetoes": [
-        "1h sentiment velocity guard: velocity_1h (-0.501 <= -0.250) opposes long entry."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 7991,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_pltr_7991_20261216T184804Z",
-      "status": "NO_ACTION",
-      "symbol": "PLTR"
-    },
-    {
-      "action": "hold",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 19.74
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 5.0
-        }
-      },
-      "confluenceScore": 58.74,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.12,
-      "diagnostic": "New SHOP entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).']",
-      "direction": "neutral",
-      "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15)."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 4148,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_shop_4148_20261216T184805Z",
-      "status": "NO_ACTION",
-      "symbol": "SHOP"
     },
     {
       "action": "open",
@@ -2253,10 +2258,14 @@
       "confluenceScore": 58.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.4,
-      "diagnostic": "Open INTC position 3657939750 (buy, P/L=-0.94%, R=-0.14) is healthy; holding.",
+      "diagnostic": "Open INTC position 3657939750 (buy, P/L=+0.07%, R=+0.01) is healthy; holding.",
       "direction": "buy",
       "hardVetoes": [
-        "1h sentiment velocity guard: velocity_1h (-1.544 <= -0.250) opposes long entry."
+        "Overbought momentum veto: RSI(14) is 61.3 >= 60.0 without directional tier-1 catalyst",
+        "blocking new long entry at extended levels.",
+        "1h sentiment velocity guard: velocity_1h (-1.538 <= -0.250) opposes long entry.",
+        "Intraday extension guard: INTC already up +3.89% today (>= +2.5% chasing limit, RSI=61.3)",
+        "blocking extended long entry."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1021,
@@ -2270,14 +2279,117 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_intc_1021_20261216T184802Z",
+      "snapshotId": "snap_intc_1021_20261216T185241Z",
       "status": "NO_ACTION",
       "symbol": "INTC"
+    },
+    {
+      "action": "hold",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 19.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 5.0
+        }
+      },
+      "confluenceScore": 58.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.12,
+      "diagnostic": "New SHOP entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3).']",
+      "direction": "neutral",
+      "hardVetoes": [
+        "Signal direction is neutral (no directional edge > 0.15).",
+        "Cross-sector tech concentration veto: 3 open position(s) and 0 pending order(s) already active across semiconductors/tech_software (max=3)."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 4148,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_shop_4148_20261216T185244Z",
+      "status": "NO_ACTION",
+      "symbol": "SHOP"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 18.67
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 3.0
+        }
+      },
+      "confluenceScore": 52.67,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.839,
+      "diagnostic": "New COP entry blocked by hard veto(es): ['Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on COP.', 'Equity trend-strength veto: ADX(14) 13.9 < 18.0 (choppy/range-bound market).', 'Equity 4h HTF alignment veto: 4h trend is bearish; blocking counter-trend long entry on COP.']",
+      "direction": "buy",
+      "hardVetoes": [
+        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
+        "pacing correlated equity entries on COP.",
+        "Equity trend-strength veto: ADX(14) 13.9 < 18.0 (choppy/range-bound market).",
+        "Equity 4h HTF alignment veto: 4h trend is bearish",
+        "blocking counter-trend long entry on COP."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1510,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_cop_1510_20261216T185247Z",
+      "status": "NO_ACTION",
+      "symbol": "COP"
     }
   ],
-  "snapshotId": "snap_amd_1832_20261216T184805Z",
-  "status": "DECISION_EMITTED",
-  "topCandidate": "AMD",
+  "snapshotId": "snap_oil_17_20261216T185237Z",
+  "status": "NO_ACTION",
+  "topCandidate": "OIL",
   "watchlist": [
     "OIL",
     "NVDA",
