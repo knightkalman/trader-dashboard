@@ -15,20 +15,120 @@
     },
     "volatilityRvol": {
       "max": 15.0,
-      "score": 4.0
+      "score": 20.0
     },
     "windowAndHtf": {
       "max": 20.0,
       "score": 15.0
     }
   },
-  "confluenceScore": 84.0,
+  "confluenceScore": 100.0,
   "confluenceThreshold": 75.0,
-  "cycleTimestamp": "2026-12-17T14:03:26Z",
-  "diagnostic": "New MU entry blocked by hard veto(es): ['Intraday extension guard: MU already up +7.87% today (>= +3.0% chasing limit, RSI=42.8); blocking extended long entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on MU.']",
+  "cycleTimestamp": "2026-12-17T14:12:52Z",
+  "diagnostic": "New AMD entry blocked by hard veto(es): ['Abnormal Oil Signal WTI vs eToro price divergence (3.42% > 2.50% limit).', 'Intraday extension guard: AMD already up +9.30% today (>= +3.0% chasing limit, RSI=53.4); blocking extended long entry.']",
   "dispatchChannel": "inline_prepare",
   "evaluations": {
     "AMD": {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 15.0
+        }
+      },
+      "confluenceScore": 100.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 1.0,
+      "diagnostic": "New AMD entry blocked by hard veto(es): ['Abnormal Oil Signal WTI vs eToro price divergence (3.42% > 2.50% limit).', 'Intraday extension guard: AMD already up +9.30% today (>= +3.0% chasing limit, RSI=53.4); blocking extended long entry.']",
+      "direction": "buy",
+      "hardVetoes": [
+        "Abnormal Oil Signal WTI vs eToro price divergence (3.42% > 2.50% limit).",
+        "Intraday extension guard: AMD already up +9.30% today (>= +3.0% chasing limit, RSI=53.4)",
+        "blocking extended long entry."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1832,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_amd_1832_20261217T141211Z",
+      "status": "NO_ACTION",
+      "symbol": "AMD"
+    },
+    "AMZN": {
+      "action": "hold",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 24.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 5.0
+        }
+      },
+      "confluenceScore": 76.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.12,
+      "diagnostic": "New AMZN entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).']",
+      "direction": "neutral",
+      "hardVetoes": [
+        "Signal direction is neutral (no directional edge > 0.15)."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1005,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_amzn_1005_20261217T141216Z",
+      "status": "NO_ACTION",
+      "symbol": "AMZN"
+    },
+    "ARM": {
       "action": "open",
       "assessmentProvider": "llm",
       "confluenceBreakdown": {
@@ -56,119 +156,14 @@
       "confluenceScore": 84.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 1.0,
-      "diagnostic": "New AMD entry blocked by hard veto(es): ['Abnormal Oil Signal WTI vs eToro price divergence (3.27% > 2.50% limit).', 'Intraday extension guard: AMD already up +9.30% today (>= +3.0% chasing limit, RSI=50.9); blocking extended long entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on AMD.']",
+      "diagnostic": "New ARM entry blocked by hard veto(es): ['Abnormal Oil Signal WTI vs eToro price divergence (7.59% > 2.50% limit).', 'Overbought momentum veto: RSI(14) is 61.1 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Intraday extension guard: ARM already up +9.17% today (>= +2.5% chasing limit, RSI=61.1); blocking extended long entry.']",
       "direction": "buy",
       "hardVetoes": [
-        "Abnormal Oil Signal WTI vs eToro price divergence (3.27% > 2.50% limit).",
-        "Intraday extension guard: AMD already up +9.30% today (>= +3.0% chasing limit, RSI=50.9)",
-        "blocking extended long entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on AMD."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1832,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_amd_1832_20261217T140244Z",
-      "status": "NO_ACTION",
-      "symbol": "AMD"
-    },
-    "AMZN": {
-      "action": "hold",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 24.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 5.0
-        }
-      },
-      "confluenceScore": 60.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.12,
-      "diagnostic": "New AMZN entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).']",
-      "direction": "neutral",
-      "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15)."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1005,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_amzn_1005_20261217T140251Z",
-      "status": "NO_ACTION",
-      "symbol": "AMZN"
-    },
-    "ARM": {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 0.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 15.0
-        }
-      },
-      "confluenceScore": 64.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 1.0,
-      "diagnostic": "New ARM entry blocked by hard veto(es): ['Abnormal Oil Signal WTI vs eToro price divergence (7.95% > 2.50% limit).', 'eToro spread (0.173%) exceeds hard cap (0.15%).', 'Overbought momentum veto: RSI(14) is 64.0 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Intraday extension guard: ARM already up +9.17% today (>= +2.5% chasing limit, RSI=64.0); blocking extended long entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on ARM.']",
-      "direction": "buy",
-      "hardVetoes": [
-        "Abnormal Oil Signal WTI vs eToro price divergence (7.95% > 2.50% limit).",
-        "eToro spread (0.173%) exceeds hard cap (0.15%).",
-        "Overbought momentum veto: RSI(14) is 64.0 >= 60.0 without directional tier-1 catalyst",
+        "Abnormal Oil Signal WTI vs eToro price divergence (7.59% > 2.50% limit).",
+        "Overbought momentum veto: RSI(14) is 61.1 >= 60.0 without directional tier-1 catalyst",
         "blocking new long entry at extended levels.",
-        "Intraday extension guard: ARM already up +9.17% today (>= +2.5% chasing limit, RSI=64.0)",
-        "blocking extended long entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on ARM."
+        "Intraday extension guard: ARM already up +9.17% today (>= +2.5% chasing limit, RSI=61.1)",
+        "blocking extended long entry."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1365,
@@ -182,7 +177,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_arm_1365_20261217T140246Z",
+      "snapshotId": "snap_arm_1365_20261217T141212Z",
       "status": "NO_ACTION",
       "symbol": "ARM"
     },
@@ -214,15 +209,15 @@
       "confluenceScore": 58.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.4,
-      "diagnostic": "New ASML entry blocked by hard veto(es): ['Abnormal Oil Signal WTI vs eToro price divergence (3.31% > 2.50% limit).', '1h sentiment velocity guard: velocity_1h (-0.355 <= -0.250) opposes long entry.', 'Intraday extension guard: ASML already up +4.52% today (>= +3.0% chasing limit, RSI=56.2); blocking extended long entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on ASML.']",
+      "diagnostic": "New ASML entry blocked by hard veto(es): ['Abnormal Oil Signal WTI vs eToro price divergence (3.52% > 2.50% limit).', 'Overbought momentum veto: RSI(14) is 60.1 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', '1h sentiment velocity guard: velocity_1h (-0.355 <= -0.250) opposes long entry.', 'Intraday extension guard: ASML already up +4.52% today (>= +2.5% chasing limit, RSI=60.1); blocking extended long entry.']",
       "direction": "buy",
       "hardVetoes": [
-        "Abnormal Oil Signal WTI vs eToro price divergence (3.31% > 2.50% limit).",
+        "Abnormal Oil Signal WTI vs eToro price divergence (3.52% > 2.50% limit).",
+        "Overbought momentum veto: RSI(14) is 60.1 >= 60.0 without directional tier-1 catalyst",
+        "blocking new long entry at extended levels.",
         "1h sentiment velocity guard: velocity_1h (-0.355 <= -0.250) opposes long entry.",
-        "Intraday extension guard: ASML already up +4.52% today (>= +3.0% chasing limit, RSI=56.2)",
-        "blocking extended long entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on ASML."
+        "Intraday extension guard: ASML already up +4.52% today (>= +2.5% chasing limit, RSI=60.1)",
+        "blocking extended long entry."
       ],
       "hasHardVetoes": true,
       "instrumentId": 4244,
@@ -236,7 +231,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_asml_4244_20261217T140245Z",
+      "snapshotId": "snap_asml_4244_20261217T141212Z",
       "status": "NO_ACTION",
       "symbol": "ASML"
     },
@@ -258,27 +253,26 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 4.0
+          "score": 12.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 3.0
         }
       },
-      "confluenceScore": 52.0,
+      "confluenceScore": 60.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8452,
-      "diagnostic": "New CAT entry blocked by hard veto(es): ['eToro spread (0.351%) exceeds hard cap (0.15%).', 'Overbought momentum veto: RSI(14) is 63.3 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', '1h sentiment velocity guard: velocity_1h (-0.463 <= -0.250) opposes long entry.', 'Intraday extension guard: CAT already up +3.05% today (>= +2.5% chasing limit, RSI=63.3); blocking extended long entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on CAT.']",
+      "convictionScore": 0.8481,
+      "diagnostic": "New CAT entry blocked by hard veto(es): ['Abnormal Oil Signal WTI vs eToro price divergence (2.89% > 2.50% limit).', 'eToro spread (0.495%) exceeds hard cap (0.15%).', 'Overbought momentum veto: RSI(14) is 69.7 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', '1h sentiment velocity guard: velocity_1h (-0.464 <= -0.250) opposes long entry.', 'Intraday extension guard: CAT already up +3.05% today (>= +2.5% chasing limit, RSI=69.7); blocking extended long entry.']",
       "direction": "buy",
       "hardVetoes": [
-        "eToro spread (0.351%) exceeds hard cap (0.15%).",
-        "Overbought momentum veto: RSI(14) is 63.3 >= 60.0 without directional tier-1 catalyst",
+        "Abnormal Oil Signal WTI vs eToro price divergence (2.89% > 2.50% limit).",
+        "eToro spread (0.495%) exceeds hard cap (0.15%).",
+        "Overbought momentum veto: RSI(14) is 69.7 >= 60.0 without directional tier-1 catalyst",
         "blocking new long entry at extended levels.",
-        "1h sentiment velocity guard: velocity_1h (-0.463 <= -0.250) opposes long entry.",
-        "Intraday extension guard: CAT already up +3.05% today (>= +2.5% chasing limit, RSI=63.3)",
-        "blocking extended long entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on CAT."
+        "1h sentiment velocity guard: velocity_1h (-0.464 <= -0.250) opposes long entry.",
+        "Intraday extension guard: CAT already up +3.05% today (>= +2.5% chasing limit, RSI=69.7)",
+        "blocking extended long entry."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1012,
@@ -292,7 +286,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_cat_1012_20261217T140238Z",
+      "snapshotId": "snap_cat_1012_20261217T141205Z",
       "status": "NO_ACTION",
       "symbol": "CAT"
     },
@@ -318,18 +312,17 @@
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 8.0
+          "score": 3.0
         }
       },
-      "confluenceScore": 54.0,
+      "confluenceScore": 49.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9239,
-      "diagnostic": "New COP entry blocked by hard veto(es): ['eToro spread (0.407%) exceeds hard cap (0.15%).', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on COP.']",
+      "convictionScore": 0.8024,
+      "diagnostic": "New COP entry blocked by hard veto(es): ['eToro spread (0.502%) exceeds hard cap (0.15%).', '1h sentiment velocity guard: velocity_1h (-0.934 <= -0.250) opposes long entry.']",
       "direction": "buy",
       "hardVetoes": [
-        "eToro spread (0.407%) exceeds hard cap (0.15%).",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on COP."
+        "eToro spread (0.502%) exceeds hard cap (0.15%).",
+        "1h sentiment velocity guard: velocity_1h (-0.934 <= -0.250) opposes long entry."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1510,
@@ -343,7 +336,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_cop_1510_20261217T140247Z",
+      "snapshotId": "snap_cop_1510_20261217T141213Z",
       "status": "NO_ACTION",
       "symbol": "COP"
     },
@@ -374,15 +367,13 @@
       },
       "confluenceScore": 49.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8033,
-      "diagnostic": "New CRWD entry blocked by hard veto(es): ['Abnormal Oil Signal WTI vs eToro price divergence (2.55% > 2.50% limit).', 'eToro spread (0.302%) exceeds hard cap (0.15%).', '1h sentiment velocity guard: velocity_1h (-0.921 <= -0.250) opposes long entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on CRWD.']",
+      "convictionScore": 0.8065,
+      "diagnostic": "New CRWD entry blocked by hard veto(es): ['Abnormal Oil Signal WTI vs eToro price divergence (2.59% > 2.50% limit).', 'eToro spread (0.191%) exceeds hard cap (0.15%).', '1h sentiment velocity guard: velocity_1h (-0.941 <= -0.250) opposes long entry.']",
       "direction": "buy",
       "hardVetoes": [
-        "Abnormal Oil Signal WTI vs eToro price divergence (2.55% > 2.50% limit).",
-        "eToro spread (0.302%) exceeds hard cap (0.15%).",
-        "1h sentiment velocity guard: velocity_1h (-0.921 <= -0.250) opposes long entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on CRWD."
+        "Abnormal Oil Signal WTI vs eToro price divergence (2.59% > 2.50% limit).",
+        "eToro spread (0.191%) exceeds hard cap (0.15%).",
+        "1h sentiment velocity guard: velocity_1h (-0.941 <= -0.250) opposes long entry."
       ],
       "hasHardVetoes": true,
       "instrumentId": 5506,
@@ -396,7 +387,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_crwd_5506_20261217T140253Z",
+      "snapshotId": "snap_crwd_5506_20261217T141218Z",
       "status": "NO_ACTION",
       "symbol": "CRWD"
     },
@@ -418,17 +409,17 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 4.0
+          "score": 20.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 15.0
         }
       },
-      "confluenceScore": 81.0,
+      "confluenceScore": 97.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9651,
-      "diagnostic": "Open GOOGL position 3658221747 (buy, P/L=+0.01%, R=+0.00) is healthy; holding.",
+      "convictionScore": 0.9477,
+      "diagnostic": "Open GOOGL position 3658221747 (buy, P/L=-0.10%, R=-0.02) is healthy; holding.",
       "direction": "buy",
       "hardVetoes": [],
       "hasHardVetoes": false,
@@ -443,7 +434,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_googl_6434_20261217T140249Z",
+      "snapshotId": "snap_googl_6434_20261217T141215Z",
       "status": "NO_ACTION",
       "symbol": "GOOGL"
     },
@@ -469,21 +460,18 @@
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 3.0
+          "score": 15.0
         }
       },
-      "confluenceScore": 49.0,
+      "confluenceScore": 61.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9277,
-      "diagnostic": "New GS entry blocked by hard veto(es): ['eToro spread (0.354%) exceeds hard cap (0.15%).', 'Overbought momentum veto: RSI(14) is 63.1 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', '1h sentiment velocity guard: velocity_1h (-0.311 <= -0.250) opposes long entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on GS.']",
+      "convictionScore": 0.9813,
+      "diagnostic": "New GS entry blocked by hard veto(es): ['eToro spread (0.342%) exceeds hard cap (0.15%).', 'Overbought momentum veto: RSI(14) is 67.8 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.']",
       "direction": "buy",
       "hardVetoes": [
-        "eToro spread (0.354%) exceeds hard cap (0.15%).",
-        "Overbought momentum veto: RSI(14) is 63.1 >= 60.0 without directional tier-1 catalyst",
-        "blocking new long entry at extended levels.",
-        "1h sentiment velocity guard: velocity_1h (-0.311 <= -0.250) opposes long entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on GS."
+        "eToro spread (0.342%) exceeds hard cap (0.15%).",
+        "Overbought momentum veto: RSI(14) is 67.8 >= 60.0 without directional tier-1 catalyst",
+        "blocking new long entry at extended levels."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1467,
@@ -497,7 +485,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_gs_1467_20261217T140238Z",
+      "snapshotId": "snap_gs_1467_20261217T141206Z",
       "status": "NO_ACTION",
       "symbol": "GS"
     },
@@ -515,7 +503,7 @@
         },
         "spreadEfficiency": {
           "max": 15.0,
-          "score": 0.0
+          "score": 20.0
         },
         "volatilityRvol": {
           "max": 15.0,
@@ -526,16 +514,14 @@
           "score": 3.0
         }
       },
-      "confluenceScore": 52.0,
+      "confluenceScore": 72.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9702,
-      "diagnostic": "New HOOD entry blocked by hard veto(es): ['Abnormal Oil Signal WTI vs eToro price divergence (4.75% > 2.50% limit).', 'eToro spread (0.295%) exceeds hard cap (0.15%).', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on HOOD.']",
+      "convictionScore": 0.9311,
+      "diagnostic": "New HOOD entry blocked by hard veto(es): ['Abnormal Oil Signal WTI vs eToro price divergence (4.72% > 2.50% limit).', '1h sentiment velocity guard: velocity_1h (-0.501 <= -0.250) opposes long entry.']",
       "direction": "buy",
       "hardVetoes": [
-        "Abnormal Oil Signal WTI vs eToro price divergence (4.75% > 2.50% limit).",
-        "eToro spread (0.295%) exceeds hard cap (0.15%).",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on HOOD."
+        "Abnormal Oil Signal WTI vs eToro price divergence (4.72% > 2.50% limit).",
+        "1h sentiment velocity guard: velocity_1h (-0.501 <= -0.250) opposes long entry."
       ],
       "hasHardVetoes": true,
       "instrumentId": 9272,
@@ -549,7 +535,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_hood_9272_20261217T140254Z",
+      "snapshotId": "snap_hood_9272_20261217T141219Z",
       "status": "NO_ACTION",
       "symbol": "HOOD"
     },
@@ -571,23 +557,21 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 4.0
+          "score": 12.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 15.0
         }
       },
-      "confluenceScore": 84.0,
+      "confluenceScore": 92.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 1.0,
-      "diagnostic": "New INTC entry blocked by hard veto(es): ['Intraday extension guard: INTC already up +4.54% today (>= +3.0% chasing limit, RSI=42.8); blocking extended long entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on INTC.']",
+      "diagnostic": "New INTC entry blocked by hard veto(es): ['Intraday extension guard: INTC already up +4.54% today (>= +3.0% chasing limit, RSI=43.6); blocking extended long entry.']",
       "direction": "buy",
       "hardVetoes": [
-        "Intraday extension guard: INTC already up +4.54% today (>= +3.0% chasing limit, RSI=42.8)",
-        "blocking extended long entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on INTC."
+        "Intraday extension guard: INTC already up +4.54% today (>= +3.0% chasing limit, RSI=43.6)",
+        "blocking extended long entry."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1021,
@@ -601,324 +585,11 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_intc_1021_20261217T140240Z",
+      "snapshotId": "snap_intc_1021_20261217T141207Z",
       "status": "NO_ACTION",
       "symbol": "INTC"
     },
     "META": {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 0.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 3.0
-        }
-      },
-      "confluenceScore": 49.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.9048,
-      "diagnostic": "New META entry blocked by hard veto(es): ['eToro spread (0.180%) exceeds hard cap (0.15%).', 'Intraday extension guard: META already up +3.07% today (>= +3.0% chasing limit, RSI=53.7); blocking extended long entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on META.', 'Equity trend-strength veto: ADX(14) 16.5 < 18.0 (choppy/range-bound market).']",
-      "direction": "buy",
-      "hardVetoes": [
-        "eToro spread (0.180%) exceeds hard cap (0.15%).",
-        "Intraday extension guard: META already up +3.07% today (>= +3.0% chasing limit, RSI=53.7)",
-        "blocking extended long entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on META.",
-        "Equity trend-strength veto: ADX(14) 16.5 < 18.0 (choppy/range-bound market)."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1003,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_meta_1003_20261217T140252Z",
-      "status": "NO_ACTION",
-      "symbol": "META"
-    },
-    "MRK": {
-      "action": "hold",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 24.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 5.0
-        }
-      },
-      "confluenceScore": 63.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.12,
-      "diagnostic": "New MRK entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'Abnormal Oil Signal WTI vs eToro price divergence (2.84% > 2.50% limit).', 'Post-headline spread stabilization guard: spread (0.101%) exceeds threshold (0.10%) following surprise catalyst.']",
-      "direction": "neutral",
-      "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15).",
-        "Abnormal Oil Signal WTI vs eToro price divergence (2.84% > 2.50% limit).",
-        "Post-headline spread stabilization guard: spread (0.101%) exceeds threshold (0.10%) following surprise catalyst."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1027,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_mrk_1027_20261217T140248Z",
-      "status": "NO_ACTION",
-      "symbol": "MRK"
-    },
-    "MS": {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 24.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 0.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 3.0
-        }
-      },
-      "confluenceScore": 38.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.4,
-      "diagnostic": "New MS entry blocked by hard veto(es): ['eToro spread (0.791%) exceeds hard cap (0.15%).', 'Overbought momentum veto: RSI(14) is 67.2 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', '1h sentiment velocity guard: velocity_1h (-0.420 <= -0.250) opposes long entry.', 'Pullback proximity guard: MS extended 1.38x ATR beyond EMA20 (RVOL=0.80x, ADX=48.8); wait for pullback <= 1.00x ATR.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on MS.']",
-      "direction": "buy",
-      "hardVetoes": [
-        "eToro spread (0.791%) exceeds hard cap (0.15%).",
-        "Overbought momentum veto: RSI(14) is 67.2 >= 60.0 without directional tier-1 catalyst",
-        "blocking new long entry at extended levels.",
-        "1h sentiment velocity guard: velocity_1h (-0.420 <= -0.250) opposes long entry.",
-        "Pullback proximity guard: MS extended 1.38x ATR beyond EMA20 (RVOL=0.80x, ADX=48.8)",
-        "wait for pullback <= 1.00x ATR.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on MS."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1976,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_ms_1976_20261217T140240Z",
-      "status": "NO_ACTION",
-      "symbol": "MS"
-    },
-    "MU": {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 15.0
-        }
-      },
-      "confluenceScore": 84.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 1.0,
-      "diagnostic": "New MU entry blocked by hard veto(es): ['Intraday extension guard: MU already up +7.87% today (>= +3.0% chasing limit, RSI=42.8); blocking extended long entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on MU.']",
-      "direction": "buy",
-      "hardVetoes": [
-        "Intraday extension guard: MU already up +7.87% today (>= +3.0% chasing limit, RSI=42.8)",
-        "blocking extended long entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on MU."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1130,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_mu_1130_20261217T140236Z",
-      "status": "NO_ACTION",
-      "symbol": "MU"
-    },
-    "NVDA": {
-      "action": "hold",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 24.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 5.0
-        }
-      },
-      "confluenceScore": 60.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.12,
-      "diagnostic": "New NVDA entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'Abnormal NVDA Signal vs eToro price divergence (5.06% > 2.50% limit).']",
-      "direction": "neutral",
-      "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15).",
-        "Abnormal NVDA Signal vs eToro price divergence (5.06% > 2.50% limit)."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1137,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_nvda_1137_20261217T140236Z",
-      "status": "NO_ACTION",
-      "symbol": "NVDA"
-    },
-    "OIL": {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 24.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 5.0
-        }
-      },
-      "confluenceScore": 79.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.4,
-      "diagnostic": "Open OIL position 3658208151 (buy, P/L=+3.50%, R=+0.43) is healthy; holding.",
-      "direction": "buy",
-      "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 69.6 >= 60.0 without directional tier-1 catalyst",
-        "blocking new long entry at extended levels."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 17,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_oil_17_20261217T140235Z",
-      "status": "NO_ACTION",
-      "symbol": "OIL"
-    },
-    "ORCL": {
       "action": "open",
       "assessmentProvider": "llm",
       "confluenceBreakdown": {
@@ -945,17 +616,325 @@
       },
       "confluenceScore": 81.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9982,
-      "diagnostic": "New ORCL entry blocked by hard veto(es): ['Abnormal Oil Signal WTI vs eToro price divergence (3.13% > 2.50% limit).', 'Overbought momentum veto: RSI(14) is 60.2 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Intraday extension guard: ORCL already up +3.79% today (>= +2.5% chasing limit, RSI=60.2); blocking extended long entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on ORCL.']",
+      "convictionScore": 0.9281,
+      "diagnostic": "New META entry blocked by hard veto(es): ['Intraday extension guard: META already up +3.07% today (>= +3.0% chasing limit, RSI=54.9); blocking extended long entry.', 'Equity trend-strength veto: ADX(14) 16.5 < 18.0 (choppy/range-bound market).']",
       "direction": "buy",
       "hardVetoes": [
-        "Abnormal Oil Signal WTI vs eToro price divergence (3.13% > 2.50% limit).",
-        "Overbought momentum veto: RSI(14) is 60.2 >= 60.0 without directional tier-1 catalyst",
-        "blocking new long entry at extended levels.",
-        "Intraday extension guard: ORCL already up +3.79% today (>= +2.5% chasing limit, RSI=60.2)",
+        "Intraday extension guard: META already up +3.07% today (>= +3.0% chasing limit, RSI=54.9)",
         "blocking extended long entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on ORCL."
+        "Equity trend-strength veto: ADX(14) 16.5 < 18.0 (choppy/range-bound market)."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1003,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_meta_1003_20261217T141217Z",
+      "status": "NO_ACTION",
+      "symbol": "META"
+    },
+    "MRK": {
+      "action": "hold",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 24.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 0.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 5.0
+        }
+      },
+      "confluenceScore": 43.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.12,
+      "diagnostic": "New MRK entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'Abnormal Oil Signal WTI vs eToro price divergence (2.86% > 2.50% limit).', 'eToro spread (0.166%) exceeds hard cap (0.15%).', 'Post-headline spread stabilization guard: spread (0.166%) exceeds threshold (0.10%) following surprise catalyst.']",
+      "direction": "neutral",
+      "hardVetoes": [
+        "Signal direction is neutral (no directional edge > 0.15).",
+        "Abnormal Oil Signal WTI vs eToro price divergence (2.86% > 2.50% limit).",
+        "eToro spread (0.166%) exceeds hard cap (0.15%).",
+        "Post-headline spread stabilization guard: spread (0.166%) exceeds threshold (0.10%) following surprise catalyst."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1027,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_mrk_1027_20261217T141214Z",
+      "status": "NO_ACTION",
+      "symbol": "MRK"
+    },
+    "MS": {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 24.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 0.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 12.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 3.0
+        }
+      },
+      "confluenceScore": 46.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.4,
+      "diagnostic": "New MS entry blocked by hard veto(es): ['eToro spread (0.304%) exceeds hard cap (0.15%).', 'Overbought momentum veto: RSI(14) is 72.8 >= 70.0 (extreme exhaustion); blocking new long entry.', '1h sentiment velocity guard: velocity_1h (-0.371 <= -0.250) opposes long entry.', 'Pullback proximity guard: MS extended 1.65x ATR beyond EMA20 (RVOL=0.97x, ADX=49.1); wait for pullback <= 1.00x ATR.']",
+      "direction": "buy",
+      "hardVetoes": [
+        "eToro spread (0.304%) exceeds hard cap (0.15%).",
+        "Overbought momentum veto: RSI(14) is 72.8 >= 70.0 (extreme exhaustion)",
+        "blocking new long entry.",
+        "1h sentiment velocity guard: velocity_1h (-0.371 <= -0.250) opposes long entry.",
+        "Pullback proximity guard: MS extended 1.65x ATR beyond EMA20 (RVOL=0.97x, ADX=49.1)",
+        "wait for pullback <= 1.00x ATR."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1976,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_ms_1976_20261217T141208Z",
+      "status": "NO_ACTION",
+      "symbol": "MS"
+    },
+    "MU": {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 3.0
+        }
+      },
+      "confluenceScore": 88.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.97,
+      "diagnostic": "New MU entry blocked by hard veto(es): ['Intraday extension guard: MU already up +7.87% today (>= +3.0% chasing limit, RSI=46.0); blocking extended long entry.']",
+      "direction": "buy",
+      "hardVetoes": [
+        "Intraday extension guard: MU already up +7.87% today (>= +3.0% chasing limit, RSI=46.0)",
+        "blocking extended long entry."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1130,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_mu_1130_20261217T141204Z",
+      "status": "NO_ACTION",
+      "symbol": "MU"
+    },
+    "NVDA": {
+      "action": "hold",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 24.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 12.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 5.0
+        }
+      },
+      "confluenceScore": 68.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.12,
+      "diagnostic": "New NVDA entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'Abnormal NVDA Signal vs eToro price divergence (5.54% > 2.50% limit).']",
+      "direction": "neutral",
+      "hardVetoes": [
+        "Signal direction is neutral (no directional edge > 0.15).",
+        "Abnormal NVDA Signal vs eToro price divergence (5.54% > 2.50% limit)."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1137,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_nvda_1137_20261217T141203Z",
+      "status": "NO_ACTION",
+      "symbol": "NVDA"
+    },
+    "OIL": {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 8.0
+        }
+      },
+      "confluenceScore": 93.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.9494,
+      "diagnostic": "Open OIL position 3658208151 (buy, P/L=+3.62%, R=+0.45) is healthy; holding.",
+      "direction": "buy",
+      "hardVetoes": [
+        "Overbought momentum veto: RSI(14) is 70.3 >= 70.0 (extreme exhaustion)",
+        "blocking new long entry.",
+        "Pullback proximity guard: OIL extended 1.07x ATR beyond EMA20 (RVOL=3.00x, ADX=31.2)",
+        "wait for pullback <= 1.00x ATR."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 17,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_oil_17_20261217T141202Z",
+      "status": "NO_ACTION",
+      "symbol": "OIL"
+    },
+    "ORCL": {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 12.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 12.0
+        }
+      },
+      "confluenceScore": 89.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.9522,
+      "diagnostic": "New ORCL entry blocked by hard veto(es): ['Abnormal Oil Signal WTI vs eToro price divergence (3.27% > 2.50% limit).', 'Post-headline spread stabilization guard: spread (0.138%) exceeds threshold (0.10%) following surprise catalyst.', 'Overbought momentum veto: RSI(14) is 62.1 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Intraday extension guard: ORCL already up +3.79% today (>= +2.5% chasing limit, RSI=62.1); blocking extended long entry.']",
+      "direction": "buy",
+      "hardVetoes": [
+        "Abnormal Oil Signal WTI vs eToro price divergence (3.27% > 2.50% limit).",
+        "Post-headline spread stabilization guard: spread (0.138%) exceeds threshold (0.10%) following surprise catalyst.",
+        "Overbought momentum veto: RSI(14) is 62.1 >= 60.0 without directional tier-1 catalyst",
+        "blocking new long entry at extended levels.",
+        "Intraday extension guard: ORCL already up +3.79% today (>= +2.5% chasing limit, RSI=62.1)",
+        "blocking extended long entry."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1135,
@@ -969,7 +948,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_orcl_1135_20261217T140237Z",
+      "snapshotId": "snap_orcl_1135_20261217T141205Z",
       "status": "NO_ACTION",
       "symbol": "ORCL"
     },
@@ -1001,13 +980,11 @@
       "confluenceScore": 41.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.4,
-      "diagnostic": "New PLTR entry blocked by hard veto(es): ['eToro spread (0.166%) exceeds hard cap (0.15%).', '1h sentiment velocity guard: velocity_1h (-1.433 <= -0.250) opposes long entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on PLTR.', 'Equity trend-strength veto: ADX(14) 14.2 < 18.0 (choppy/range-bound market).']",
+      "diagnostic": "New PLTR entry blocked by hard veto(es): ['eToro spread (0.166%) exceeds hard cap (0.15%).', '1h sentiment velocity guard: velocity_1h (-1.433 <= -0.250) opposes long entry.', 'Equity trend-strength veto: ADX(14) 14.2 < 18.0 (choppy/range-bound market).']",
       "direction": "buy",
       "hardVetoes": [
         "eToro spread (0.166%) exceeds hard cap (0.15%).",
         "1h sentiment velocity guard: velocity_1h (-1.433 <= -0.250) opposes long entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on PLTR.",
         "Equity trend-strength veto: ADX(14) 14.2 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
@@ -1022,7 +999,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_pltr_7991_20261217T140243Z",
+      "snapshotId": "snap_pltr_7991_20261217T141210Z",
       "status": "NO_ACTION",
       "symbol": "PLTR"
     },
@@ -1044,25 +1021,23 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 4.0
+          "score": 20.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 12.0
         }
       },
-      "confluenceScore": 58.0,
+      "confluenceScore": 74.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.9579,
-      "diagnostic": "New QCOM entry blocked by hard veto(es): ['eToro spread (0.187%) exceeds hard cap (0.15%).', 'Intraday extension guard: QCOM already up +7.69% today (>= +3.0% chasing limit, RSI=52.9); blocking extended long entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on QCOM.', 'Equity trend-strength veto: ADX(14) 17.8 < 18.0 (choppy/range-bound market).']",
+      "diagnostic": "New QCOM entry blocked by hard veto(es): ['eToro spread (0.261%) exceeds hard cap (0.15%).', 'Intraday extension guard: QCOM already up +7.69% today (>= +3.0% chasing limit, RSI=52.1); blocking extended long entry.', 'Equity trend-strength veto: ADX(14) 17.4 < 18.0 (choppy/range-bound market).']",
       "direction": "buy",
       "hardVetoes": [
-        "eToro spread (0.187%) exceeds hard cap (0.15%).",
-        "Intraday extension guard: QCOM already up +7.69% today (>= +3.0% chasing limit, RSI=52.9)",
+        "eToro spread (0.261%) exceeds hard cap (0.15%).",
+        "Intraday extension guard: QCOM already up +7.69% today (>= +3.0% chasing limit, RSI=52.1)",
         "blocking extended long entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on QCOM.",
-        "Equity trend-strength veto: ADX(14) 17.8 < 18.0 (choppy/range-bound market)."
+        "Equity trend-strength veto: ADX(14) 17.4 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1485,
@@ -1076,7 +1051,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_qcom_1485_20261217T140250Z",
+      "snapshotId": "snap_qcom_1485_20261217T141216Z",
       "status": "NO_ACTION",
       "symbol": "QCOM"
     },
@@ -1090,7 +1065,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 35.0
+          "score": 25.76
         },
         "spreadEfficiency": {
           "max": 15.0,
@@ -1105,20 +1080,18 @@
           "score": 15.0
         }
       },
-      "confluenceScore": 80.0,
+      "confluenceScore": 70.76,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8048,
-      "diagnostic": "New SHOP entry blocked by hard veto(es): ['Abnormal Oil Signal WTI vs eToro price divergence (2.66% > 2.50% limit).', 'eToro spread (0.341%) exceeds hard cap (0.15%).', 'News-sentiment alignment guard: 24h net sentiment (+0.092 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: decay-weighted sentiment (+0.302 >= +0.020) opposes short entry.', 'Pullback proximity guard: SHOP extended 1.14x ATR beyond EMA20 (RVOL=3.00x, ADX=31.5); wait for pullback <= 1.00x ATR.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on SHOP.', 'Intraday market-breadth filter: 95% of watchlist is intraday bullish (>= 60%); blocking new equity short.']",
+      "convictionScore": 0.8052,
+      "diagnostic": "New SHOP entry blocked by hard veto(es): ['Abnormal Oil Signal WTI vs eToro price divergence (2.76% > 2.50% limit).', 'eToro spread (1.058%) exceeds hard cap (0.15%).', 'News-sentiment alignment guard: 24h net sentiment (+0.091 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: decay-weighted sentiment (+0.300 >= +0.020) opposes short entry.', 'Pullback proximity guard: SHOP extended 1.16x ATR beyond EMA20 (RVOL=3.00x, ADX=31.5); wait for pullback <= 1.00x ATR.', 'Intraday market-breadth filter: 95% of watchlist is intraday bullish (>= 60%); blocking new equity short.']",
       "direction": "sellShort",
       "hardVetoes": [
-        "Abnormal Oil Signal WTI vs eToro price divergence (2.66% > 2.50% limit).",
-        "eToro spread (0.341%) exceeds hard cap (0.15%).",
-        "News-sentiment alignment guard: 24h net sentiment (+0.092 >= +0.020) opposes short entry.",
-        "News-sentiment alignment guard: decay-weighted sentiment (+0.302 >= +0.020) opposes short entry.",
-        "Pullback proximity guard: SHOP extended 1.14x ATR beyond EMA20 (RVOL=3.00x, ADX=31.5)",
+        "Abnormal Oil Signal WTI vs eToro price divergence (2.76% > 2.50% limit).",
+        "eToro spread (1.058%) exceeds hard cap (0.15%).",
+        "News-sentiment alignment guard: 24h net sentiment (+0.091 >= +0.020) opposes short entry.",
+        "News-sentiment alignment guard: decay-weighted sentiment (+0.300 >= +0.020) opposes short entry.",
+        "Pullback proximity guard: SHOP extended 1.16x ATR beyond EMA20 (RVOL=3.00x, ADX=31.5)",
         "wait for pullback <= 1.00x ATR.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on SHOP.",
         "Intraday market-breadth filter: 95% of watchlist is intraday bullish (>= 60%)",
         "blocking new equity short."
       ],
@@ -1134,7 +1107,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_shop_4148_20261217T140244Z",
+      "snapshotId": "snap_shop_4148_20261217T141210Z",
       "status": "NO_ACTION",
       "symbol": "SHOP"
     },
@@ -1148,7 +1121,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 20.59
+          "score": 20.0
         },
         "spreadEfficiency": {
           "max": 15.0,
@@ -1156,25 +1129,23 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 10.0
         }
       },
-      "confluenceScore": 52.59,
+      "confluenceScore": 44.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9748,
-      "diagnostic": "New TXN entry blocked by hard veto(es): ['eToro spread (1.064%) exceeds hard cap (0.15%).', 'Post-headline spread stabilization guard: spread (1.064%) exceeds threshold (0.10%) following surprise catalyst.', 'Intraday extension guard: TXN already up +5.49% today (>= +3.0% chasing limit, RSI=51.7); blocking extended long entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on TXN.']",
+      "convictionScore": 0.9744,
+      "diagnostic": "New TXN entry blocked by hard veto(es): ['eToro spread (1.221%) exceeds hard cap (0.15%).', 'Post-headline spread stabilization guard: spread (1.221%) exceeds threshold (0.10%) following surprise catalyst.', 'Intraday extension guard: TXN already up +5.49% today (>= +3.0% chasing limit, RSI=53.8); blocking extended long entry.']",
       "direction": "buy",
       "hardVetoes": [
-        "eToro spread (1.064%) exceeds hard cap (0.15%).",
-        "Post-headline spread stabilization guard: spread (1.064%) exceeds threshold (0.10%) following surprise catalyst.",
-        "Intraday extension guard: TXN already up +5.49% today (>= +3.0% chasing limit, RSI=51.7)",
-        "blocking extended long entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on TXN."
+        "eToro spread (1.221%) exceeds hard cap (0.15%).",
+        "Post-headline spread stabilization guard: spread (1.221%) exceeds threshold (0.10%) following surprise catalyst.",
+        "Intraday extension guard: TXN already up +5.49% today (>= +3.0% chasing limit, RSI=53.8)",
+        "blocking extended long entry."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1634,
@@ -1188,7 +1159,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_txn_1634_20261217T140246Z",
+      "snapshotId": "snap_txn_1634_20261217T141213Z",
       "status": "NO_ACTION",
       "symbol": "TXN"
     }
@@ -1197,12 +1168,12 @@
   "funnelMetrics": {
     "actionableEntries": 1,
     "activeProtectiveActions": 0,
-    "confluenceEligible": 7,
+    "confluenceEligible": 9,
     "parityPassed": 22,
     "totalWatched": 22
   },
-  "instrument": "MU",
-  "instrumentId": 1130,
+  "instrument": "AMD",
+  "instrumentId": 1832,
   "orchestratorEnabled": true,
   "parityChecks": {
     "allPassed": true,
@@ -1232,23 +1203,275 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 4.0
+          "score": 20.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 15.0
         }
       },
-      "confluenceScore": 84.0,
+      "confluenceScore": 100.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 1.0,
-      "diagnostic": "New MU entry blocked by hard veto(es): ['Intraday extension guard: MU already up +7.87% today (>= +3.0% chasing limit, RSI=42.8); blocking extended long entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on MU.']",
+      "diagnostic": "New AMD entry blocked by hard veto(es): ['Abnormal Oil Signal WTI vs eToro price divergence (3.42% > 2.50% limit).', 'Intraday extension guard: AMD already up +9.30% today (>= +3.0% chasing limit, RSI=53.4); blocking extended long entry.']",
       "direction": "buy",
       "hardVetoes": [
-        "Intraday extension guard: MU already up +7.87% today (>= +3.0% chasing limit, RSI=42.8)",
-        "blocking extended long entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on MU."
+        "Abnormal Oil Signal WTI vs eToro price divergence (3.42% > 2.50% limit).",
+        "Intraday extension guard: AMD already up +9.30% today (>= +3.0% chasing limit, RSI=53.4)",
+        "blocking extended long entry."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1832,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_amd_1832_20261217T141211Z",
+      "status": "NO_ACTION",
+      "symbol": "AMD"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 15.0
+        }
+      },
+      "confluenceScore": 97.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.9477,
+      "diagnostic": "Open GOOGL position 3658221747 (buy, P/L=-0.10%, R=-0.02) is healthy; holding.",
+      "direction": "buy",
+      "hardVetoes": [],
+      "hasHardVetoes": false,
+      "instrumentId": 6434,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_googl_6434_20261217T141215Z",
+      "status": "NO_ACTION",
+      "symbol": "GOOGL"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 8.0
+        }
+      },
+      "confluenceScore": 93.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.9494,
+      "diagnostic": "Open OIL position 3658208151 (buy, P/L=+3.62%, R=+0.45) is healthy; holding.",
+      "direction": "buy",
+      "hardVetoes": [
+        "Overbought momentum veto: RSI(14) is 70.3 >= 70.0 (extreme exhaustion)",
+        "blocking new long entry.",
+        "Pullback proximity guard: OIL extended 1.07x ATR beyond EMA20 (RVOL=3.00x, ADX=31.2)",
+        "wait for pullback <= 1.00x ATR."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 17,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_oil_17_20261217T141202Z",
+      "status": "NO_ACTION",
+      "symbol": "OIL"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 12.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 15.0
+        }
+      },
+      "confluenceScore": 92.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 1.0,
+      "diagnostic": "New INTC entry blocked by hard veto(es): ['Intraday extension guard: INTC already up +4.54% today (>= +3.0% chasing limit, RSI=43.6); blocking extended long entry.']",
+      "direction": "buy",
+      "hardVetoes": [
+        "Intraday extension guard: INTC already up +4.54% today (>= +3.0% chasing limit, RSI=43.6)",
+        "blocking extended long entry."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1021,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_intc_1021_20261217T141207Z",
+      "status": "NO_ACTION",
+      "symbol": "INTC"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 12.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 12.0
+        }
+      },
+      "confluenceScore": 89.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.9522,
+      "diagnostic": "New ORCL entry blocked by hard veto(es): ['Abnormal Oil Signal WTI vs eToro price divergence (3.27% > 2.50% limit).', 'Post-headline spread stabilization guard: spread (0.138%) exceeds threshold (0.10%) following surprise catalyst.', 'Overbought momentum veto: RSI(14) is 62.1 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Intraday extension guard: ORCL already up +3.79% today (>= +2.5% chasing limit, RSI=62.1); blocking extended long entry.']",
+      "direction": "buy",
+      "hardVetoes": [
+        "Abnormal Oil Signal WTI vs eToro price divergence (3.27% > 2.50% limit).",
+        "Post-headline spread stabilization guard: spread (0.138%) exceeds threshold (0.10%) following surprise catalyst.",
+        "Overbought momentum veto: RSI(14) is 62.1 >= 60.0 without directional tier-1 catalyst",
+        "blocking new long entry at extended levels.",
+        "Intraday extension guard: ORCL already up +3.79% today (>= +2.5% chasing limit, RSI=62.1)",
+        "blocking extended long entry."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1135,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_orcl_1135_20261217T141205Z",
+      "status": "NO_ACTION",
+      "symbol": "ORCL"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 3.0
+        }
+      },
+      "confluenceScore": 88.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.97,
+      "diagnostic": "New MU entry blocked by hard veto(es): ['Intraday extension guard: MU already up +7.87% today (>= +3.0% chasing limit, RSI=46.0); blocking extended long entry.']",
+      "direction": "buy",
+      "hardVetoes": [
+        "Intraday extension guard: MU already up +7.87% today (>= +3.0% chasing limit, RSI=46.0)",
+        "blocking extended long entry."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1130,
@@ -1262,7 +1485,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_mu_1130_20261217T140236Z",
+      "snapshotId": "snap_mu_1130_20261217T141204Z",
       "status": "NO_ACTION",
       "symbol": "MU"
     },
@@ -1294,332 +1517,14 @@
       "confluenceScore": 84.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 1.0,
-      "diagnostic": "New INTC entry blocked by hard veto(es): ['Intraday extension guard: INTC already up +4.54% today (>= +3.0% chasing limit, RSI=42.8); blocking extended long entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on INTC.']",
+      "diagnostic": "New ARM entry blocked by hard veto(es): ['Abnormal Oil Signal WTI vs eToro price divergence (7.59% > 2.50% limit).', 'Overbought momentum veto: RSI(14) is 61.1 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Intraday extension guard: ARM already up +9.17% today (>= +2.5% chasing limit, RSI=61.1); blocking extended long entry.']",
       "direction": "buy",
       "hardVetoes": [
-        "Intraday extension guard: INTC already up +4.54% today (>= +3.0% chasing limit, RSI=42.8)",
-        "blocking extended long entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on INTC."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1021,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_intc_1021_20261217T140240Z",
-      "status": "NO_ACTION",
-      "symbol": "INTC"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 15.0
-        }
-      },
-      "confluenceScore": 84.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 1.0,
-      "diagnostic": "New AMD entry blocked by hard veto(es): ['Abnormal Oil Signal WTI vs eToro price divergence (3.27% > 2.50% limit).', 'Intraday extension guard: AMD already up +9.30% today (>= +3.0% chasing limit, RSI=50.9); blocking extended long entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on AMD.']",
-      "direction": "buy",
-      "hardVetoes": [
-        "Abnormal Oil Signal WTI vs eToro price divergence (3.27% > 2.50% limit).",
-        "Intraday extension guard: AMD already up +9.30% today (>= +3.0% chasing limit, RSI=50.9)",
-        "blocking extended long entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on AMD."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1832,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_amd_1832_20261217T140244Z",
-      "status": "NO_ACTION",
-      "symbol": "AMD"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 15.0
-        }
-      },
-      "confluenceScore": 81.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.9982,
-      "diagnostic": "New ORCL entry blocked by hard veto(es): ['Abnormal Oil Signal WTI vs eToro price divergence (3.13% > 2.50% limit).', 'Overbought momentum veto: RSI(14) is 60.2 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Intraday extension guard: ORCL already up +3.79% today (>= +2.5% chasing limit, RSI=60.2); blocking extended long entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on ORCL.']",
-      "direction": "buy",
-      "hardVetoes": [
-        "Abnormal Oil Signal WTI vs eToro price divergence (3.13% > 2.50% limit).",
-        "Overbought momentum veto: RSI(14) is 60.2 >= 60.0 without directional tier-1 catalyst",
+        "Abnormal Oil Signal WTI vs eToro price divergence (7.59% > 2.50% limit).",
+        "Overbought momentum veto: RSI(14) is 61.1 >= 60.0 without directional tier-1 catalyst",
         "blocking new long entry at extended levels.",
-        "Intraday extension guard: ORCL already up +3.79% today (>= +2.5% chasing limit, RSI=60.2)",
-        "blocking extended long entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on ORCL."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1135,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_orcl_1135_20261217T140237Z",
-      "status": "NO_ACTION",
-      "symbol": "ORCL"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 15.0
-        }
-      },
-      "confluenceScore": 81.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.9651,
-      "diagnostic": "Open GOOGL position 3658221747 (buy, P/L=+0.01%, R=+0.00) is healthy; holding.",
-      "direction": "buy",
-      "hardVetoes": [],
-      "hasHardVetoes": false,
-      "instrumentId": 6434,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_googl_6434_20261217T140249Z",
-      "status": "NO_ACTION",
-      "symbol": "GOOGL"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 0.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 15.0
-        }
-      },
-      "confluenceScore": 80.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.8048,
-      "diagnostic": "New SHOP entry blocked by hard veto(es): ['Abnormal Oil Signal WTI vs eToro price divergence (2.66% > 2.50% limit).', 'eToro spread (0.341%) exceeds hard cap (0.15%).', 'News-sentiment alignment guard: 24h net sentiment (+0.092 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: decay-weighted sentiment (+0.302 >= +0.020) opposes short entry.', 'Pullback proximity guard: SHOP extended 1.14x ATR beyond EMA20 (RVOL=3.00x, ADX=31.5); wait for pullback <= 1.00x ATR.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on SHOP.', 'Intraday market-breadth filter: 95% of watchlist is intraday bullish (>= 60%); blocking new equity short.']",
-      "direction": "sellShort",
-      "hardVetoes": [
-        "Abnormal Oil Signal WTI vs eToro price divergence (2.66% > 2.50% limit).",
-        "eToro spread (0.341%) exceeds hard cap (0.15%).",
-        "News-sentiment alignment guard: 24h net sentiment (+0.092 >= +0.020) opposes short entry.",
-        "News-sentiment alignment guard: decay-weighted sentiment (+0.302 >= +0.020) opposes short entry.",
-        "Pullback proximity guard: SHOP extended 1.14x ATR beyond EMA20 (RVOL=3.00x, ADX=31.5)",
-        "wait for pullback <= 1.00x ATR.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on SHOP.",
-        "Intraday market-breadth filter: 95% of watchlist is intraday bullish (>= 60%)",
-        "blocking new equity short."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 4148,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_shop_4148_20261217T140244Z",
-      "status": "NO_ACTION",
-      "symbol": "SHOP"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 24.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 20.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 5.0
-        }
-      },
-      "confluenceScore": 79.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.4,
-      "diagnostic": "Open OIL position 3658208151 (buy, P/L=+3.50%, R=+0.43) is healthy; holding.",
-      "direction": "buy",
-      "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 69.6 >= 60.0 without directional tier-1 catalyst",
-        "blocking new long entry at extended levels."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 17,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_oil_17_20261217T140235Z",
-      "status": "NO_ACTION",
-      "symbol": "OIL"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 0.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 15.0
-        }
-      },
-      "confluenceScore": 64.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 1.0,
-      "diagnostic": "New ARM entry blocked by hard veto(es): ['Abnormal Oil Signal WTI vs eToro price divergence (7.95% > 2.50% limit).', 'eToro spread (0.173%) exceeds hard cap (0.15%).', 'Overbought momentum veto: RSI(14) is 64.0 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Intraday extension guard: ARM already up +9.17% today (>= +2.5% chasing limit, RSI=64.0); blocking extended long entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on ARM.']",
-      "direction": "buy",
-      "hardVetoes": [
-        "Abnormal Oil Signal WTI vs eToro price divergence (7.95% > 2.50% limit).",
-        "eToro spread (0.173%) exceeds hard cap (0.15%).",
-        "Overbought momentum veto: RSI(14) is 64.0 >= 60.0 without directional tier-1 catalyst",
-        "blocking new long entry at extended levels.",
-        "Intraday extension guard: ARM already up +9.17% today (>= +2.5% chasing limit, RSI=64.0)",
-        "blocking extended long entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on ARM."
+        "Intraday extension guard: ARM already up +9.17% today (>= +2.5% chasing limit, RSI=61.1)",
+        "blocking extended long entry."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1365,
@@ -1633,21 +1538,21 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_arm_1365_20261217T140246Z",
+      "snapshotId": "snap_arm_1365_20261217T141212Z",
       "status": "NO_ACTION",
       "symbol": "ARM"
     },
     {
-      "action": "hold",
+      "action": "open",
       "assessmentProvider": "llm",
       "confluenceBreakdown": {
         "momentum": {
           "max": 15.0,
-          "score": 10.0
+          "score": 7.0
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 24.0
+          "score": 35.0
         },
         "spreadEfficiency": {
           "max": 15.0,
@@ -1659,21 +1564,21 @@
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 5.0
+          "score": 15.0
         }
       },
-      "confluenceScore": 63.0,
+      "confluenceScore": 81.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.12,
-      "diagnostic": "New MRK entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'Abnormal Oil Signal WTI vs eToro price divergence (2.84% > 2.50% limit).', 'Post-headline spread stabilization guard: spread (0.101%) exceeds threshold (0.10%) following surprise catalyst.']",
-      "direction": "neutral",
+      "convictionScore": 0.9281,
+      "diagnostic": "New META entry blocked by hard veto(es): ['Intraday extension guard: META already up +3.07% today (>= +3.0% chasing limit, RSI=54.9); blocking extended long entry.', 'Equity trend-strength veto: ADX(14) 16.5 < 18.0 (choppy/range-bound market).']",
+      "direction": "buy",
       "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15).",
-        "Abnormal Oil Signal WTI vs eToro price divergence (2.84% > 2.50% limit).",
-        "Post-headline spread stabilization guard: spread (0.101%) exceeds threshold (0.10%) following surprise catalyst."
+        "Intraday extension guard: META already up +3.07% today (>= +3.0% chasing limit, RSI=54.9)",
+        "blocking extended long entry.",
+        "Equity trend-strength veto: ADX(14) 16.5 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
-      "instrumentId": 1027,
+      "instrumentId": 1003,
       "isFallbackSentiment": false,
       "parityChecks": {
         "allPassed": true,
@@ -1684,9 +1589,9 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_mrk_1027_20261217T140248Z",
+      "snapshotId": "snap_meta_1003_20261217T141217Z",
       "status": "NO_ACTION",
-      "symbol": "MRK"
+      "symbol": "META"
     },
     {
       "action": "hold",
@@ -1706,64 +1611,14 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 5.0
-        }
-      },
-      "confluenceScore": 60.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.12,
-      "diagnostic": "New NVDA entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'Abnormal NVDA Signal vs eToro price divergence (5.06% > 2.50% limit).']",
-      "direction": "neutral",
-      "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15).",
-        "Abnormal NVDA Signal vs eToro price divergence (5.06% > 2.50% limit)."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1137,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_nvda_1137_20261217T140236Z",
-      "status": "NO_ACTION",
-      "symbol": "NVDA"
-    },
-    {
-      "action": "hold",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 24.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
           "score": 20.0
         },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 4.0
-        },
         "windowAndHtf": {
           "max": 20.0,
           "score": 5.0
         }
       },
-      "confluenceScore": 60.0,
+      "confluenceScore": 76.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.12,
       "diagnostic": "New AMZN entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).']",
@@ -1783,7 +1638,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_amzn_1005_20261217T140251Z",
+      "snapshotId": "snap_amzn_1005_20261217T141216Z",
       "status": "NO_ACTION",
       "symbol": "AMZN"
     },
@@ -1805,25 +1660,23 @@
         },
         "volatilityRvol": {
           "max": 15.0,
-          "score": 4.0
+          "score": 20.0
         },
         "windowAndHtf": {
           "max": 20.0,
           "score": 12.0
         }
       },
-      "confluenceScore": 58.0,
+      "confluenceScore": 74.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.9579,
-      "diagnostic": "New QCOM entry blocked by hard veto(es): ['eToro spread (0.187%) exceeds hard cap (0.15%).', 'Intraday extension guard: QCOM already up +7.69% today (>= +3.0% chasing limit, RSI=52.9); blocking extended long entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on QCOM.', 'Equity trend-strength veto: ADX(14) 17.8 < 18.0 (choppy/range-bound market).']",
+      "diagnostic": "New QCOM entry blocked by hard veto(es): ['eToro spread (0.261%) exceeds hard cap (0.15%).', 'Intraday extension guard: QCOM already up +7.69% today (>= +3.0% chasing limit, RSI=52.1); blocking extended long entry.', 'Equity trend-strength veto: ADX(14) 17.4 < 18.0 (choppy/range-bound market).']",
       "direction": "buy",
       "hardVetoes": [
-        "eToro spread (0.187%) exceeds hard cap (0.15%).",
-        "Intraday extension guard: QCOM already up +7.69% today (>= +3.0% chasing limit, RSI=52.9)",
+        "eToro spread (0.261%) exceeds hard cap (0.15%).",
+        "Intraday extension guard: QCOM already up +7.69% today (>= +3.0% chasing limit, RSI=52.1)",
         "blocking extended long entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on QCOM.",
-        "Equity trend-strength veto: ADX(14) 17.8 < 18.0 (choppy/range-bound market)."
+        "Equity trend-strength veto: ADX(14) 17.4 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1485,
@@ -1837,9 +1690,271 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_qcom_1485_20261217T140250Z",
+      "snapshotId": "snap_qcom_1485_20261217T141216Z",
       "status": "NO_ACTION",
       "symbol": "QCOM"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 3.0
+        }
+      },
+      "confluenceScore": 72.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.9311,
+      "diagnostic": "New HOOD entry blocked by hard veto(es): ['Abnormal Oil Signal WTI vs eToro price divergence (4.72% > 2.50% limit).', '1h sentiment velocity guard: velocity_1h (-0.501 <= -0.250) opposes long entry.']",
+      "direction": "buy",
+      "hardVetoes": [
+        "Abnormal Oil Signal WTI vs eToro price divergence (4.72% > 2.50% limit).",
+        "1h sentiment velocity guard: velocity_1h (-0.501 <= -0.250) opposes long entry."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 9272,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_hood_9272_20261217T141219Z",
+      "status": "NO_ACTION",
+      "symbol": "HOOD"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 25.76
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 0.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 15.0
+        }
+      },
+      "confluenceScore": 70.76,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.8052,
+      "diagnostic": "New SHOP entry blocked by hard veto(es): ['Abnormal Oil Signal WTI vs eToro price divergence (2.76% > 2.50% limit).', 'eToro spread (1.058%) exceeds hard cap (0.15%).', 'News-sentiment alignment guard: 24h net sentiment (+0.091 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: decay-weighted sentiment (+0.300 >= +0.020) opposes short entry.', 'Pullback proximity guard: SHOP extended 1.16x ATR beyond EMA20 (RVOL=3.00x, ADX=31.5); wait for pullback <= 1.00x ATR.', 'Intraday market-breadth filter: 95% of watchlist is intraday bullish (>= 60%); blocking new equity short.']",
+      "direction": "sellShort",
+      "hardVetoes": [
+        "Abnormal Oil Signal WTI vs eToro price divergence (2.76% > 2.50% limit).",
+        "eToro spread (1.058%) exceeds hard cap (0.15%).",
+        "News-sentiment alignment guard: 24h net sentiment (+0.091 >= +0.020) opposes short entry.",
+        "News-sentiment alignment guard: decay-weighted sentiment (+0.300 >= +0.020) opposes short entry.",
+        "Pullback proximity guard: SHOP extended 1.16x ATR beyond EMA20 (RVOL=3.00x, ADX=31.5)",
+        "wait for pullback <= 1.00x ATR.",
+        "Intraday market-breadth filter: 95% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 4148,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_shop_4148_20261217T141210Z",
+      "status": "NO_ACTION",
+      "symbol": "SHOP"
+    },
+    {
+      "action": "hold",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 24.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 12.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 5.0
+        }
+      },
+      "confluenceScore": 68.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.12,
+      "diagnostic": "New NVDA entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'Abnormal NVDA Signal vs eToro price divergence (5.54% > 2.50% limit).']",
+      "direction": "neutral",
+      "hardVetoes": [
+        "Signal direction is neutral (no directional edge > 0.15).",
+        "Abnormal NVDA Signal vs eToro price divergence (5.54% > 2.50% limit)."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1137,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_nvda_1137_20261217T141203Z",
+      "status": "NO_ACTION",
+      "symbol": "NVDA"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 0.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 15.0
+        }
+      },
+      "confluenceScore": 61.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.9813,
+      "diagnostic": "New GS entry blocked by hard veto(es): ['eToro spread (0.342%) exceeds hard cap (0.15%).', 'Overbought momentum veto: RSI(14) is 67.8 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.']",
+      "direction": "buy",
+      "hardVetoes": [
+        "eToro spread (0.342%) exceeds hard cap (0.15%).",
+        "Overbought momentum veto: RSI(14) is 67.8 >= 60.0 without directional tier-1 catalyst",
+        "blocking new long entry at extended levels."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1467,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_gs_1467_20261217T141206Z",
+      "status": "NO_ACTION",
+      "symbol": "GS"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 0.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 12.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 3.0
+        }
+      },
+      "confluenceScore": 60.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.8481,
+      "diagnostic": "New CAT entry blocked by hard veto(es): ['Abnormal Oil Signal WTI vs eToro price divergence (2.89% > 2.50% limit).', 'eToro spread (0.495%) exceeds hard cap (0.15%).', 'Overbought momentum veto: RSI(14) is 69.7 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', '1h sentiment velocity guard: velocity_1h (-0.464 <= -0.250) opposes long entry.', 'Intraday extension guard: CAT already up +3.05% today (>= +2.5% chasing limit, RSI=69.7); blocking extended long entry.']",
+      "direction": "buy",
+      "hardVetoes": [
+        "Abnormal Oil Signal WTI vs eToro price divergence (2.89% > 2.50% limit).",
+        "eToro spread (0.495%) exceeds hard cap (0.15%).",
+        "Overbought momentum veto: RSI(14) is 69.7 >= 60.0 without directional tier-1 catalyst",
+        "blocking new long entry at extended levels.",
+        "1h sentiment velocity guard: velocity_1h (-0.464 <= -0.250) opposes long entry.",
+        "Intraday extension guard: CAT already up +3.05% today (>= +2.5% chasing limit, RSI=69.7)",
+        "blocking extended long entry."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1012,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_cat_1012_20261217T141205Z",
+      "status": "NO_ACTION",
+      "symbol": "CAT"
     },
     {
       "action": "open",
@@ -1869,15 +1984,15 @@
       "confluenceScore": 58.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.4,
-      "diagnostic": "New ASML entry blocked by hard veto(es): ['Abnormal Oil Signal WTI vs eToro price divergence (3.31% > 2.50% limit).', '1h sentiment velocity guard: velocity_1h (-0.355 <= -0.250) opposes long entry.', 'Intraday extension guard: ASML already up +4.52% today (>= +3.0% chasing limit, RSI=56.2); blocking extended long entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on ASML.']",
+      "diagnostic": "New ASML entry blocked by hard veto(es): ['Abnormal Oil Signal WTI vs eToro price divergence (3.52% > 2.50% limit).', 'Overbought momentum veto: RSI(14) is 60.1 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', '1h sentiment velocity guard: velocity_1h (-0.355 <= -0.250) opposes long entry.', 'Intraday extension guard: ASML already up +4.52% today (>= +2.5% chasing limit, RSI=60.1); blocking extended long entry.']",
       "direction": "buy",
       "hardVetoes": [
-        "Abnormal Oil Signal WTI vs eToro price divergence (3.31% > 2.50% limit).",
+        "Abnormal Oil Signal WTI vs eToro price divergence (3.52% > 2.50% limit).",
+        "Overbought momentum veto: RSI(14) is 60.1 >= 60.0 without directional tier-1 catalyst",
+        "blocking new long entry at extended levels.",
         "1h sentiment velocity guard: velocity_1h (-0.355 <= -0.250) opposes long entry.",
-        "Intraday extension guard: ASML already up +4.52% today (>= +3.0% chasing limit, RSI=56.2)",
-        "blocking extended long entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on ASML."
+        "Intraday extension guard: ASML already up +4.52% today (>= +2.5% chasing limit, RSI=60.1)",
+        "blocking extended long entry."
       ],
       "hasHardVetoes": true,
       "instrumentId": 4244,
@@ -1891,7 +2006,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_asml_4244_20261217T140245Z",
+      "snapshotId": "snap_asml_4244_20261217T141212Z",
       "status": "NO_ACTION",
       "symbol": "ASML"
     },
@@ -1917,341 +2032,18 @@
         },
         "windowAndHtf": {
           "max": 20.0,
-          "score": 8.0
-        }
-      },
-      "confluenceScore": 54.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.9239,
-      "diagnostic": "New COP entry blocked by hard veto(es): ['eToro spread (0.407%) exceeds hard cap (0.15%).', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on COP.']",
-      "direction": "buy",
-      "hardVetoes": [
-        "eToro spread (0.407%) exceeds hard cap (0.15%).",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on COP."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1510,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_cop_1510_20261217T140247Z",
-      "status": "NO_ACTION",
-      "symbol": "COP"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 20.59
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 0.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 12.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 10.0
-        }
-      },
-      "confluenceScore": 52.59,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.9748,
-      "diagnostic": "New TXN entry blocked by hard veto(es): ['eToro spread (1.064%) exceeds hard cap (0.15%).', 'Post-headline spread stabilization guard: spread (1.064%) exceeds threshold (0.10%) following surprise catalyst.', 'Intraday extension guard: TXN already up +5.49% today (>= +3.0% chasing limit, RSI=51.7); blocking extended long entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on TXN.']",
-      "direction": "buy",
-      "hardVetoes": [
-        "eToro spread (1.064%) exceeds hard cap (0.15%).",
-        "Post-headline spread stabilization guard: spread (1.064%) exceeds threshold (0.10%) following surprise catalyst.",
-        "Intraday extension guard: TXN already up +5.49% today (>= +3.0% chasing limit, RSI=51.7)",
-        "blocking extended long entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on TXN."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1634,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_txn_1634_20261217T140246Z",
-      "status": "NO_ACTION",
-      "symbol": "TXN"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 0.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 3.0
-        }
-      },
-      "confluenceScore": 52.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.9702,
-      "diagnostic": "New HOOD entry blocked by hard veto(es): ['Abnormal Oil Signal WTI vs eToro price divergence (4.75% > 2.50% limit).', 'eToro spread (0.295%) exceeds hard cap (0.15%).', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on HOOD.']",
-      "direction": "buy",
-      "hardVetoes": [
-        "Abnormal Oil Signal WTI vs eToro price divergence (4.75% > 2.50% limit).",
-        "eToro spread (0.295%) exceeds hard cap (0.15%).",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on HOOD."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 9272,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_hood_9272_20261217T140254Z",
-      "status": "NO_ACTION",
-      "symbol": "HOOD"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 0.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 3.0
-        }
-      },
-      "confluenceScore": 52.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.8452,
-      "diagnostic": "New CAT entry blocked by hard veto(es): ['eToro spread (0.351%) exceeds hard cap (0.15%).', 'Overbought momentum veto: RSI(14) is 63.3 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', '1h sentiment velocity guard: velocity_1h (-0.463 <= -0.250) opposes long entry.', 'Intraday extension guard: CAT already up +3.05% today (>= +2.5% chasing limit, RSI=63.3); blocking extended long entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on CAT.']",
-      "direction": "buy",
-      "hardVetoes": [
-        "eToro spread (0.351%) exceeds hard cap (0.15%).",
-        "Overbought momentum veto: RSI(14) is 63.3 >= 60.0 without directional tier-1 catalyst",
-        "blocking new long entry at extended levels.",
-        "1h sentiment velocity guard: velocity_1h (-0.463 <= -0.250) opposes long entry.",
-        "Intraday extension guard: CAT already up +3.05% today (>= +2.5% chasing limit, RSI=63.3)",
-        "blocking extended long entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on CAT."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1012,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_cat_1012_20261217T140238Z",
-      "status": "NO_ACTION",
-      "symbol": "CAT"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 0.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
           "score": 3.0
         }
       },
       "confluenceScore": 49.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9277,
-      "diagnostic": "New GS entry blocked by hard veto(es): ['eToro spread (0.354%) exceeds hard cap (0.15%).', 'Overbought momentum veto: RSI(14) is 63.1 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', '1h sentiment velocity guard: velocity_1h (-0.311 <= -0.250) opposes long entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on GS.']",
+      "convictionScore": 0.8065,
+      "diagnostic": "New CRWD entry blocked by hard veto(es): ['Abnormal Oil Signal WTI vs eToro price divergence (2.59% > 2.50% limit).', 'eToro spread (0.191%) exceeds hard cap (0.15%).', '1h sentiment velocity guard: velocity_1h (-0.941 <= -0.250) opposes long entry.']",
       "direction": "buy",
       "hardVetoes": [
-        "eToro spread (0.354%) exceeds hard cap (0.15%).",
-        "Overbought momentum veto: RSI(14) is 63.1 >= 60.0 without directional tier-1 catalyst",
-        "blocking new long entry at extended levels.",
-        "1h sentiment velocity guard: velocity_1h (-0.311 <= -0.250) opposes long entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on GS."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1467,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_gs_1467_20261217T140238Z",
-      "status": "NO_ACTION",
-      "symbol": "GS"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 0.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 3.0
-        }
-      },
-      "confluenceScore": 49.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.9048,
-      "diagnostic": "New META entry blocked by hard veto(es): ['eToro spread (0.180%) exceeds hard cap (0.15%).', 'Intraday extension guard: META already up +3.07% today (>= +3.0% chasing limit, RSI=53.7); blocking extended long entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on META.', 'Equity trend-strength veto: ADX(14) 16.5 < 18.0 (choppy/range-bound market).']",
-      "direction": "buy",
-      "hardVetoes": [
-        "eToro spread (0.180%) exceeds hard cap (0.15%).",
-        "Intraday extension guard: META already up +3.07% today (>= +3.0% chasing limit, RSI=53.7)",
-        "blocking extended long entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on META.",
-        "Equity trend-strength veto: ADX(14) 16.5 < 18.0 (choppy/range-bound market)."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1003,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_meta_1003_20261217T140252Z",
-      "status": "NO_ACTION",
-      "symbol": "META"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 0.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 3.0
-        }
-      },
-      "confluenceScore": 49.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.8033,
-      "diagnostic": "New CRWD entry blocked by hard veto(es): ['Abnormal Oil Signal WTI vs eToro price divergence (2.55% > 2.50% limit).', 'eToro spread (0.302%) exceeds hard cap (0.15%).', '1h sentiment velocity guard: velocity_1h (-0.921 <= -0.250) opposes long entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on CRWD.']",
-      "direction": "buy",
-      "hardVetoes": [
-        "Abnormal Oil Signal WTI vs eToro price divergence (2.55% > 2.50% limit).",
-        "eToro spread (0.302%) exceeds hard cap (0.15%).",
-        "1h sentiment velocity guard: velocity_1h (-0.921 <= -0.250) opposes long entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on CRWD."
+        "Abnormal Oil Signal WTI vs eToro price divergence (2.59% > 2.50% limit).",
+        "eToro spread (0.191%) exceeds hard cap (0.15%).",
+        "1h sentiment velocity guard: velocity_1h (-0.941 <= -0.250) opposes long entry."
       ],
       "hasHardVetoes": true,
       "instrumentId": 5506,
@@ -2265,9 +2057,217 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_crwd_5506_20261217T140253Z",
+      "snapshotId": "snap_crwd_5506_20261217T141218Z",
       "status": "NO_ACTION",
       "symbol": "CRWD"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 0.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 3.0
+        }
+      },
+      "confluenceScore": 49.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.8024,
+      "diagnostic": "New COP entry blocked by hard veto(es): ['eToro spread (0.502%) exceeds hard cap (0.15%).', '1h sentiment velocity guard: velocity_1h (-0.934 <= -0.250) opposes long entry.']",
+      "direction": "buy",
+      "hardVetoes": [
+        "eToro spread (0.502%) exceeds hard cap (0.15%).",
+        "1h sentiment velocity guard: velocity_1h (-0.934 <= -0.250) opposes long entry."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1510,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_cop_1510_20261217T141213Z",
+      "status": "NO_ACTION",
+      "symbol": "COP"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 24.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 0.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 12.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 3.0
+        }
+      },
+      "confluenceScore": 46.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.4,
+      "diagnostic": "New MS entry blocked by hard veto(es): ['eToro spread (0.304%) exceeds hard cap (0.15%).', 'Overbought momentum veto: RSI(14) is 72.8 >= 70.0 (extreme exhaustion); blocking new long entry.', '1h sentiment velocity guard: velocity_1h (-0.371 <= -0.250) opposes long entry.', 'Pullback proximity guard: MS extended 1.65x ATR beyond EMA20 (RVOL=0.97x, ADX=49.1); wait for pullback <= 1.00x ATR.']",
+      "direction": "buy",
+      "hardVetoes": [
+        "eToro spread (0.304%) exceeds hard cap (0.15%).",
+        "Overbought momentum veto: RSI(14) is 72.8 >= 70.0 (extreme exhaustion)",
+        "blocking new long entry.",
+        "1h sentiment velocity guard: velocity_1h (-0.371 <= -0.250) opposes long entry.",
+        "Pullback proximity guard: MS extended 1.65x ATR beyond EMA20 (RVOL=0.97x, ADX=49.1)",
+        "wait for pullback <= 1.00x ATR."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1976,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_ms_1976_20261217T141208Z",
+      "status": "NO_ACTION",
+      "symbol": "MS"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 20.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 0.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 10.0
+        }
+      },
+      "confluenceScore": 44.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.9744,
+      "diagnostic": "New TXN entry blocked by hard veto(es): ['eToro spread (1.221%) exceeds hard cap (0.15%).', 'Post-headline spread stabilization guard: spread (1.221%) exceeds threshold (0.10%) following surprise catalyst.', 'Intraday extension guard: TXN already up +5.49% today (>= +3.0% chasing limit, RSI=53.8); blocking extended long entry.']",
+      "direction": "buy",
+      "hardVetoes": [
+        "eToro spread (1.221%) exceeds hard cap (0.15%).",
+        "Post-headline spread stabilization guard: spread (1.221%) exceeds threshold (0.10%) following surprise catalyst.",
+        "Intraday extension guard: TXN already up +5.49% today (>= +3.0% chasing limit, RSI=53.8)",
+        "blocking extended long entry."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1634,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_txn_1634_20261217T141213Z",
+      "status": "NO_ACTION",
+      "symbol": "TXN"
+    },
+    {
+      "action": "hold",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 15.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 24.0
+        },
+        "spreadEfficiency": {
+          "max": 15.0,
+          "score": 0.0
+        },
+        "volatilityRvol": {
+          "max": 15.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 20.0,
+          "score": 5.0
+        }
+      },
+      "confluenceScore": 43.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.12,
+      "diagnostic": "New MRK entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'Abnormal Oil Signal WTI vs eToro price divergence (2.86% > 2.50% limit).', 'eToro spread (0.166%) exceeds hard cap (0.15%).', 'Post-headline spread stabilization guard: spread (0.166%) exceeds threshold (0.10%) following surprise catalyst.']",
+      "direction": "neutral",
+      "hardVetoes": [
+        "Signal direction is neutral (no directional edge > 0.15).",
+        "Abnormal Oil Signal WTI vs eToro price divergence (2.86% > 2.50% limit).",
+        "eToro spread (0.166%) exceeds hard cap (0.15%).",
+        "Post-headline spread stabilization guard: spread (0.166%) exceeds threshold (0.10%) following surprise catalyst."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1027,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_mrk_1027_20261217T141214Z",
+      "status": "NO_ACTION",
+      "symbol": "MRK"
     },
     {
       "action": "open",
@@ -2297,13 +2297,11 @@
       "confluenceScore": 41.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.4,
-      "diagnostic": "New PLTR entry blocked by hard veto(es): ['eToro spread (0.166%) exceeds hard cap (0.15%).', '1h sentiment velocity guard: velocity_1h (-1.433 <= -0.250) opposes long entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on PLTR.', 'Equity trend-strength veto: ADX(14) 14.2 < 18.0 (choppy/range-bound market).']",
+      "diagnostic": "New PLTR entry blocked by hard veto(es): ['eToro spread (0.166%) exceeds hard cap (0.15%).', '1h sentiment velocity guard: velocity_1h (-1.433 <= -0.250) opposes long entry.', 'Equity trend-strength veto: ADX(14) 14.2 < 18.0 (choppy/range-bound market).']",
       "direction": "buy",
       "hardVetoes": [
         "eToro spread (0.166%) exceeds hard cap (0.15%).",
         "1h sentiment velocity guard: velocity_1h (-1.433 <= -0.250) opposes long entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on PLTR.",
         "Equity trend-strength veto: ADX(14) 14.2 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
@@ -2318,70 +2316,14 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_pltr_7991_20261217T140243Z",
+      "snapshotId": "snap_pltr_7991_20261217T141210Z",
       "status": "NO_ACTION",
       "symbol": "PLTR"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 15.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 24.0
-        },
-        "spreadEfficiency": {
-          "max": 15.0,
-          "score": 0.0
-        },
-        "volatilityRvol": {
-          "max": 15.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 20.0,
-          "score": 3.0
-        }
-      },
-      "confluenceScore": 38.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.4,
-      "diagnostic": "New MS entry blocked by hard veto(es): ['eToro spread (0.791%) exceeds hard cap (0.15%).', 'Overbought momentum veto: RSI(14) is 67.2 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', '1h sentiment velocity guard: velocity_1h (-0.420 <= -0.250) opposes long entry.', 'Pullback proximity guard: MS extended 1.38x ATR beyond EMA20 (RVOL=0.80x, ADX=48.8); wait for pullback <= 1.00x ATR.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on MS.']",
-      "direction": "buy",
-      "hardVetoes": [
-        "eToro spread (0.791%) exceeds hard cap (0.15%).",
-        "Overbought momentum veto: RSI(14) is 67.2 >= 60.0 without directional tier-1 catalyst",
-        "blocking new long entry at extended levels.",
-        "1h sentiment velocity guard: velocity_1h (-0.420 <= -0.250) opposes long entry.",
-        "Pullback proximity guard: MS extended 1.38x ATR beyond EMA20 (RVOL=0.80x, ADX=48.8)",
-        "wait for pullback <= 1.00x ATR.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on MS."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1976,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_ms_1976_20261217T140240Z",
-      "status": "NO_ACTION",
-      "symbol": "MS"
     }
   ],
-  "snapshotId": "snap_mu_1130_20261217T140236Z",
+  "snapshotId": "snap_amd_1832_20261217T141211Z",
   "status": "NO_ACTION",
-  "topCandidate": "MU",
+  "topCandidate": "AMD",
   "watchlist": [
     "OIL",
     "NVDA",
