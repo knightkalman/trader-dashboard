@@ -225,6 +225,34 @@ class TestDashboardDataBuilder(unittest.TestCase):
         self.assertEqual(payload_oct26["metrics"]["closedTradesToday"], 1)
         self.assertEqual(payload_oct26["metrics"]["realizedNetPnL"], -17.31)
 
+    def test_parse_orchestrator_report_v2_confluence_labels(self):
+        v2_md = """# 🧠 10-Minute Trading Orchestrator Cycle Report (`DEMO`)
+
+- **Cycle Timestamp (UTC)**: `2026-12-21T15:10:00Z`
+- **Orchestrator Enabled**: `True` · **Cadence**: `10m` · **Execution Mode**: `auto_execute_all` (`channel=inline_prepare`)
+- **Allowed Watchlist**: `OIL, NVDA`
+
+## 📊 Active Trading Suggestions Summary (Watchlist)
+
+| Ticker (`ID`) | eToro Live Quote (`Ask / Bid / Mid`) | Upstream Signal Benchmark | Synthesized Suggestion (`Dir · Conv`) | Suggested Sizing & `SL / TP` | Confluence (`0–100`) | Cycle Status & Execution Gate |
+|---------------|--------------------------------------|---------------------------|---------------------------------------|------------------------------|----------------------|-------------------------------|
+| **`NVDA`** (`ID: 1137`) | Ask `$145.100` / Bid `$145.000` (Mid `$145.050`, Sp `0.0689%`) | `NVDA` `$145.000` (`+1.20%`, `bullish`) | **`buy`** (`action=open`, `conv=0.8800`) | `$400` @ `2x` · `SL=142.0` · `TP=151.0` | **`87.00 / 100.0`** | **`DECISION_EMITTED`** (`OPEN`) |
+
+## 1. Instrument Evaluation: `NVDA` (`ID: 1137`) — Status: **`DECISION_EMITTED`**
+
+- **Step 3 Snapshot ID**: `snap_nvda_1137_20261221T151000Z`
+- **100-Point Confluence Score**: **`87.00 / 100.0`** (Entry Threshold: `75.0`)
+  - *News Catalyst & Conviction*: `35.0 / 35` · *Sentiment Velocity*: `12.0 / 15` · *Consensus & Surprise*: `8.0 / 10` · *Post-News Flow (RVOL)*: `12.0 / 20` · *Spread Safety*: `20.0 / 20`
+- **Diagnostic**: Ready
+"""
+        parsed = parse_orchestrator_report(v2_md)
+        bd = parsed["evaluations"]["NVDA"]["confluenceBreakdown"]
+        self.assertEqual(bd["regimeAndNews"], {"score": 35.0, "max": 35.0})
+        self.assertEqual(bd["windowAndHtf"], {"score": 12.0, "max": 15.0})
+        self.assertEqual(bd["momentum"], {"score": 8.0, "max": 10.0})
+        self.assertEqual(bd["volatilityRvol"], {"score": 12.0, "max": 20.0})
+        self.assertEqual(bd["spreadEfficiency"], {"score": 20.0, "max": 20.0})
+
 
 if __name__ == "__main__":
     unittest.main()

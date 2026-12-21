@@ -45,8 +45,13 @@ def fetch_github_repo_file(
     file_path: str,
     token: str | None = None,
     local_dir: Path | None = None,
+    ref: str = "telemetry",
+    fallback_ref: str | None = "main",
 ) -> str | None:
-    """Fetch content from local path, GitHub Contents API (for private/public repos), or raw URL."""
+    """Fetch content from local path, GitHub Contents API (for private/public repos), or raw URL.
+
+    Tries `ref` (default `telemetry`) first, then `fallback_ref` (default `main`) if unavailable.
+    """
     # 1. Local path check
     if local_dir:
         loc = local_dir / file_path
@@ -58,34 +63,40 @@ def fetch_github_repo_file(
             except Exception as e:
                 print(f"[WARN] Failed reading local file {loc}: {e}", file=sys.stderr)
 
-    # 2. GitHub API (works reliably for private and public repositories)
-    if token:
-        api_url = f"https://api.github.com/repos/{repo}/contents/{file_path}?ref=main"
+    refs_to_try: list[str] = []
+    for r in (ref, fallback_ref):
+        if r and r not in refs_to_try:
+            refs_to_try.append(r)
+
+    for target_ref in refs_to_try:
+        # 2. GitHub API (works reliably for private and public repositories)
+        if token:
+            api_url = f"https://api.github.com/repos/{repo}/contents/{file_path}?ref={urllib.parse.quote(target_ref, safe='')}"
+            try:
+                req = urllib.request.Request(api_url)
+                req.add_header("User-Agent", "trader-dashboard-builder/1.0")
+                req.add_header("Authorization", f"Bearer {token}")
+                req.add_header("Accept", "application/vnd.github.v3.raw")
+                with urllib.request.urlopen(req, timeout=15) as resp:
+                    content = resp.read().decode("utf-8")
+                    print(f"[+] Fetched via GitHub API ({target_ref}): {file_path}")
+                    return content
+            except Exception as e:
+                print(f"[DEBUG] GitHub API fetch failed for {file_path}@{target_ref}: {e}", file=sys.stderr)
+
+        # 3. Raw GitHub URL
+        raw_url = f"https://raw.githubusercontent.com/{repo}/{urllib.parse.quote(target_ref, safe='')}/{file_path}"
         try:
-            req = urllib.request.Request(api_url)
+            req = urllib.request.Request(raw_url)
             req.add_header("User-Agent", "trader-dashboard-builder/1.0")
-            req.add_header("Authorization", f"Bearer {token}")
-            req.add_header("Accept", "application/vnd.github.v3.raw")
+            if token:
+                req.add_header("Authorization", f"token {token}")
             with urllib.request.urlopen(req, timeout=15) as resp:
                 content = resp.read().decode("utf-8")
-                print(f"[+] Fetched via GitHub API: {file_path}")
+                print(f"[+] Fetched via Raw GitHub ({target_ref}): {file_path}")
                 return content
         except Exception as e:
-            print(f"[DEBUG] GitHub API fetch failed for {file_path}: {e}", file=sys.stderr)
-
-    # 3. Raw GitHub URL
-    raw_url = f"https://raw.githubusercontent.com/{repo}/main/{file_path}"
-    try:
-        req = urllib.request.Request(raw_url)
-        req.add_header("User-Agent", "trader-dashboard-builder/1.0")
-        if token:
-            req.add_header("Authorization", f"token {token}")
-        with urllib.request.urlopen(req, timeout=15) as resp:
-            content = resp.read().decode("utf-8")
-            print(f"[+] Fetched via Raw GitHub: {file_path}")
-            return content
-    except Exception as e:
-        print(f"[WARN] Raw fetch failed for {file_path}: {e}", file=sys.stderr)
+            print(f"[WARN] Raw fetch failed for {file_path}@{target_ref}: {e}", file=sys.stderr)
 
     return None
 
@@ -250,7 +261,16 @@ def parse_orchestrator_report(report_md: str) -> dict[str, Any]:
             "volatilityRvol": {"score": 0.0, "max": 15.0},
             "spreadEfficiency": {"score": 0.0, "max": 15.0},
         }
-        b_match = re.search(
+        b_match_v2 = re.search(
+            r"News Catalyst & Conviction\*:\s*`?([\d\.]+)\s*/\s*35`?.*?"
+            r"Sentiment Velocity\*:\s*`?([\d\.]+)\s*/\s*15`?.*?"
+            r"Consensus & Surprise\*:\s*`?([\d\.]+)\s*/\s*10`?.*?"
+            r"Post-News Flow(?:\s*\(RVOL\))?\*:\s*`?([\d\.]+)\s*/\s*20`?.*?"
+            r"Spread Safety\*:\s*`?([\d\.]+)\s*/\s*20`?",
+            block,
+            re.DOTALL,
+        )
+        b_match_legacy = re.search(
             r"(?:Signal Regime & News|[A-Za-z0-9_]+\s+Signal Regime & News)\*:\s*`?([\d\.]+)\s*/\s*35`?.*?"
             r"Window & HTF\*:\s*`?([\d\.]+)\s*/\s*20`?.*?"
             r"Momentum(?:\s*\(RSI/ADX\))?\*:\s*`?([\d\.]+)\s*/\s*15`?.*?"
@@ -259,12 +279,18 @@ def parse_orchestrator_report(report_md: str) -> dict[str, Any]:
             block,
             re.DOTALL,
         )
-        if b_match:
-            breakdown["regimeAndNews"]["score"] = float(b_match.group(1))
-            breakdown["windowAndHtf"]["score"] = float(b_match.group(2))
-            breakdown["momentum"]["score"] = float(b_match.group(3))
-            breakdown["volatilityRvol"]["score"] = float(b_match.group(4))
-            breakdown["spreadEfficiency"]["score"] = float(b_match.group(5))
+        if b_match_v2:
+            breakdown["regimeAndNews"] = {"score": float(b_match_v2.group(1)), "max": 35.0}
+            breakdown["windowAndHtf"] = {"score": float(b_match_v2.group(2)), "max": 15.0}
+            breakdown["momentum"] = {"score": float(b_match_v2.group(3)), "max": 10.0}
+            breakdown["volatilityRvol"] = {"score": float(b_match_v2.group(4)), "max": 20.0}
+            breakdown["spreadEfficiency"] = {"score": float(b_match_v2.group(5)), "max": 20.0}
+        elif b_match_legacy:
+            breakdown["regimeAndNews"]["score"] = float(b_match_legacy.group(1))
+            breakdown["windowAndHtf"]["score"] = float(b_match_legacy.group(2))
+            breakdown["momentum"]["score"] = float(b_match_legacy.group(3))
+            breakdown["volatilityRvol"]["score"] = float(b_match_legacy.group(4))
+            breakdown["spreadEfficiency"]["score"] = float(b_match_legacy.group(5))
 
         veto_m = re.search(r"\*\*Active Hard Vetoes\*\*:\s*`?([^`\n]+)`?", block)
         vetoes_raw = veto_m.group(1).strip() if veto_m else ""
@@ -1060,6 +1086,7 @@ def build_history_payload(
 def main() -> None:
     parser = argparse.ArgumentParser(description="Build trading dashboard static JSON payloads.")
     parser.add_argument("--agent-repo", default="knightkalman/trader-agent", help="GitHub repository of the trading agent.")
+    parser.add_argument("--telemetry-ref", default="telemetry", help="Git ref hosting runtime telemetry (default: telemetry, falls back to main).")
     parser.add_argument("--local-agent-dir", default="../trading-agent", help="Path to local trading agent repository checkout.")
     parser.add_argument("--account", default="demo", choices=["demo", "real"], help="Target account mode.")
     parser.add_argument("--output-dir", default="site/data", help="Target output directory for static JSON.")
@@ -1070,10 +1097,11 @@ def main() -> None:
     output_path.mkdir(parents=True, exist_ok=True)
 
     agent_repo = args.agent_repo.strip()
+    telemetry_ref = args.telemetry_ref.strip() or "telemetry"
     account = args.account.strip()
     local_dir = Path(args.local_agent_dir).resolve()
 
-    print(f"[*] Building Trading Dashboard Data (repo={agent_repo}, account={account})")
+    print(f"[*] Building Trading Dashboard Data (repo={agent_repo}, telemetry_ref={telemetry_ref}, account={account})")
     print(f"[*] Local agent directory check: {local_dir} (exists={local_dir.exists()})")
 
     # 1. Read or fetch orchestrator latest cycle report
@@ -1082,6 +1110,7 @@ def main() -> None:
         file_path="reports/orchestrator/latest-cycle-report.md",
         token=args.token,
         local_dir=local_dir,
+        ref=telemetry_ref,
     )
     if raw_orch:
         orchestrator_data = parse_orchestrator_report(raw_orch)
@@ -1116,6 +1145,7 @@ def main() -> None:
             file_path="trading-targets/tickers.md",
             token=args.token,
             local_dir=local_dir,
+            ref=telemetry_ref,
         )
         ticker_list: list[tuple[str, str]] = []
         if tickers_content:
@@ -1134,6 +1164,7 @@ def main() -> None:
                 file_path=f"data/market_snapshots/{sym.lower()}-{inst_id}-latest.json",
                 token=args.token,
                 local_dir=local_dir,
+                ref=telemetry_ref,
             )
             if raw_snap:
                 try:
@@ -1148,6 +1179,7 @@ def main() -> None:
             file_path="data/market_snapshots/oil-17-latest.json",
             token=args.token,
             local_dir=local_dir,
+            ref=telemetry_ref,
         )
         if raw_snap:
             try:
@@ -1173,6 +1205,7 @@ def main() -> None:
         file_path=f"reports/daily/monitor-latest-{account}.md",
         token=args.token,
         local_dir=local_dir,
+        ref=telemetry_ref,
     )
     if raw_monitor:
         parsed_monitor = parse_monitor_markdown(raw_monitor, agent_repo, account)
@@ -1201,6 +1234,7 @@ def main() -> None:
         file_path=f"reports/daily/history-latest-{account}.json",
         token=args.token,
         local_dir=local_dir,
+        ref=telemetry_ref,
     )
     history_doc: dict[str, Any] | None = None
     if raw_hist:
