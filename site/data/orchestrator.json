@@ -3,11 +3,11 @@
   "confluenceBreakdown": {
     "momentum": {
       "max": 10.0,
-      "score": 10.0
+      "score": 7.0
     },
     "regimeAndNews": {
       "max": 35.0,
-      "score": 20.0
+      "score": 35.0
     },
     "spreadEfficiency": {
       "max": 20.0,
@@ -15,17 +15,17 @@
     },
     "volatilityRvol": {
       "max": 20.0,
-      "score": 20.0
+      "score": 4.0
     },
     "windowAndHtf": {
       "max": 15.0,
-      "score": 8.0
+      "score": 5.0
     }
   },
-  "confluenceScore": 78.0,
+  "confluenceScore": 71.0,
   "confluenceThreshold": 75.0,
-  "cycleTimestamp": "2026-12-23T21:12:18Z",
-  "diagnostic": "New NVDA entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 70.8 >= 70.0 (extreme exhaustion); blocking new long entry.', 'News-sentiment alignment guard: 24h net sentiment (-0.084 <= -0.020) opposes long entry.', 'News-sentiment alignment guard: decay-weighted sentiment (-0.147 <= -0.020) opposes long entry.', 'Pullback proximity guard: NVDA extended 2.26x ATR beyond EMA20 (RVOL=1.32x, ADX=43.3); wait for pullback <= 1.00x ATR.', 'Intraday extension guard: NVDA already up +4.36% today (>= +2.5% chasing limit, RSI=70.8); blocking extended long entry.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity NVDA; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).']",
+  "cycleTimestamp": "2026-12-23T21:23:42Z",
+  "diagnostic": "New ORCL entry blocked by hard veto(es): ['Outside regular US cash market hours (09:45\u201315:15 ET) for equity ORCL; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).', 'Short-entry 15m momentum guard: 15m trend is bullish and price (118.06) > EMA20 (117.86); blocking short into intraday bounce.', 'Intraday market-breadth filter: 91% of watchlist is intraday bullish (>= 60%); blocking new equity short.', 'Equity low-volume veto: RVOL (0.20x < 0.65x); insufficient intraday participation.', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on ORCL.', 'Broad market regime veto: SPY (+0.79%) / QQQ (+1.21%) intraday bullish above 15m EMA20 & VWAP; blocking new equity short on ORCL.']",
   "dispatchChannel": "inline_prepare",
   "evaluations": {
     "AMD": {
@@ -38,7 +38,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 24.0
+          "score": 20.0
         },
         "spreadEfficiency": {
           "max": 20.0,
@@ -46,22 +46,32 @@
         },
         "volatilityRvol": {
           "max": 20.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 15.0,
-          "score": 5.0
+          "score": 3.0
         }
       },
-      "confluenceScore": 71.0,
+      "confluenceScore": 57.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New AMD entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity AMD; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).']",
+      "diagnostic": "New AMD entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 75.7 >= 70.0 (extreme exhaustion); blocking new long entry.', 'News-sentiment alignment guard: 24h net sentiment (-0.097 <= -0.020) opposes long entry.', 'News-sentiment alignment guard: decay-weighted sentiment (-0.306 <= -0.020) opposes long entry.', 'News-sentiment alignment guard: 4h fresh sentiment (-0.194 <= -0.050) opposes long entry.', 'Pullback proximity guard: AMD extended 2.34x ATR beyond EMA20 (RVOL=0.57x, ADX=35.4); wait for pullback <= 1.00x ATR.', 'Intraday extension guard: AMD already up +2.52% today (>= +2.5% chasing limit, RSI=75.7); blocking extended long entry.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity AMD; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).', 'Equity low-volume veto: RVOL (0.57x < 0.65x); insufficient intraday participation.']",
       "direction": "neutral",
       "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15).",
+        "Overbought momentum veto: RSI(14) is 75.7 >= 70.0 (extreme exhaustion)",
+        "blocking new long entry.",
+        "News-sentiment alignment guard: 24h net sentiment (-0.097 <= -0.020) opposes long entry.",
+        "News-sentiment alignment guard: decay-weighted sentiment (-0.306 <= -0.020) opposes long entry.",
+        "News-sentiment alignment guard: 4h fresh sentiment (-0.194 <= -0.050) opposes long entry.",
+        "Pullback proximity guard: AMD extended 2.34x ATR beyond EMA20 (RVOL=0.57x, ADX=35.4)",
+        "wait for pullback <= 1.00x ATR.",
+        "Intraday extension guard: AMD already up +2.52% today (>= +2.5% chasing limit, RSI=75.7)",
+        "blocking extended long entry.",
         "Outside regular US cash market hours (09:45\u201315:15 ET) for equity AMD",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2)."
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).",
+        "Equity low-volume veto: RVOL (0.57x < 0.65x)",
+        "insufficient intraday participation."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1832,
@@ -75,7 +85,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_amd_1832_20261223T211142Z",
+      "snapshotId": "snap_amd_1832_20261223T212139Z",
       "status": "NO_ACTION",
       "symbol": "AMD"
     },
@@ -85,7 +95,7 @@
       "confluenceBreakdown": {
         "momentum": {
           "max": 10.0,
-          "score": 7.0
+          "score": 10.0
         },
         "regimeAndNews": {
           "max": 35.0,
@@ -93,7 +103,7 @@
         },
         "spreadEfficiency": {
           "max": 20.0,
-          "score": 20.0
+          "score": 12.0
         },
         "volatilityRvol": {
           "max": 20.0,
@@ -104,18 +114,18 @@
           "score": 5.0
         }
       },
-      "confluenceScore": 71.0,
+      "confluenceScore": 66.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New AMZN entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 66.1 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Pullback proximity guard: AMZN extended 1.47x ATR beyond EMA20 (RVOL=0.81x, ADX=22.4); wait for pullback <= 1.25x ATR.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity AMZN; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).']",
+      "diagnostic": "New AMZN entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 62.7 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity AMZN; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).', 'Equity low-volume veto: RVOL (0.45x < 0.65x); insufficient intraday participation.']",
       "direction": "neutral",
       "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 66.1 >= 60.0 without directional tier-1 catalyst",
+        "Overbought momentum veto: RSI(14) is 62.7 >= 60.0 without directional tier-1 catalyst",
         "blocking new long entry at extended levels.",
-        "Pullback proximity guard: AMZN extended 1.47x ATR beyond EMA20 (RVOL=0.81x, ADX=22.4)",
-        "wait for pullback <= 1.25x ATR.",
         "Outside regular US cash market hours (09:45\u201315:15 ET) for equity AMZN",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2)."
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).",
+        "Equity low-volume veto: RVOL (0.45x < 0.65x)",
+        "insufficient intraday participation."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1005,
@@ -129,7 +139,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_amzn_1005_20261223T211142Z",
+      "snapshotId": "snap_amzn_1005_20261223T212139Z",
       "status": "NO_ACTION",
       "symbol": "AMZN"
     },
@@ -160,19 +170,17 @@
       },
       "confluenceScore": 36.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8859,
-      "diagnostic": "New ARM entry blocked by hard veto(es): ['eToro spread (0.425%) exceeds hard cap (0.15%).', 'Overbought momentum veto: RSI(14) is 64.3 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Pullback proximity guard: ARM extended 1.55x ATR beyond EMA20 (RVOL=0.61x, ADX=21.5); wait for pullback <= 1.25x ATR.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity ARM; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).', 'Equity low-volume veto: RVOL (0.61x < 0.65x); insufficient intraday participation.']",
+      "convictionScore": 0.8696,
+      "diagnostic": "New ARM entry blocked by hard veto(es): ['eToro spread (0.170%) exceeds hard cap (0.15%).', 'Overbought momentum veto: RSI(14) is 65.7 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Pullback proximity guard: ARM extended 1.41x ATR beyond EMA20 (RVOL=0.88x, ADX=23.4); wait for pullback <= 1.25x ATR.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity ARM; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).']",
       "direction": "buy",
       "hardVetoes": [
-        "eToro spread (0.425%) exceeds hard cap (0.15%).",
-        "Overbought momentum veto: RSI(14) is 64.3 >= 60.0 without directional tier-1 catalyst",
+        "eToro spread (0.170%) exceeds hard cap (0.15%).",
+        "Overbought momentum veto: RSI(14) is 65.7 >= 60.0 without directional tier-1 catalyst",
         "blocking new long entry at extended levels.",
-        "Pullback proximity guard: ARM extended 1.55x ATR beyond EMA20 (RVOL=0.61x, ADX=21.5)",
+        "Pullback proximity guard: ARM extended 1.41x ATR beyond EMA20 (RVOL=0.88x, ADX=23.4)",
         "wait for pullback <= 1.25x ATR.",
         "Outside regular US cash market hours (09:45\u201315:15 ET) for equity ARM",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).",
-        "Equity low-volume veto: RVOL (0.61x < 0.65x)",
-        "insufficient intraday participation."
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1365,
@@ -186,7 +194,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_arm_1365_20261223T211142Z",
+      "snapshotId": "snap_arm_1365_20261223T212139Z",
       "status": "NO_ACTION",
       "symbol": "ARM"
     },
@@ -204,27 +212,28 @@
         },
         "spreadEfficiency": {
           "max": 20.0,
-          "score": 0.0
+          "score": 20.0
         },
         "volatilityRvol": {
           "max": 20.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 15.0,
           "score": 5.0
         }
       },
-      "confluenceScore": 51.0,
+      "confluenceScore": 63.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.12,
-      "diagnostic": "New ASML entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'eToro spread (0.238%) exceeds hard cap (0.15%).', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity ASML; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).']",
+      "diagnostic": "New ASML entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity ASML; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).', 'Equity low-volume veto: RVOL (0.60x < 0.65x); insufficient intraday participation.']",
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
-        "eToro spread (0.238%) exceeds hard cap (0.15%).",
         "Outside regular US cash market hours (09:45\u201315:15 ET) for equity ASML",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2)."
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).",
+        "Equity low-volume veto: RVOL (0.60x < 0.65x)",
+        "insufficient intraday participation."
       ],
       "hasHardVetoes": true,
       "instrumentId": 4244,
@@ -238,7 +247,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_asml_4244_20261223T211142Z",
+      "snapshotId": "snap_asml_4244_20261223T212139Z",
       "status": "NO_ACTION",
       "symbol": "ASML"
     },
@@ -252,7 +261,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 19.43
+          "score": 19.15
         },
         "spreadEfficiency": {
           "max": 20.0,
@@ -260,23 +269,25 @@
         },
         "volatilityRvol": {
           "max": 20.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 15.0,
           "score": 5.0
         }
       },
-      "confluenceScore": 43.43,
+      "confluenceScore": 35.15,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.12,
-      "diagnostic": "New CAT entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'eToro spread (0.248%) exceeds hard cap (0.15%).', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity CAT; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).']",
+      "diagnostic": "New CAT entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'eToro spread (0.208%) exceeds hard cap (0.15%).', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity CAT; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).', 'Equity low-volume veto: RVOL (0.42x < 0.65x); insufficient intraday participation.']",
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
-        "eToro spread (0.248%) exceeds hard cap (0.15%).",
+        "eToro spread (0.208%) exceeds hard cap (0.15%).",
         "Outside regular US cash market hours (09:45\u201315:15 ET) for equity CAT",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2)."
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).",
+        "Equity low-volume veto: RVOL (0.42x < 0.65x)",
+        "insufficient intraday participation."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1012,
@@ -290,7 +301,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_cat_1012_20261223T211142Z",
+      "snapshotId": "snap_cat_1012_20261223T212139Z",
       "status": "NO_ACTION",
       "symbol": "CAT"
     },
@@ -322,12 +333,12 @@
       "confluenceScore": 29.33,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.4,
-      "diagnostic": "New COP entry blocked by hard veto(es): ['eToro spread (0.456%) exceeds hard cap (0.15%).', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity COP; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).', 'Equity trend-strength veto: ADX(14) 14.2 < 18.0 (choppy/range-bound market).', 'Equity low-volume veto: RVOL (0.49x < 0.65x); insufficient intraday participation.']",
+      "diagnostic": "New COP entry blocked by hard veto(es): ['eToro spread (0.456%) exceeds hard cap (0.15%).', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity COP; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).', 'Equity trend-strength veto: ADX(14) 14.2 < 18.0 (choppy/range-bound market).', 'Equity low-volume veto: RVOL (0.49x < 0.65x); insufficient intraday participation.']",
       "direction": "buy",
       "hardVetoes": [
         "eToro spread (0.456%) exceeds hard cap (0.15%).",
         "Outside regular US cash market hours (09:45\u201315:15 ET) for equity COP",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).",
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).",
         "Equity trend-strength veto: ADX(14) 14.2 < 18.0 (choppy/range-bound market).",
         "Equity low-volume veto: RVOL (0.49x < 0.65x)",
         "insufficient intraday participation."
@@ -344,7 +355,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_cop_1510_20261223T211142Z",
+      "snapshotId": "snap_cop_1510_20261223T212139Z",
       "status": "NO_ACTION",
       "symbol": "COP"
     },
@@ -370,22 +381,22 @@
         },
         "windowAndHtf": {
           "max": 15.0,
-          "score": 10.0
+          "score": 3.0
         }
       },
-      "confluenceScore": 52.29,
+      "confluenceScore": 45.29,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9992,
-      "diagnostic": "New CRWD entry blocked by hard veto(es): ['eToro spread (0.253%) exceeds hard cap (0.15%).', 'Post-headline spread stabilization guard: spread (0.253%) exceeds threshold (0.10%) following surprise catalyst.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity CRWD; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).', 'Instrument CRWD is in post-exit cooldown (27.8m < 150m; 122.2m remaining).', 'Equity trend-strength veto: ADX(14) 18.0 < 18.0 (choppy/range-bound market).']",
+      "convictionScore": 0.9513,
+      "diagnostic": "New CRWD entry blocked by hard veto(es): ['eToro spread (0.195%) exceeds hard cap (0.15%).', 'Post-headline spread stabilization guard: spread (0.195%) exceeds threshold (0.10%) following surprise catalyst.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity CRWD; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).', 'Instrument CRWD is in post-exit cooldown (39.2m < 150m; 110.8m remaining).', 'Equity trend-strength veto: ADX(14) 17.7 < 18.0 (choppy/range-bound market).']",
       "direction": "buy",
       "hardVetoes": [
-        "eToro spread (0.253%) exceeds hard cap (0.15%).",
-        "Post-headline spread stabilization guard: spread (0.253%) exceeds threshold (0.10%) following surprise catalyst.",
+        "eToro spread (0.195%) exceeds hard cap (0.15%).",
+        "Post-headline spread stabilization guard: spread (0.195%) exceeds threshold (0.10%) following surprise catalyst.",
         "Outside regular US cash market hours (09:45\u201315:15 ET) for equity CRWD",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).",
-        "Instrument CRWD is in post-exit cooldown (27.8m < 150m",
-        "122.2m remaining).",
-        "Equity trend-strength veto: ADX(14) 18.0 < 18.0 (choppy/range-bound market)."
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).",
+        "Instrument CRWD is in post-exit cooldown (39.2m < 150m",
+        "110.8m remaining).",
+        "Equity trend-strength veto: ADX(14) 17.7 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 5506,
@@ -399,7 +410,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_crwd_5506_20261223T211142Z",
+      "snapshotId": "snap_crwd_5506_20261223T212139Z",
       "status": "NO_ACTION",
       "symbol": "CRWD"
     },
@@ -421,23 +432,23 @@
         },
         "volatilityRvol": {
           "max": 20.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 15.0,
           "score": 15.0
         }
       },
-      "confluenceScore": 74.0,
+      "confluenceScore": 66.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New GOOGL entry blocked by hard veto(es): ['News-sentiment alignment guard: 24h net sentiment (+0.045 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: decay-weighted sentiment (+0.110 >= +0.020) opposes short entry.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity GOOGL; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).', 'Intraday market-breadth filter: 91% of watchlist is intraday bullish (>= 60%); blocking new equity short.', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on GOOGL.', 'Broad market regime veto: SPY (+0.79%) / QQQ (+1.21%) intraday bullish above 15m EMA20 & VWAP; blocking new equity short on GOOGL.']",
+      "diagnostic": "New GOOGL entry blocked by hard veto(es): ['News-sentiment alignment guard: 24h net sentiment (+0.039 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: decay-weighted sentiment (+0.108 >= +0.020) opposes short entry.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity GOOGL; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).', 'Intraday market-breadth filter: 91% of watchlist is intraday bullish (>= 60%); blocking new equity short.', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on GOOGL.', 'Broad market regime veto: SPY (+0.79%) / QQQ (+1.21%) intraday bullish above 15m EMA20 & VWAP; blocking new equity short on GOOGL.']",
       "direction": "neutral",
       "hardVetoes": [
-        "News-sentiment alignment guard: 24h net sentiment (+0.045 >= +0.020) opposes short entry.",
-        "News-sentiment alignment guard: decay-weighted sentiment (+0.110 >= +0.020) opposes short entry.",
+        "News-sentiment alignment guard: 24h net sentiment (+0.039 >= +0.020) opposes short entry.",
+        "News-sentiment alignment guard: decay-weighted sentiment (+0.108 >= +0.020) opposes short entry.",
         "Outside regular US cash market hours (09:45\u201315:15 ET) for equity GOOGL",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).",
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).",
         "Intraday market-breadth filter: 91% of watchlist is intraday bullish (>= 60%)",
         "blocking new equity short.",
         "Equity 4h HTF alignment veto: 4h trend is bullish",
@@ -457,7 +468,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_googl_6434_20261223T211142Z",
+      "snapshotId": "snap_googl_6434_20261223T212139Z",
       "status": "NO_ACTION",
       "symbol": "GOOGL"
     },
@@ -471,7 +482,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 14.24
+          "score": 14.36
         },
         "spreadEfficiency": {
           "max": 20.0,
@@ -479,26 +490,26 @@
         },
         "volatilityRvol": {
           "max": 20.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 15.0,
           "score": 5.0
         }
       },
-      "confluenceScore": 38.24,
+      "confluenceScore": 30.36,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New GS entry blocked by hard veto(es): ['eToro spread (0.692%) exceeds hard cap (0.15%).', 'Overbought momentum veto: RSI(14) is 67.4 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Pullback proximity guard: GS extended 1.65x ATR beyond EMA20 (RVOL=0.92x, ADX=26.9); wait for pullback <= 1.00x ATR.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity GS; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).']",
+      "diagnostic": "New GS entry blocked by hard veto(es): ['eToro spread (0.693%) exceeds hard cap (0.15%).', 'Overbought momentum veto: RSI(14) is 67.3 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Pullback proximity guard: GS extended 1.58x ATR beyond EMA20 (RVOL=0.81x, ADX=26.7); wait for pullback <= 1.00x ATR.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity GS; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).']",
       "direction": "neutral",
       "hardVetoes": [
-        "eToro spread (0.692%) exceeds hard cap (0.15%).",
-        "Overbought momentum veto: RSI(14) is 67.4 >= 60.0 without directional tier-1 catalyst",
+        "eToro spread (0.693%) exceeds hard cap (0.15%).",
+        "Overbought momentum veto: RSI(14) is 67.3 >= 60.0 without directional tier-1 catalyst",
         "blocking new long entry at extended levels.",
-        "Pullback proximity guard: GS extended 1.65x ATR beyond EMA20 (RVOL=0.92x, ADX=26.9)",
+        "Pullback proximity guard: GS extended 1.58x ATR beyond EMA20 (RVOL=0.81x, ADX=26.7)",
         "wait for pullback <= 1.00x ATR.",
         "Outside regular US cash market hours (09:45\u201315:15 ET) for equity GS",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2)."
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1467,
@@ -512,7 +523,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_gs_1467_20261223T211142Z",
+      "snapshotId": "snap_gs_1467_20261223T212139Z",
       "status": "NO_ACTION",
       "symbol": "GS"
     },
@@ -526,11 +537,11 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 26.34
+          "score": 25.93
         },
         "spreadEfficiency": {
           "max": 20.0,
-          "score": 20.0
+          "score": 0.0
         },
         "volatilityRvol": {
           "max": 20.0,
@@ -538,19 +549,22 @@
         },
         "windowAndHtf": {
           "max": 15.0,
-          "score": 5.0
+          "score": 3.0
         }
       },
-      "confluenceScore": 65.34,
+      "confluenceScore": 42.93,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New HOOD entry blocked by hard veto(es): ['Outside regular US cash market hours (09:45\u201315:15 ET) for equity HOOD; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).', 'Instrument HOOD is in post-exit cooldown (47.6m < 60m; 12.4m remaining).']",
+      "diagnostic": "New HOOD entry blocked by hard veto(es): ['eToro spread (0.184%) exceeds hard cap (0.15%).', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity HOOD; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).', 'Instrument HOOD is in post-exit cooldown (59.0m < 60m; 1.0m remaining).', 'Equity low-volume veto: RVOL (0.44x < 0.65x); insufficient intraday participation.']",
       "direction": "neutral",
       "hardVetoes": [
+        "eToro spread (0.184%) exceeds hard cap (0.15%).",
         "Outside regular US cash market hours (09:45\u201315:15 ET) for equity HOOD",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).",
-        "Instrument HOOD is in post-exit cooldown (47.6m < 60m",
-        "12.4m remaining)."
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).",
+        "Instrument HOOD is in post-exit cooldown (59.0m < 60m",
+        "1.0m remaining).",
+        "Equity low-volume veto: RVOL (0.44x < 0.65x)",
+        "insufficient intraday participation."
       ],
       "hasHardVetoes": true,
       "instrumentId": 9272,
@@ -564,7 +578,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_hood_9272_20261223T211142Z",
+      "snapshotId": "snap_hood_9272_20261223T212139Z",
       "status": "NO_ACTION",
       "symbol": "HOOD"
     },
@@ -582,30 +596,33 @@
         },
         "spreadEfficiency": {
           "max": 20.0,
-          "score": 20.0
+          "score": 0.0
         },
         "volatilityRvol": {
           "max": 20.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 15.0,
           "score": 8.0
         }
       },
-      "confluenceScore": 70.0,
+      "confluenceScore": 42.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New INTC entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 76.5 >= 70.0 (extreme exhaustion); blocking new long entry.', 'News-sentiment alignment guard: 24h net sentiment (-0.091 <= -0.020) opposes long entry.', 'Pullback proximity guard: INTC extended 2.51x ATR beyond EMA20 (RVOL=1.04x, ADX=27.2); wait for pullback <= 1.00x ATR.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity INTC; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).']",
+      "diagnostic": "New INTC entry blocked by hard veto(es): ['eToro spread (0.190%) exceeds hard cap (0.15%).', 'Overbought momentum veto: RSI(14) is 75.5 >= 70.0 (extreme exhaustion); blocking new long entry.', 'News-sentiment alignment guard: 24h net sentiment (-0.081 <= -0.020) opposes long entry.', 'Pullback proximity guard: INTC extended 2.32x ATR beyond EMA20 (RVOL=0.20x, ADX=30.0); wait for pullback <= 1.00x ATR.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity INTC; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).', 'Equity low-volume veto: RVOL (0.20x < 0.65x); insufficient intraday participation.']",
       "direction": "neutral",
       "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 76.5 >= 70.0 (extreme exhaustion)",
+        "eToro spread (0.190%) exceeds hard cap (0.15%).",
+        "Overbought momentum veto: RSI(14) is 75.5 >= 70.0 (extreme exhaustion)",
         "blocking new long entry.",
-        "News-sentiment alignment guard: 24h net sentiment (-0.091 <= -0.020) opposes long entry.",
-        "Pullback proximity guard: INTC extended 2.51x ATR beyond EMA20 (RVOL=1.04x, ADX=27.2)",
+        "News-sentiment alignment guard: 24h net sentiment (-0.081 <= -0.020) opposes long entry.",
+        "Pullback proximity guard: INTC extended 2.32x ATR beyond EMA20 (RVOL=0.20x, ADX=30.0)",
         "wait for pullback <= 1.00x ATR.",
         "Outside regular US cash market hours (09:45\u201315:15 ET) for equity INTC",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2)."
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).",
+        "Equity low-volume veto: RVOL (0.20x < 0.65x)",
+        "insufficient intraday participation."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1021,
@@ -619,7 +636,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_intc_1021_20261223T211142Z",
+      "snapshotId": "snap_intc_1021_20261223T212139Z",
       "status": "NO_ACTION",
       "symbol": "INTC"
     },
@@ -637,7 +654,7 @@
         },
         "spreadEfficiency": {
           "max": 20.0,
-          "score": 12.0
+          "score": 20.0
         },
         "volatilityRvol": {
           "max": 20.0,
@@ -648,16 +665,16 @@
           "score": 5.0
         }
       },
-      "confluenceScore": 52.0,
+      "confluenceScore": 60.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New META entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity META; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).', 'Equity trend-strength veto: ADX(14) 15.3 < 18.0 (choppy/range-bound market).']",
+      "diagnostic": "New META entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity META; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).', 'Equity trend-strength veto: ADX(14) 14.7 < 18.0 (choppy/range-bound market).']",
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
         "Outside regular US cash market hours (09:45\u201315:15 ET) for equity META",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).",
-        "Equity trend-strength veto: ADX(14) 15.3 < 18.0 (choppy/range-bound market)."
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).",
+        "Equity trend-strength veto: ADX(14) 14.7 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1003,
@@ -671,7 +688,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_meta_1003_20261223T211142Z",
+      "snapshotId": "snap_meta_1003_20261223T212139Z",
       "status": "NO_ACTION",
       "symbol": "META"
     },
@@ -693,26 +710,26 @@
         },
         "volatilityRvol": {
           "max": 20.0,
-          "score": 12.0
+          "score": 20.0
         },
         "windowAndHtf": {
           "max": 15.0,
           "score": 5.0
         }
       },
-      "confluenceScore": 62.0,
+      "confluenceScore": 70.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9498,
-      "diagnostic": "New MRK entry blocked by hard veto(es): ['eToro spread (0.809%) exceeds hard cap (0.15%).', 'Post-headline spread stabilization guard: spread (0.809%) exceeds threshold (0.10%) following surprise catalyst.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity MRK; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).', 'Instrument MRK is in post-exit cooldown (39.9m < 60m; 20.1m remaining).', 'Equity trend-strength veto: ADX(14) 15.5 < 18.0 (choppy/range-bound market).']",
+      "convictionScore": 0.9499,
+      "diagnostic": "New MRK entry blocked by hard veto(es): ['eToro spread (0.593%) exceeds hard cap (0.15%).', 'Post-headline spread stabilization guard: spread (0.593%) exceeds threshold (0.10%) following surprise catalyst.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity MRK; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).', 'Instrument MRK is in post-exit cooldown (51.3m < 60m; 8.7m remaining).', 'Equity trend-strength veto: ADX(14) 15.6 < 18.0 (choppy/range-bound market).']",
       "direction": "buy",
       "hardVetoes": [
-        "eToro spread (0.809%) exceeds hard cap (0.15%).",
-        "Post-headline spread stabilization guard: spread (0.809%) exceeds threshold (0.10%) following surprise catalyst.",
+        "eToro spread (0.593%) exceeds hard cap (0.15%).",
+        "Post-headline spread stabilization guard: spread (0.593%) exceeds threshold (0.10%) following surprise catalyst.",
         "Outside regular US cash market hours (09:45\u201315:15 ET) for equity MRK",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).",
-        "Instrument MRK is in post-exit cooldown (39.9m < 60m",
-        "20.1m remaining).",
-        "Equity trend-strength veto: ADX(14) 15.5 < 18.0 (choppy/range-bound market)."
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).",
+        "Instrument MRK is in post-exit cooldown (51.3m < 60m",
+        "8.7m remaining).",
+        "Equity trend-strength veto: ADX(14) 15.6 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1027,
@@ -726,7 +743,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_mrk_1027_20261223T211142Z",
+      "snapshotId": "snap_mrk_1027_20261223T212139Z",
       "status": "NO_ACTION",
       "symbol": "MRK"
     },
@@ -740,7 +757,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 15.24
+          "score": 15.42
         },
         "spreadEfficiency": {
           "max": 20.0,
@@ -752,13 +769,13 @@
         },
         "windowAndHtf": {
           "max": 15.0,
-          "score": 10.0
+          "score": 5.0
         }
       },
-      "confluenceScore": 36.24,
+      "confluenceScore": 31.42,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.4,
-      "diagnostic": "New MS entry blocked by hard veto(es): ['eToro spread (0.677%) exceeds hard cap (0.15%).', 'Overbought momentum veto: RSI(14) is 60.6 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Pullback proximity guard: MS extended 1.33x ATR beyond EMA20 (RVOL=0.73x, ADX=22.7); wait for pullback <= 1.25x ATR.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity MS; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).']",
+      "diagnostic": "New MS entry blocked by hard veto(es): ['eToro spread (0.677%) exceeds hard cap (0.15%).', 'Overbought momentum veto: RSI(14) is 60.6 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Pullback proximity guard: MS extended 1.33x ATR beyond EMA20 (RVOL=0.73x, ADX=22.7); wait for pullback <= 1.25x ATR.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity MS; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).']",
       "direction": "buy",
       "hardVetoes": [
         "eToro spread (0.677%) exceeds hard cap (0.15%).",
@@ -767,7 +784,7 @@
         "Pullback proximity guard: MS extended 1.33x ATR beyond EMA20 (RVOL=0.73x, ADX=22.7)",
         "wait for pullback <= 1.25x ATR.",
         "Outside regular US cash market hours (09:45\u201315:15 ET) for equity MS",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2)."
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1976,
@@ -781,7 +798,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_ms_1976_20261223T211142Z",
+      "snapshotId": "snap_ms_1976_20261223T212139Z",
       "status": "NO_ACTION",
       "symbol": "MS"
     },
@@ -803,23 +820,25 @@
         },
         "volatilityRvol": {
           "max": 20.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 15.0,
           "score": 5.0
         }
       },
-      "confluenceScore": 71.0,
+      "confluenceScore": 63.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.12,
-      "diagnostic": "New MU entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity MU; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).', 'Equity trend-strength veto: ADX(14) 11.6 < 18.0 (choppy/range-bound market).']",
+      "diagnostic": "New MU entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity MU; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).', 'Equity trend-strength veto: ADX(14) 12.2 < 18.0 (choppy/range-bound market).', 'Equity low-volume veto: RVOL (0.48x < 0.65x); insufficient intraday participation.']",
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
         "Outside regular US cash market hours (09:45\u201315:15 ET) for equity MU",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).",
-        "Equity trend-strength veto: ADX(14) 11.6 < 18.0 (choppy/range-bound market)."
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).",
+        "Equity trend-strength veto: ADX(14) 12.2 < 18.0 (choppy/range-bound market).",
+        "Equity low-volume veto: RVOL (0.48x < 0.65x)",
+        "insufficient intraday participation."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1130,
@@ -833,7 +852,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_mu_1130_20261223T211142Z",
+      "snapshotId": "snap_mu_1130_20261223T212139Z",
       "status": "NO_ACTION",
       "symbol": "MU"
     },
@@ -855,29 +874,31 @@
         },
         "volatilityRvol": {
           "max": 20.0,
-          "score": 20.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 15.0,
-          "score": 8.0
+          "score": 15.0
         }
       },
-      "confluenceScore": 78.0,
+      "confluenceScore": 69.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New NVDA entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 70.8 >= 70.0 (extreme exhaustion); blocking new long entry.', 'News-sentiment alignment guard: 24h net sentiment (-0.084 <= -0.020) opposes long entry.', 'News-sentiment alignment guard: decay-weighted sentiment (-0.147 <= -0.020) opposes long entry.', 'Pullback proximity guard: NVDA extended 2.26x ATR beyond EMA20 (RVOL=1.32x, ADX=43.3); wait for pullback <= 1.00x ATR.', 'Intraday extension guard: NVDA already up +4.36% today (>= +2.5% chasing limit, RSI=70.8); blocking extended long entry.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity NVDA; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).']",
+      "diagnostic": "New NVDA entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 71.7 >= 70.0 (extreme exhaustion); blocking new long entry.', 'News-sentiment alignment guard: 24h net sentiment (-0.080 <= -0.020) opposes long entry.', 'News-sentiment alignment guard: decay-weighted sentiment (-0.139 <= -0.020) opposes long entry.', 'Pullback proximity guard: NVDA extended 2.13x ATR beyond EMA20 (RVOL=0.64x, ADX=44.4); wait for pullback <= 1.00x ATR.', 'Intraday extension guard: NVDA already up +4.36% today (>= +2.5% chasing limit, RSI=71.7); blocking extended long entry.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity NVDA; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).', 'Equity low-volume veto: RVOL (0.64x < 0.65x); insufficient intraday participation.']",
       "direction": "neutral",
       "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 70.8 >= 70.0 (extreme exhaustion)",
+        "Overbought momentum veto: RSI(14) is 71.7 >= 70.0 (extreme exhaustion)",
         "blocking new long entry.",
-        "News-sentiment alignment guard: 24h net sentiment (-0.084 <= -0.020) opposes long entry.",
-        "News-sentiment alignment guard: decay-weighted sentiment (-0.147 <= -0.020) opposes long entry.",
-        "Pullback proximity guard: NVDA extended 2.26x ATR beyond EMA20 (RVOL=1.32x, ADX=43.3)",
+        "News-sentiment alignment guard: 24h net sentiment (-0.080 <= -0.020) opposes long entry.",
+        "News-sentiment alignment guard: decay-weighted sentiment (-0.139 <= -0.020) opposes long entry.",
+        "Pullback proximity guard: NVDA extended 2.13x ATR beyond EMA20 (RVOL=0.64x, ADX=44.4)",
         "wait for pullback <= 1.00x ATR.",
-        "Intraday extension guard: NVDA already up +4.36% today (>= +2.5% chasing limit, RSI=70.8)",
+        "Intraday extension guard: NVDA already up +4.36% today (>= +2.5% chasing limit, RSI=71.7)",
         "blocking extended long entry.",
         "Outside regular US cash market hours (09:45\u201315:15 ET) for equity NVDA",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2)."
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).",
+        "Equity low-volume veto: RVOL (0.64x < 0.65x)",
+        "insufficient intraday participation."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1137,
@@ -891,7 +912,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_nvda_1137_20261223T211142Z",
+      "snapshotId": "snap_nvda_1137_20261223T212139Z",
       "status": "NO_ACTION",
       "symbol": "NVDA"
     },
@@ -923,15 +944,15 @@
       "confluenceScore": 58.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.4,
-      "diagnostic": "New OIL entry blocked by hard veto(es): ['1h sentiment velocity guard: velocity_1h (+0.418 >= +0.250) opposes short entry.', 'Intraday extension guard: OIL already down -3.45% today (<= -3.0% chasing limit, RSI=46.3); blocking extended short entry.', 'Instrument OIL is in post-exit cooldown (19.7m < 150m; 130.3m remaining).', 'OIL trend-strength veto: ADX(14) 19.6 < 20.0 (choppy/range-bound market).']",
+      "diagnostic": "New OIL entry blocked by hard veto(es): ['1h sentiment velocity guard: velocity_1h (+0.490 >= +0.250) opposes short entry.', 'Intraday extension guard: OIL already down -3.63% today (<= -3.0% chasing limit, RSI=46.2); blocking extended short entry.', 'Instrument OIL is in post-exit cooldown (31.1m < 150m; 118.9m remaining).', 'OIL trend-strength veto: ADX(14) 19.1 < 20.0 (choppy/range-bound market).']",
       "direction": "sellShort",
       "hardVetoes": [
-        "1h sentiment velocity guard: velocity_1h (+0.418 >= +0.250) opposes short entry.",
-        "Intraday extension guard: OIL already down -3.45% today (<= -3.0% chasing limit, RSI=46.3)",
+        "1h sentiment velocity guard: velocity_1h (+0.490 >= +0.250) opposes short entry.",
+        "Intraday extension guard: OIL already down -3.63% today (<= -3.0% chasing limit, RSI=46.2)",
         "blocking extended short entry.",
-        "Instrument OIL is in post-exit cooldown (19.7m < 150m",
-        "130.3m remaining).",
-        "OIL trend-strength veto: ADX(14) 19.6 < 20.0 (choppy/range-bound market)."
+        "Instrument OIL is in post-exit cooldown (31.1m < 150m",
+        "118.9m remaining).",
+        "OIL trend-strength veto: ADX(14) 19.1 < 20.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 17,
@@ -945,7 +966,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_oil_17_20261223T211142Z",
+      "snapshotId": "snap_oil_17_20261223T212139Z",
       "status": "NO_ACTION",
       "symbol": "OIL"
     },
@@ -971,21 +992,23 @@
         },
         "windowAndHtf": {
           "max": 15.0,
-          "score": 10.0
+          "score": 5.0
         }
       },
-      "confluenceScore": 76.0,
+      "confluenceScore": 71.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8897,
-      "diagnostic": "New ORCL entry blocked by hard veto(es): ['Outside regular US cash market hours (09:45\u201315:15 ET) for equity ORCL; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).', 'Short-entry 15m momentum guard: 15m trend is bullish and price (118.22) > EMA20 (117.86); blocking short into intraday bounce.', 'Intraday market-breadth filter: 91% of watchlist is intraday bullish (>= 60%); blocking new equity short.', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on ORCL.', 'Broad market regime veto: SPY (+0.79%) / QQQ (+1.21%) intraday bullish above 15m EMA20 & VWAP; blocking new equity short on ORCL.']",
+      "convictionScore": 0.8875,
+      "diagnostic": "New ORCL entry blocked by hard veto(es): ['Outside regular US cash market hours (09:45\u201315:15 ET) for equity ORCL; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).', 'Short-entry 15m momentum guard: 15m trend is bullish and price (118.06) > EMA20 (117.86); blocking short into intraday bounce.', 'Intraday market-breadth filter: 91% of watchlist is intraday bullish (>= 60%); blocking new equity short.', 'Equity low-volume veto: RVOL (0.20x < 0.65x); insufficient intraday participation.', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on ORCL.', 'Broad market regime veto: SPY (+0.79%) / QQQ (+1.21%) intraday bullish above 15m EMA20 & VWAP; blocking new equity short on ORCL.']",
       "direction": "sellShort",
       "hardVetoes": [
         "Outside regular US cash market hours (09:45\u201315:15 ET) for equity ORCL",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).",
-        "Short-entry 15m momentum guard: 15m trend is bullish and price (118.22) > EMA20 (117.86)",
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).",
+        "Short-entry 15m momentum guard: 15m trend is bullish and price (118.06) > EMA20 (117.86)",
         "blocking short into intraday bounce.",
         "Intraday market-breadth filter: 91% of watchlist is intraday bullish (>= 60%)",
         "blocking new equity short.",
+        "Equity low-volume veto: RVOL (0.20x < 0.65x)",
+        "insufficient intraday participation.",
         "Equity 4h HTF alignment veto: 4h trend is bullish",
         "blocking counter-trend short entry on ORCL.",
         "Broad market regime veto: SPY (+0.79%) / QQQ (+1.21%) intraday bullish above 15m EMA20 & VWAP",
@@ -1003,7 +1026,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_orcl_1135_20261223T211142Z",
+      "snapshotId": "snap_orcl_1135_20261223T212139Z",
       "status": "NO_ACTION",
       "symbol": "ORCL"
     },
@@ -1025,23 +1048,25 @@
         },
         "volatilityRvol": {
           "max": 20.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 15.0,
           "score": 5.0
         }
       },
-      "confluenceScore": 47.0,
+      "confluenceScore": 39.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New PLTR entry blocked by hard veto(es): ['eToro spread (0.168%) exceeds hard cap (0.15%).', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity PLTR; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).', 'Equity trend-strength veto: ADX(14) 15.1 < 18.0 (choppy/range-bound market).']",
+      "diagnostic": "New PLTR entry blocked by hard veto(es): ['eToro spread (0.154%) exceeds hard cap (0.15%).', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity PLTR; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).', 'Equity trend-strength veto: ADX(14) 14.2 < 18.0 (choppy/range-bound market).', 'Equity low-volume veto: RVOL (0.64x < 0.65x); insufficient intraday participation.']",
       "direction": "neutral",
       "hardVetoes": [
-        "eToro spread (0.168%) exceeds hard cap (0.15%).",
+        "eToro spread (0.154%) exceeds hard cap (0.15%).",
         "Outside regular US cash market hours (09:45\u201315:15 ET) for equity PLTR",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).",
-        "Equity trend-strength veto: ADX(14) 15.1 < 18.0 (choppy/range-bound market)."
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).",
+        "Equity trend-strength veto: ADX(14) 14.2 < 18.0 (choppy/range-bound market).",
+        "Equity low-volume veto: RVOL (0.64x < 0.65x)",
+        "insufficient intraday participation."
       ],
       "hasHardVetoes": true,
       "instrumentId": 7991,
@@ -1055,7 +1080,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_pltr_7991_20261223T211142Z",
+      "snapshotId": "snap_pltr_7991_20261223T212139Z",
       "status": "NO_ACTION",
       "symbol": "PLTR"
     },
@@ -1081,24 +1106,26 @@
         },
         "windowAndHtf": {
           "max": 15.0,
-          "score": 15.0
+          "score": 5.0
         }
       },
-      "confluenceScore": 49.0,
+      "confluenceScore": 39.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.4,
-      "diagnostic": "New QCOM entry blocked by hard veto(es): ['eToro spread (0.225%) exceeds hard cap (0.15%).', 'Post-headline spread stabilization guard: spread (0.225%) exceeds threshold (0.10%) following surprise catalyst.', 'Overbought momentum veto: RSI(14) is 66.5 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'News-sentiment alignment guard: decay-weighted sentiment (-0.264 <= -0.020) opposes long entry.', 'Pullback proximity guard: QCOM extended 1.89x ATR beyond EMA20 (RVOL=0.81x, ADX=33.8); wait for pullback <= 1.00x ATR.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity QCOM; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).']",
+      "diagnostic": "New QCOM entry blocked by hard veto(es): ['eToro spread (0.303%) exceeds hard cap (0.15%).', 'Post-headline spread stabilization guard: spread (0.303%) exceeds threshold (0.10%) following surprise catalyst.', 'Overbought momentum veto: RSI(14) is 68.6 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'News-sentiment alignment guard: decay-weighted sentiment (-0.194 <= -0.020) opposes long entry.', 'Pullback proximity guard: QCOM extended 2.17x ATR beyond EMA20 (RVOL=0.20x, ADX=35.5); wait for pullback <= 1.00x ATR.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity QCOM; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).', 'Equity low-volume veto: RVOL (0.20x < 0.65x); insufficient intraday participation.']",
       "direction": "buy",
       "hardVetoes": [
-        "eToro spread (0.225%) exceeds hard cap (0.15%).",
-        "Post-headline spread stabilization guard: spread (0.225%) exceeds threshold (0.10%) following surprise catalyst.",
-        "Overbought momentum veto: RSI(14) is 66.5 >= 60.0 without directional tier-1 catalyst",
+        "eToro spread (0.303%) exceeds hard cap (0.15%).",
+        "Post-headline spread stabilization guard: spread (0.303%) exceeds threshold (0.10%) following surprise catalyst.",
+        "Overbought momentum veto: RSI(14) is 68.6 >= 60.0 without directional tier-1 catalyst",
         "blocking new long entry at extended levels.",
-        "News-sentiment alignment guard: decay-weighted sentiment (-0.264 <= -0.020) opposes long entry.",
-        "Pullback proximity guard: QCOM extended 1.89x ATR beyond EMA20 (RVOL=0.81x, ADX=33.8)",
+        "News-sentiment alignment guard: decay-weighted sentiment (-0.194 <= -0.020) opposes long entry.",
+        "Pullback proximity guard: QCOM extended 2.17x ATR beyond EMA20 (RVOL=0.20x, ADX=35.5)",
         "wait for pullback <= 1.00x ATR.",
         "Outside regular US cash market hours (09:45\u201315:15 ET) for equity QCOM",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2)."
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).",
+        "Equity low-volume veto: RVOL (0.20x < 0.65x)",
+        "insufficient intraday participation."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1485,
@@ -1112,7 +1139,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_qcom_1485_20261223T211142Z",
+      "snapshotId": "snap_qcom_1485_20261223T212139Z",
       "status": "NO_ACTION",
       "symbol": "QCOM"
     },
@@ -1144,14 +1171,14 @@
       "confluenceScore": 26.8,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New SHOP entry blocked by hard veto(es): ['eToro spread (0.459%) exceeds hard cap (0.15%).', 'Post-headline spread stabilization guard: spread (0.459%) exceeds threshold (0.10%) following surprise catalyst.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity SHOP; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).', 'Equity low-volume veto: RVOL (0.34x < 0.65x); insufficient intraday participation.']",
+      "diagnostic": "New SHOP entry blocked by hard veto(es): ['eToro spread (0.471%) exceeds hard cap (0.15%).', 'Post-headline spread stabilization guard: spread (0.471%) exceeds threshold (0.10%) following surprise catalyst.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity SHOP; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).', 'Equity low-volume veto: RVOL (0.20x < 0.65x); insufficient intraday participation.']",
       "direction": "neutral",
       "hardVetoes": [
-        "eToro spread (0.459%) exceeds hard cap (0.15%).",
-        "Post-headline spread stabilization guard: spread (0.459%) exceeds threshold (0.10%) following surprise catalyst.",
+        "eToro spread (0.471%) exceeds hard cap (0.15%).",
+        "Post-headline spread stabilization guard: spread (0.471%) exceeds threshold (0.10%) following surprise catalyst.",
         "Outside regular US cash market hours (09:45\u201315:15 ET) for equity SHOP",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).",
-        "Equity low-volume veto: RVOL (0.34x < 0.65x)",
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).",
+        "Equity low-volume veto: RVOL (0.20x < 0.65x)",
         "insufficient intraday participation."
       ],
       "hasHardVetoes": true,
@@ -1166,7 +1193,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_shop_4148_20261223T211142Z",
+      "snapshotId": "snap_shop_4148_20261223T212139Z",
       "status": "NO_ACTION",
       "symbol": "SHOP"
     },
@@ -1180,7 +1207,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 14.29
+          "score": 14.81
         },
         "spreadEfficiency": {
           "max": 20.0,
@@ -1188,28 +1215,28 @@
         },
         "volatilityRvol": {
           "max": 20.0,
-          "score": 4.0
+          "score": 12.0
         },
         "windowAndHtf": {
           "max": 15.0,
           "score": 5.0
         }
       },
-      "confluenceScore": 30.29,
+      "confluenceScore": 38.81,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.4,
-      "diagnostic": "New TXN entry blocked by hard veto(es): ['eToro spread (0.730%) exceeds hard cap (0.15%).', 'Overbought momentum veto: RSI(14) is 70.4 >= 70.0 (extreme exhaustion); blocking new long entry.', 'News-sentiment alignment guard: 24h net sentiment (-0.107 <= -0.020) opposes long entry.', 'News-sentiment alignment guard: decay-weighted sentiment (-0.160 <= -0.020) opposes long entry.', 'Pullback proximity guard: TXN extended 1.78x ATR beyond EMA20 (RVOL=0.74x, ADX=24.6); wait for pullback <= 1.25x ATR.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity TXN; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).']",
+      "diagnostic": "New TXN entry blocked by hard veto(es): ['eToro spread (1.034%) exceeds hard cap (0.15%).', 'Overbought momentum veto: RSI(14) is 70.4 >= 70.0 (extreme exhaustion); blocking new long entry.', 'News-sentiment alignment guard: 24h net sentiment (-0.111 <= -0.020) opposes long entry.', 'News-sentiment alignment guard: decay-weighted sentiment (-0.162 <= -0.020) opposes long entry.', 'Pullback proximity guard: TXN extended 1.91x ATR beyond EMA20 (RVOL=0.90x, ADX=23.6); wait for pullback <= 1.25x ATR.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity TXN; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).']",
       "direction": "buy",
       "hardVetoes": [
-        "eToro spread (0.730%) exceeds hard cap (0.15%).",
+        "eToro spread (1.034%) exceeds hard cap (0.15%).",
         "Overbought momentum veto: RSI(14) is 70.4 >= 70.0 (extreme exhaustion)",
         "blocking new long entry.",
-        "News-sentiment alignment guard: 24h net sentiment (-0.107 <= -0.020) opposes long entry.",
-        "News-sentiment alignment guard: decay-weighted sentiment (-0.160 <= -0.020) opposes long entry.",
-        "Pullback proximity guard: TXN extended 1.78x ATR beyond EMA20 (RVOL=0.74x, ADX=24.6)",
+        "News-sentiment alignment guard: 24h net sentiment (-0.111 <= -0.020) opposes long entry.",
+        "News-sentiment alignment guard: decay-weighted sentiment (-0.162 <= -0.020) opposes long entry.",
+        "Pullback proximity guard: TXN extended 1.91x ATR beyond EMA20 (RVOL=0.90x, ADX=23.6)",
         "wait for pullback <= 1.25x ATR.",
         "Outside regular US cash market hours (09:45\u201315:15 ET) for equity TXN",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2)."
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1634,
@@ -1223,7 +1250,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_txn_1634_20261223T211142Z",
+      "snapshotId": "snap_txn_1634_20261223T212139Z",
       "status": "NO_ACTION",
       "symbol": "TXN"
     }
@@ -1232,12 +1259,12 @@
   "funnelMetrics": {
     "actionableEntries": 0,
     "activeProtectiveActions": 0,
-    "confluenceEligible": 2,
+    "confluenceEligible": 0,
     "parityPassed": 22,
     "totalWatched": 22
   },
-  "instrument": "NVDA",
-  "instrumentId": 1137,
+  "instrument": "ORCL",
+  "instrumentId": 1135,
   "orchestratorEnabled": true,
   "parityChecks": {
     "allPassed": true,
@@ -1249,64 +1276,6 @@
     "technicals": true
   },
   "rankedCandidates": [
-    {
-      "action": "hold",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 10.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 20.0
-        },
-        "spreadEfficiency": {
-          "max": 20.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 20.0,
-          "score": 20.0
-        },
-        "windowAndHtf": {
-          "max": 15.0,
-          "score": 8.0
-        }
-      },
-      "confluenceScore": 78.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.0,
-      "diagnostic": "New NVDA entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 70.8 >= 70.0 (extreme exhaustion); blocking new long entry.', 'News-sentiment alignment guard: 24h net sentiment (-0.084 <= -0.020) opposes long entry.', 'News-sentiment alignment guard: decay-weighted sentiment (-0.147 <= -0.020) opposes long entry.', 'Pullback proximity guard: NVDA extended 2.26x ATR beyond EMA20 (RVOL=1.32x, ADX=43.3); wait for pullback <= 1.00x ATR.', 'Intraday extension guard: NVDA already up +4.36% today (>= +2.5% chasing limit, RSI=70.8); blocking extended long entry.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity NVDA; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).']",
-      "direction": "neutral",
-      "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 70.8 >= 70.0 (extreme exhaustion)",
-        "blocking new long entry.",
-        "News-sentiment alignment guard: 24h net sentiment (-0.084 <= -0.020) opposes long entry.",
-        "News-sentiment alignment guard: decay-weighted sentiment (-0.147 <= -0.020) opposes long entry.",
-        "Pullback proximity guard: NVDA extended 2.26x ATR beyond EMA20 (RVOL=1.32x, ADX=43.3)",
-        "wait for pullback <= 1.00x ATR.",
-        "Intraday extension guard: NVDA already up +4.36% today (>= +2.5% chasing limit, RSI=70.8)",
-        "blocking extended long entry.",
-        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity NVDA",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2)."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1137,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_nvda_1137_20261223T211142Z",
-      "status": "NO_ACTION",
-      "symbol": "NVDA"
-    },
     {
       "action": "open",
       "assessmentProvider": "llm",
@@ -1329,21 +1298,23 @@
         },
         "windowAndHtf": {
           "max": 15.0,
-          "score": 10.0
+          "score": 5.0
         }
       },
-      "confluenceScore": 76.0,
+      "confluenceScore": 71.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8897,
-      "diagnostic": "New ORCL entry blocked by hard veto(es): ['Outside regular US cash market hours (09:45\u201315:15 ET) for equity ORCL; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).', 'Short-entry 15m momentum guard: 15m trend is bullish and price (118.22) > EMA20 (117.86); blocking short into intraday bounce.', 'Intraday market-breadth filter: 91% of watchlist is intraday bullish (>= 60%); blocking new equity short.', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on ORCL.', 'Broad market regime veto: SPY (+0.79%) / QQQ (+1.21%) intraday bullish above 15m EMA20 & VWAP; blocking new equity short on ORCL.']",
+      "convictionScore": 0.8875,
+      "diagnostic": "New ORCL entry blocked by hard veto(es): ['Outside regular US cash market hours (09:45\u201315:15 ET) for equity ORCL; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).', 'Short-entry 15m momentum guard: 15m trend is bullish and price (118.06) > EMA20 (117.86); blocking short into intraday bounce.', 'Intraday market-breadth filter: 91% of watchlist is intraday bullish (>= 60%); blocking new equity short.', 'Equity low-volume veto: RVOL (0.20x < 0.65x); insufficient intraday participation.', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on ORCL.', 'Broad market regime veto: SPY (+0.79%) / QQQ (+1.21%) intraday bullish above 15m EMA20 & VWAP; blocking new equity short on ORCL.']",
       "direction": "sellShort",
       "hardVetoes": [
         "Outside regular US cash market hours (09:45\u201315:15 ET) for equity ORCL",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).",
-        "Short-entry 15m momentum guard: 15m trend is bullish and price (118.22) > EMA20 (117.86)",
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).",
+        "Short-entry 15m momentum guard: 15m trend is bullish and price (118.06) > EMA20 (117.86)",
         "blocking short into intraday bounce.",
         "Intraday market-breadth filter: 91% of watchlist is intraday bullish (>= 60%)",
         "blocking new equity short.",
+        "Equity low-volume veto: RVOL (0.20x < 0.65x)",
+        "insufficient intraday participation.",
         "Equity 4h HTF alignment veto: 4h trend is bullish",
         "blocking counter-trend short entry on ORCL.",
         "Broad market regime veto: SPY (+0.79%) / QQQ (+1.21%) intraday bullish above 15m EMA20 & VWAP",
@@ -1361,9 +1332,124 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_orcl_1135_20261223T211142Z",
+      "snapshotId": "snap_orcl_1135_20261223T212139Z",
       "status": "NO_ACTION",
       "symbol": "ORCL"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 10.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 20.0,
+          "score": 0.0
+        },
+        "volatilityRvol": {
+          "max": 20.0,
+          "score": 20.0
+        },
+        "windowAndHtf": {
+          "max": 15.0,
+          "score": 5.0
+        }
+      },
+      "confluenceScore": 70.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.9499,
+      "diagnostic": "New MRK entry blocked by hard veto(es): ['eToro spread (0.593%) exceeds hard cap (0.15%).', 'Post-headline spread stabilization guard: spread (0.593%) exceeds threshold (0.10%) following surprise catalyst.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity MRK; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).', 'Instrument MRK is in post-exit cooldown (51.3m < 60m; 8.7m remaining).', 'Equity trend-strength veto: ADX(14) 15.6 < 18.0 (choppy/range-bound market).']",
+      "direction": "buy",
+      "hardVetoes": [
+        "eToro spread (0.593%) exceeds hard cap (0.15%).",
+        "Post-headline spread stabilization guard: spread (0.593%) exceeds threshold (0.10%) following surprise catalyst.",
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity MRK",
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).",
+        "Instrument MRK is in post-exit cooldown (51.3m < 60m",
+        "8.7m remaining).",
+        "Equity trend-strength veto: ADX(14) 15.6 < 18.0 (choppy/range-bound market)."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1027,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_mrk_1027_20261223T212139Z",
+      "status": "NO_ACTION",
+      "symbol": "MRK"
+    },
+    {
+      "action": "hold",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 10.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 20.0
+        },
+        "spreadEfficiency": {
+          "max": 20.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 20.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 15.0,
+          "score": 15.0
+        }
+      },
+      "confluenceScore": 69.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.0,
+      "diagnostic": "New NVDA entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 71.7 >= 70.0 (extreme exhaustion); blocking new long entry.', 'News-sentiment alignment guard: 24h net sentiment (-0.080 <= -0.020) opposes long entry.', 'News-sentiment alignment guard: decay-weighted sentiment (-0.139 <= -0.020) opposes long entry.', 'Pullback proximity guard: NVDA extended 2.13x ATR beyond EMA20 (RVOL=0.64x, ADX=44.4); wait for pullback <= 1.00x ATR.', 'Intraday extension guard: NVDA already up +4.36% today (>= +2.5% chasing limit, RSI=71.7); blocking extended long entry.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity NVDA; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).', 'Equity low-volume veto: RVOL (0.64x < 0.65x); insufficient intraday participation.']",
+      "direction": "neutral",
+      "hardVetoes": [
+        "Overbought momentum veto: RSI(14) is 71.7 >= 70.0 (extreme exhaustion)",
+        "blocking new long entry.",
+        "News-sentiment alignment guard: 24h net sentiment (-0.080 <= -0.020) opposes long entry.",
+        "News-sentiment alignment guard: decay-weighted sentiment (-0.139 <= -0.020) opposes long entry.",
+        "Pullback proximity guard: NVDA extended 2.13x ATR beyond EMA20 (RVOL=0.64x, ADX=44.4)",
+        "wait for pullback <= 1.00x ATR.",
+        "Intraday extension guard: NVDA already up +4.36% today (>= +2.5% chasing limit, RSI=71.7)",
+        "blocking extended long entry.",
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity NVDA",
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).",
+        "Equity low-volume veto: RVOL (0.64x < 0.65x)",
+        "insufficient intraday participation."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1137,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_nvda_1137_20261223T212139Z",
+      "status": "NO_ACTION",
+      "symbol": "NVDA"
     },
     {
       "action": "hold",
@@ -1383,23 +1469,23 @@
         },
         "volatilityRvol": {
           "max": 20.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 15.0,
           "score": 15.0
         }
       },
-      "confluenceScore": 74.0,
+      "confluenceScore": 66.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New GOOGL entry blocked by hard veto(es): ['News-sentiment alignment guard: 24h net sentiment (+0.045 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: decay-weighted sentiment (+0.110 >= +0.020) opposes short entry.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity GOOGL; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).', 'Intraday market-breadth filter: 91% of watchlist is intraday bullish (>= 60%); blocking new equity short.', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on GOOGL.', 'Broad market regime veto: SPY (+0.79%) / QQQ (+1.21%) intraday bullish above 15m EMA20 & VWAP; blocking new equity short on GOOGL.']",
+      "diagnostic": "New GOOGL entry blocked by hard veto(es): ['News-sentiment alignment guard: 24h net sentiment (+0.039 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: decay-weighted sentiment (+0.108 >= +0.020) opposes short entry.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity GOOGL; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).', 'Intraday market-breadth filter: 91% of watchlist is intraday bullish (>= 60%); blocking new equity short.', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on GOOGL.', 'Broad market regime veto: SPY (+0.79%) / QQQ (+1.21%) intraday bullish above 15m EMA20 & VWAP; blocking new equity short on GOOGL.']",
       "direction": "neutral",
       "hardVetoes": [
-        "News-sentiment alignment guard: 24h net sentiment (+0.045 >= +0.020) opposes short entry.",
-        "News-sentiment alignment guard: decay-weighted sentiment (+0.110 >= +0.020) opposes short entry.",
+        "News-sentiment alignment guard: 24h net sentiment (+0.039 >= +0.020) opposes short entry.",
+        "News-sentiment alignment guard: decay-weighted sentiment (+0.108 >= +0.020) opposes short entry.",
         "Outside regular US cash market hours (09:45\u201315:15 ET) for equity GOOGL",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).",
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).",
         "Intraday market-breadth filter: 91% of watchlist is intraday bullish (>= 60%)",
         "blocking new equity short.",
         "Equity 4h HTF alignment veto: 4h trend is bullish",
@@ -1419,9 +1505,63 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_googl_6434_20261223T211142Z",
+      "snapshotId": "snap_googl_6434_20261223T212139Z",
       "status": "NO_ACTION",
       "symbol": "GOOGL"
+    },
+    {
+      "action": "hold",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 10.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 20.0,
+          "score": 12.0
+        },
+        "volatilityRvol": {
+          "max": 20.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 15.0,
+          "score": 5.0
+        }
+      },
+      "confluenceScore": 66.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.0,
+      "diagnostic": "New AMZN entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 62.7 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity AMZN; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).', 'Equity low-volume veto: RVOL (0.45x < 0.65x); insufficient intraday participation.']",
+      "direction": "neutral",
+      "hardVetoes": [
+        "Overbought momentum veto: RSI(14) is 62.7 >= 60.0 without directional tier-1 catalyst",
+        "blocking new long entry at extended levels.",
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity AMZN",
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).",
+        "Equity low-volume veto: RVOL (0.45x < 0.65x)",
+        "insufficient intraday participation."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1005,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_amzn_1005_20261223T212139Z",
+      "status": "NO_ACTION",
+      "symbol": "AMZN"
     },
     {
       "action": "hold",
@@ -1441,23 +1581,25 @@
         },
         "volatilityRvol": {
           "max": 20.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 15.0,
           "score": 5.0
         }
       },
-      "confluenceScore": 71.0,
+      "confluenceScore": 63.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.12,
-      "diagnostic": "New MU entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity MU; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).', 'Equity trend-strength veto: ADX(14) 11.6 < 18.0 (choppy/range-bound market).']",
+      "diagnostic": "New MU entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity MU; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).', 'Equity trend-strength veto: ADX(14) 12.2 < 18.0 (choppy/range-bound market).', 'Equity low-volume veto: RVOL (0.48x < 0.65x); insufficient intraday participation.']",
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
         "Outside regular US cash market hours (09:45\u201315:15 ET) for equity MU",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).",
-        "Equity trend-strength veto: ADX(14) 11.6 < 18.0 (choppy/range-bound market)."
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).",
+        "Equity trend-strength veto: ADX(14) 12.2 < 18.0 (choppy/range-bound market).",
+        "Equity low-volume veto: RVOL (0.48x < 0.65x)",
+        "insufficient intraday participation."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1130,
@@ -1471,7 +1613,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_mu_1130_20261223T211142Z",
+      "snapshotId": "snap_mu_1130_20261223T212139Z",
       "status": "NO_ACTION",
       "symbol": "MU"
     },
@@ -1493,25 +1635,27 @@
         },
         "volatilityRvol": {
           "max": 20.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 15.0,
           "score": 5.0
         }
       },
-      "confluenceScore": 71.0,
+      "confluenceScore": 63.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.0,
-      "diagnostic": "New AMD entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity AMD; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).']",
+      "convictionScore": 0.12,
+      "diagnostic": "New ASML entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity ASML; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).', 'Equity low-volume veto: RVOL (0.60x < 0.65x); insufficient intraday participation.']",
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
-        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity AMD",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2)."
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity ASML",
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).",
+        "Equity low-volume veto: RVOL (0.60x < 0.65x)",
+        "insufficient intraday participation."
       ],
       "hasHardVetoes": true,
-      "instrumentId": 1832,
+      "instrumentId": 4244,
       "isFallbackSentiment": false,
       "parityChecks": {
         "allPassed": true,
@@ -1522,9 +1666,9 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_amd_1832_20261223T211142Z",
+      "snapshotId": "snap_asml_4244_20261223T212139Z",
       "status": "NO_ACTION",
-      "symbol": "AMD"
+      "symbol": "ASML"
     },
     {
       "action": "hold",
@@ -1536,7 +1680,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 35.0
+          "score": 24.0
         },
         "spreadEfficiency": {
           "max": 20.0,
@@ -1551,21 +1695,19 @@
           "score": 5.0
         }
       },
-      "confluenceScore": 71.0,
+      "confluenceScore": 60.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New AMZN entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 66.1 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Pullback proximity guard: AMZN extended 1.47x ATR beyond EMA20 (RVOL=0.81x, ADX=22.4); wait for pullback <= 1.25x ATR.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity AMZN; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).']",
+      "diagnostic": "New META entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity META; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).', 'Equity trend-strength veto: ADX(14) 14.7 < 18.0 (choppy/range-bound market).']",
       "direction": "neutral",
       "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 66.1 >= 60.0 without directional tier-1 catalyst",
-        "blocking new long entry at extended levels.",
-        "Pullback proximity guard: AMZN extended 1.47x ATR beyond EMA20 (RVOL=0.81x, ADX=22.4)",
-        "wait for pullback <= 1.25x ATR.",
-        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity AMZN",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2)."
+        "Signal direction is neutral (no directional edge > 0.15).",
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity META",
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).",
+        "Equity trend-strength veto: ADX(14) 14.7 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
-      "instrumentId": 1005,
+      "instrumentId": 1003,
       "isFallbackSentiment": false,
       "parityChecks": {
         "allPassed": true,
@@ -1576,171 +1718,9 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_amzn_1005_20261223T211142Z",
+      "snapshotId": "snap_meta_1003_20261223T212139Z",
       "status": "NO_ACTION",
-      "symbol": "AMZN"
-    },
-    {
-      "action": "hold",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 10.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 20.0
-        },
-        "spreadEfficiency": {
-          "max": 20.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 20.0,
-          "score": 12.0
-        },
-        "windowAndHtf": {
-          "max": 15.0,
-          "score": 8.0
-        }
-      },
-      "confluenceScore": 70.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.0,
-      "diagnostic": "New INTC entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 76.5 >= 70.0 (extreme exhaustion); blocking new long entry.', 'News-sentiment alignment guard: 24h net sentiment (-0.091 <= -0.020) opposes long entry.', 'Pullback proximity guard: INTC extended 2.51x ATR beyond EMA20 (RVOL=1.04x, ADX=27.2); wait for pullback <= 1.00x ATR.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity INTC; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).']",
-      "direction": "neutral",
-      "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 76.5 >= 70.0 (extreme exhaustion)",
-        "blocking new long entry.",
-        "News-sentiment alignment guard: 24h net sentiment (-0.091 <= -0.020) opposes long entry.",
-        "Pullback proximity guard: INTC extended 2.51x ATR beyond EMA20 (RVOL=1.04x, ADX=27.2)",
-        "wait for pullback <= 1.00x ATR.",
-        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity INTC",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2)."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1021,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_intc_1021_20261223T211142Z",
-      "status": "NO_ACTION",
-      "symbol": "INTC"
-    },
-    {
-      "action": "hold",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 10.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 26.34
-        },
-        "spreadEfficiency": {
-          "max": 20.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 20.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 15.0,
-          "score": 5.0
-        }
-      },
-      "confluenceScore": 65.34,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.0,
-      "diagnostic": "New HOOD entry blocked by hard veto(es): ['Outside regular US cash market hours (09:45\u201315:15 ET) for equity HOOD; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).', 'Instrument HOOD is in post-exit cooldown (47.6m < 60m; 12.4m remaining).']",
-      "direction": "neutral",
-      "hardVetoes": [
-        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity HOOD",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).",
-        "Instrument HOOD is in post-exit cooldown (47.6m < 60m",
-        "12.4m remaining)."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 9272,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_hood_9272_20261223T211142Z",
-      "status": "NO_ACTION",
-      "symbol": "HOOD"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 10.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 20.0,
-          "score": 0.0
-        },
-        "volatilityRvol": {
-          "max": 20.0,
-          "score": 12.0
-        },
-        "windowAndHtf": {
-          "max": 15.0,
-          "score": 5.0
-        }
-      },
-      "confluenceScore": 62.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.9498,
-      "diagnostic": "New MRK entry blocked by hard veto(es): ['eToro spread (0.809%) exceeds hard cap (0.15%).', 'Post-headline spread stabilization guard: spread (0.809%) exceeds threshold (0.10%) following surprise catalyst.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity MRK; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).', 'Instrument MRK is in post-exit cooldown (39.9m < 60m; 20.1m remaining).', 'Equity trend-strength veto: ADX(14) 15.5 < 18.0 (choppy/range-bound market).']",
-      "direction": "buy",
-      "hardVetoes": [
-        "eToro spread (0.809%) exceeds hard cap (0.15%).",
-        "Post-headline spread stabilization guard: spread (0.809%) exceeds threshold (0.10%) following surprise catalyst.",
-        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity MRK",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).",
-        "Instrument MRK is in post-exit cooldown (39.9m < 60m",
-        "20.1m remaining).",
-        "Equity trend-strength veto: ADX(14) 15.5 < 18.0 (choppy/range-bound market)."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1027,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_mrk_1027_20261223T211142Z",
-      "status": "NO_ACTION",
-      "symbol": "MRK"
+      "symbol": "META"
     },
     {
       "action": "open",
@@ -1770,15 +1750,15 @@
       "confluenceScore": 58.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.4,
-      "diagnostic": "New OIL entry blocked by hard veto(es): ['1h sentiment velocity guard: velocity_1h (+0.418 >= +0.250) opposes short entry.', 'Intraday extension guard: OIL already down -3.45% today (<= -3.0% chasing limit, RSI=46.3); blocking extended short entry.', 'Instrument OIL is in post-exit cooldown (19.7m < 150m; 130.3m remaining).', 'OIL trend-strength veto: ADX(14) 19.6 < 20.0 (choppy/range-bound market).']",
+      "diagnostic": "New OIL entry blocked by hard veto(es): ['1h sentiment velocity guard: velocity_1h (+0.490 >= +0.250) opposes short entry.', 'Intraday extension guard: OIL already down -3.63% today (<= -3.0% chasing limit, RSI=46.2); blocking extended short entry.', 'Instrument OIL is in post-exit cooldown (31.1m < 150m; 118.9m remaining).', 'OIL trend-strength veto: ADX(14) 19.1 < 20.0 (choppy/range-bound market).']",
       "direction": "sellShort",
       "hardVetoes": [
-        "1h sentiment velocity guard: velocity_1h (+0.418 >= +0.250) opposes short entry.",
-        "Intraday extension guard: OIL already down -3.45% today (<= -3.0% chasing limit, RSI=46.3)",
+        "1h sentiment velocity guard: velocity_1h (+0.490 >= +0.250) opposes short entry.",
+        "Intraday extension guard: OIL already down -3.63% today (<= -3.0% chasing limit, RSI=46.2)",
         "blocking extended short entry.",
-        "Instrument OIL is in post-exit cooldown (19.7m < 150m",
-        "130.3m remaining).",
-        "OIL trend-strength veto: ADX(14) 19.6 < 20.0 (choppy/range-bound market)."
+        "Instrument OIL is in post-exit cooldown (31.1m < 150m",
+        "118.9m remaining).",
+        "OIL trend-strength veto: ADX(14) 19.1 < 20.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 17,
@@ -1792,9 +1772,70 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_oil_17_20261223T211142Z",
+      "snapshotId": "snap_oil_17_20261223T212139Z",
       "status": "NO_ACTION",
       "symbol": "OIL"
+    },
+    {
+      "action": "hold",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 10.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 20.0
+        },
+        "spreadEfficiency": {
+          "max": 20.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 20.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 15.0,
+          "score": 3.0
+        }
+      },
+      "confluenceScore": 57.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.0,
+      "diagnostic": "New AMD entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 75.7 >= 70.0 (extreme exhaustion); blocking new long entry.', 'News-sentiment alignment guard: 24h net sentiment (-0.097 <= -0.020) opposes long entry.', 'News-sentiment alignment guard: decay-weighted sentiment (-0.306 <= -0.020) opposes long entry.', 'News-sentiment alignment guard: 4h fresh sentiment (-0.194 <= -0.050) opposes long entry.', 'Pullback proximity guard: AMD extended 2.34x ATR beyond EMA20 (RVOL=0.57x, ADX=35.4); wait for pullback <= 1.00x ATR.', 'Intraday extension guard: AMD already up +2.52% today (>= +2.5% chasing limit, RSI=75.7); blocking extended long entry.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity AMD; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).', 'Equity low-volume veto: RVOL (0.57x < 0.65x); insufficient intraday participation.']",
+      "direction": "neutral",
+      "hardVetoes": [
+        "Overbought momentum veto: RSI(14) is 75.7 >= 70.0 (extreme exhaustion)",
+        "blocking new long entry.",
+        "News-sentiment alignment guard: 24h net sentiment (-0.097 <= -0.020) opposes long entry.",
+        "News-sentiment alignment guard: decay-weighted sentiment (-0.306 <= -0.020) opposes long entry.",
+        "News-sentiment alignment guard: 4h fresh sentiment (-0.194 <= -0.050) opposes long entry.",
+        "Pullback proximity guard: AMD extended 2.34x ATR beyond EMA20 (RVOL=0.57x, ADX=35.4)",
+        "wait for pullback <= 1.00x ATR.",
+        "Intraday extension guard: AMD already up +2.52% today (>= +2.5% chasing limit, RSI=75.7)",
+        "blocking extended long entry.",
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity AMD",
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).",
+        "Equity low-volume veto: RVOL (0.57x < 0.65x)",
+        "insufficient intraday participation."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1832,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_amd_1832_20261223T212139Z",
+      "status": "NO_ACTION",
+      "symbol": "AMD"
     },
     {
       "action": "open",
@@ -1818,22 +1859,22 @@
         },
         "windowAndHtf": {
           "max": 15.0,
-          "score": 10.0
+          "score": 3.0
         }
       },
-      "confluenceScore": 52.29,
+      "confluenceScore": 45.29,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9992,
-      "diagnostic": "New CRWD entry blocked by hard veto(es): ['eToro spread (0.253%) exceeds hard cap (0.15%).', 'Post-headline spread stabilization guard: spread (0.253%) exceeds threshold (0.10%) following surprise catalyst.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity CRWD; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).', 'Instrument CRWD is in post-exit cooldown (27.8m < 150m; 122.2m remaining).', 'Equity trend-strength veto: ADX(14) 18.0 < 18.0 (choppy/range-bound market).']",
+      "convictionScore": 0.9513,
+      "diagnostic": "New CRWD entry blocked by hard veto(es): ['eToro spread (0.195%) exceeds hard cap (0.15%).', 'Post-headline spread stabilization guard: spread (0.195%) exceeds threshold (0.10%) following surprise catalyst.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity CRWD; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).', 'Instrument CRWD is in post-exit cooldown (39.2m < 150m; 110.8m remaining).', 'Equity trend-strength veto: ADX(14) 17.7 < 18.0 (choppy/range-bound market).']",
       "direction": "buy",
       "hardVetoes": [
-        "eToro spread (0.253%) exceeds hard cap (0.15%).",
-        "Post-headline spread stabilization guard: spread (0.253%) exceeds threshold (0.10%) following surprise catalyst.",
+        "eToro spread (0.195%) exceeds hard cap (0.15%).",
+        "Post-headline spread stabilization guard: spread (0.195%) exceeds threshold (0.10%) following surprise catalyst.",
         "Outside regular US cash market hours (09:45\u201315:15 ET) for equity CRWD",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).",
-        "Instrument CRWD is in post-exit cooldown (27.8m < 150m",
-        "122.2m remaining).",
-        "Equity trend-strength veto: ADX(14) 18.0 < 18.0 (choppy/range-bound market)."
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).",
+        "Instrument CRWD is in post-exit cooldown (39.2m < 150m",
+        "110.8m remaining).",
+        "Equity trend-strength veto: ADX(14) 17.7 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 5506,
@@ -1847,61 +1888,9 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_crwd_5506_20261223T211142Z",
+      "snapshotId": "snap_crwd_5506_20261223T212139Z",
       "status": "NO_ACTION",
       "symbol": "CRWD"
-    },
-    {
-      "action": "hold",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 10.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 24.0
-        },
-        "spreadEfficiency": {
-          "max": 20.0,
-          "score": 12.0
-        },
-        "volatilityRvol": {
-          "max": 20.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 15.0,
-          "score": 5.0
-        }
-      },
-      "confluenceScore": 52.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.0,
-      "diagnostic": "New META entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity META; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).', 'Equity trend-strength veto: ADX(14) 15.3 < 18.0 (choppy/range-bound market).']",
-      "direction": "neutral",
-      "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15).",
-        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity META",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).",
-        "Equity trend-strength veto: ADX(14) 15.3 < 18.0 (choppy/range-bound market)."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1003,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_meta_1003_20261223T211142Z",
-      "status": "NO_ACTION",
-      "symbol": "META"
     },
     {
       "action": "hold",
@@ -1913,7 +1902,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 24.0
+          "score": 25.93
         },
         "spreadEfficiency": {
           "max": 20.0,
@@ -1921,26 +1910,29 @@
         },
         "volatilityRvol": {
           "max": 20.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 15.0,
-          "score": 5.0
+          "score": 3.0
         }
       },
-      "confluenceScore": 51.0,
+      "confluenceScore": 42.93,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.12,
-      "diagnostic": "New ASML entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'eToro spread (0.238%) exceeds hard cap (0.15%).', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity ASML; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).']",
+      "convictionScore": 0.0,
+      "diagnostic": "New HOOD entry blocked by hard veto(es): ['eToro spread (0.184%) exceeds hard cap (0.15%).', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity HOOD; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).', 'Instrument HOOD is in post-exit cooldown (59.0m < 60m; 1.0m remaining).', 'Equity low-volume veto: RVOL (0.44x < 0.65x); insufficient intraday participation.']",
       "direction": "neutral",
       "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15).",
-        "eToro spread (0.238%) exceeds hard cap (0.15%).",
-        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity ASML",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2)."
+        "eToro spread (0.184%) exceeds hard cap (0.15%).",
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity HOOD",
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).",
+        "Instrument HOOD is in post-exit cooldown (59.0m < 60m",
+        "1.0m remaining).",
+        "Equity low-volume veto: RVOL (0.44x < 0.65x)",
+        "insufficient intraday participation."
       ],
       "hasHardVetoes": true,
-      "instrumentId": 4244,
+      "instrumentId": 9272,
       "isFallbackSentiment": false,
       "parityChecks": {
         "allPassed": true,
@@ -1951,9 +1943,67 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_asml_4244_20261223T211142Z",
+      "snapshotId": "snap_hood_9272_20261223T212139Z",
       "status": "NO_ACTION",
-      "symbol": "ASML"
+      "symbol": "HOOD"
+    },
+    {
+      "action": "hold",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 10.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 20.0
+        },
+        "spreadEfficiency": {
+          "max": 20.0,
+          "score": 0.0
+        },
+        "volatilityRvol": {
+          "max": 20.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 15.0,
+          "score": 8.0
+        }
+      },
+      "confluenceScore": 42.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.0,
+      "diagnostic": "New INTC entry blocked by hard veto(es): ['eToro spread (0.190%) exceeds hard cap (0.15%).', 'Overbought momentum veto: RSI(14) is 75.5 >= 70.0 (extreme exhaustion); blocking new long entry.', 'News-sentiment alignment guard: 24h net sentiment (-0.081 <= -0.020) opposes long entry.', 'Pullback proximity guard: INTC extended 2.32x ATR beyond EMA20 (RVOL=0.20x, ADX=30.0); wait for pullback <= 1.00x ATR.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity INTC; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).', 'Equity low-volume veto: RVOL (0.20x < 0.65x); insufficient intraday participation.']",
+      "direction": "neutral",
+      "hardVetoes": [
+        "eToro spread (0.190%) exceeds hard cap (0.15%).",
+        "Overbought momentum veto: RSI(14) is 75.5 >= 70.0 (extreme exhaustion)",
+        "blocking new long entry.",
+        "News-sentiment alignment guard: 24h net sentiment (-0.081 <= -0.020) opposes long entry.",
+        "Pullback proximity guard: INTC extended 2.32x ATR beyond EMA20 (RVOL=0.20x, ADX=30.0)",
+        "wait for pullback <= 1.00x ATR.",
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity INTC",
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).",
+        "Equity low-volume veto: RVOL (0.20x < 0.65x)",
+        "insufficient intraday participation."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1021,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_intc_1021_20261223T212139Z",
+      "status": "NO_ACTION",
+      "symbol": "INTC"
     },
     {
       "action": "open",
@@ -1977,24 +2027,26 @@
         },
         "windowAndHtf": {
           "max": 15.0,
-          "score": 15.0
+          "score": 5.0
         }
       },
-      "confluenceScore": 49.0,
+      "confluenceScore": 39.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.4,
-      "diagnostic": "New QCOM entry blocked by hard veto(es): ['eToro spread (0.225%) exceeds hard cap (0.15%).', 'Post-headline spread stabilization guard: spread (0.225%) exceeds threshold (0.10%) following surprise catalyst.', 'Overbought momentum veto: RSI(14) is 66.5 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'News-sentiment alignment guard: decay-weighted sentiment (-0.264 <= -0.020) opposes long entry.', 'Pullback proximity guard: QCOM extended 1.89x ATR beyond EMA20 (RVOL=0.81x, ADX=33.8); wait for pullback <= 1.00x ATR.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity QCOM; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).']",
+      "diagnostic": "New QCOM entry blocked by hard veto(es): ['eToro spread (0.303%) exceeds hard cap (0.15%).', 'Post-headline spread stabilization guard: spread (0.303%) exceeds threshold (0.10%) following surprise catalyst.', 'Overbought momentum veto: RSI(14) is 68.6 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'News-sentiment alignment guard: decay-weighted sentiment (-0.194 <= -0.020) opposes long entry.', 'Pullback proximity guard: QCOM extended 2.17x ATR beyond EMA20 (RVOL=0.20x, ADX=35.5); wait for pullback <= 1.00x ATR.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity QCOM; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).', 'Equity low-volume veto: RVOL (0.20x < 0.65x); insufficient intraday participation.']",
       "direction": "buy",
       "hardVetoes": [
-        "eToro spread (0.225%) exceeds hard cap (0.15%).",
-        "Post-headline spread stabilization guard: spread (0.225%) exceeds threshold (0.10%) following surprise catalyst.",
-        "Overbought momentum veto: RSI(14) is 66.5 >= 60.0 without directional tier-1 catalyst",
+        "eToro spread (0.303%) exceeds hard cap (0.15%).",
+        "Post-headline spread stabilization guard: spread (0.303%) exceeds threshold (0.10%) following surprise catalyst.",
+        "Overbought momentum veto: RSI(14) is 68.6 >= 60.0 without directional tier-1 catalyst",
         "blocking new long entry at extended levels.",
-        "News-sentiment alignment guard: decay-weighted sentiment (-0.264 <= -0.020) opposes long entry.",
-        "Pullback proximity guard: QCOM extended 1.89x ATR beyond EMA20 (RVOL=0.81x, ADX=33.8)",
+        "News-sentiment alignment guard: decay-weighted sentiment (-0.194 <= -0.020) opposes long entry.",
+        "Pullback proximity guard: QCOM extended 2.17x ATR beyond EMA20 (RVOL=0.20x, ADX=35.5)",
         "wait for pullback <= 1.00x ATR.",
         "Outside regular US cash market hours (09:45\u201315:15 ET) for equity QCOM",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2)."
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).",
+        "Equity low-volume veto: RVOL (0.20x < 0.65x)",
+        "insufficient intraday participation."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1485,
@@ -2008,7 +2060,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_qcom_1485_20261223T211142Z",
+      "snapshotId": "snap_qcom_1485_20261223T212139Z",
       "status": "NO_ACTION",
       "symbol": "QCOM"
     },
@@ -2030,23 +2082,25 @@
         },
         "volatilityRvol": {
           "max": 20.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 15.0,
           "score": 5.0
         }
       },
-      "confluenceScore": 47.0,
+      "confluenceScore": 39.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New PLTR entry blocked by hard veto(es): ['eToro spread (0.168%) exceeds hard cap (0.15%).', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity PLTR; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).', 'Equity trend-strength veto: ADX(14) 15.1 < 18.0 (choppy/range-bound market).']",
+      "diagnostic": "New PLTR entry blocked by hard veto(es): ['eToro spread (0.154%) exceeds hard cap (0.15%).', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity PLTR; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).', 'Equity trend-strength veto: ADX(14) 14.2 < 18.0 (choppy/range-bound market).', 'Equity low-volume veto: RVOL (0.64x < 0.65x); insufficient intraday participation.']",
       "direction": "neutral",
       "hardVetoes": [
-        "eToro spread (0.168%) exceeds hard cap (0.15%).",
+        "eToro spread (0.154%) exceeds hard cap (0.15%).",
         "Outside regular US cash market hours (09:45\u201315:15 ET) for equity PLTR",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).",
-        "Equity trend-strength veto: ADX(14) 15.1 < 18.0 (choppy/range-bound market)."
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).",
+        "Equity trend-strength veto: ADX(14) 14.2 < 18.0 (choppy/range-bound market).",
+        "Equity low-volume veto: RVOL (0.64x < 0.65x)",
+        "insufficient intraday participation."
       ],
       "hasHardVetoes": true,
       "instrumentId": 7991,
@@ -2060,116 +2114,9 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_pltr_7991_20261223T211142Z",
+      "snapshotId": "snap_pltr_7991_20261223T212139Z",
       "status": "NO_ACTION",
       "symbol": "PLTR"
-    },
-    {
-      "action": "hold",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 10.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 19.43
-        },
-        "spreadEfficiency": {
-          "max": 20.0,
-          "score": 0.0
-        },
-        "volatilityRvol": {
-          "max": 20.0,
-          "score": 12.0
-        },
-        "windowAndHtf": {
-          "max": 15.0,
-          "score": 5.0
-        }
-      },
-      "confluenceScore": 43.43,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.12,
-      "diagnostic": "New CAT entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'eToro spread (0.248%) exceeds hard cap (0.15%).', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity CAT; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).']",
-      "direction": "neutral",
-      "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15).",
-        "eToro spread (0.248%) exceeds hard cap (0.15%).",
-        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity CAT",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2)."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1012,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_cat_1012_20261223T211142Z",
-      "status": "NO_ACTION",
-      "symbol": "CAT"
-    },
-    {
-      "action": "hold",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 10.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 14.24
-        },
-        "spreadEfficiency": {
-          "max": 20.0,
-          "score": 0.0
-        },
-        "volatilityRvol": {
-          "max": 20.0,
-          "score": 12.0
-        },
-        "windowAndHtf": {
-          "max": 15.0,
-          "score": 5.0
-        }
-      },
-      "confluenceScore": 38.24,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.0,
-      "diagnostic": "New GS entry blocked by hard veto(es): ['eToro spread (0.692%) exceeds hard cap (0.15%).', 'Overbought momentum veto: RSI(14) is 67.4 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Pullback proximity guard: GS extended 1.65x ATR beyond EMA20 (RVOL=0.92x, ADX=26.9); wait for pullback <= 1.00x ATR.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity GS; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).']",
-      "direction": "neutral",
-      "hardVetoes": [
-        "eToro spread (0.692%) exceeds hard cap (0.15%).",
-        "Overbought momentum veto: RSI(14) is 67.4 >= 60.0 without directional tier-1 catalyst",
-        "blocking new long entry at extended levels.",
-        "Pullback proximity guard: GS extended 1.65x ATR beyond EMA20 (RVOL=0.92x, ADX=26.9)",
-        "wait for pullback <= 1.00x ATR.",
-        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity GS",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2)."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1467,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_gs_1467_20261223T211142Z",
-      "status": "NO_ACTION",
-      "symbol": "GS"
     },
     {
       "action": "open",
@@ -2181,7 +2128,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 15.24
+          "score": 14.81
         },
         "spreadEfficiency": {
           "max": 20.0,
@@ -2189,29 +2136,31 @@
         },
         "volatilityRvol": {
           "max": 20.0,
-          "score": 4.0
+          "score": 12.0
         },
         "windowAndHtf": {
           "max": 15.0,
-          "score": 10.0
+          "score": 5.0
         }
       },
-      "confluenceScore": 36.24,
+      "confluenceScore": 38.81,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.4,
-      "diagnostic": "New MS entry blocked by hard veto(es): ['eToro spread (0.677%) exceeds hard cap (0.15%).', 'Overbought momentum veto: RSI(14) is 60.6 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Pullback proximity guard: MS extended 1.33x ATR beyond EMA20 (RVOL=0.73x, ADX=22.7); wait for pullback <= 1.25x ATR.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity MS; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).']",
+      "diagnostic": "New TXN entry blocked by hard veto(es): ['eToro spread (1.034%) exceeds hard cap (0.15%).', 'Overbought momentum veto: RSI(14) is 70.4 >= 70.0 (extreme exhaustion); blocking new long entry.', 'News-sentiment alignment guard: 24h net sentiment (-0.111 <= -0.020) opposes long entry.', 'News-sentiment alignment guard: decay-weighted sentiment (-0.162 <= -0.020) opposes long entry.', 'Pullback proximity guard: TXN extended 1.91x ATR beyond EMA20 (RVOL=0.90x, ADX=23.6); wait for pullback <= 1.25x ATR.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity TXN; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).']",
       "direction": "buy",
       "hardVetoes": [
-        "eToro spread (0.677%) exceeds hard cap (0.15%).",
-        "Overbought momentum veto: RSI(14) is 60.6 >= 60.0 without directional tier-1 catalyst",
-        "blocking new long entry at extended levels.",
-        "Pullback proximity guard: MS extended 1.33x ATR beyond EMA20 (RVOL=0.73x, ADX=22.7)",
+        "eToro spread (1.034%) exceeds hard cap (0.15%).",
+        "Overbought momentum veto: RSI(14) is 70.4 >= 70.0 (extreme exhaustion)",
+        "blocking new long entry.",
+        "News-sentiment alignment guard: 24h net sentiment (-0.111 <= -0.020) opposes long entry.",
+        "News-sentiment alignment guard: decay-weighted sentiment (-0.162 <= -0.020) opposes long entry.",
+        "Pullback proximity guard: TXN extended 1.91x ATR beyond EMA20 (RVOL=0.90x, ADX=23.6)",
         "wait for pullback <= 1.25x ATR.",
-        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity MS",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2)."
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity TXN",
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2)."
       ],
       "hasHardVetoes": true,
-      "instrumentId": 1976,
+      "instrumentId": 1634,
       "isFallbackSentiment": false,
       "parityChecks": {
         "allPassed": true,
@@ -2222,9 +2171,9 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_ms_1976_20261223T211142Z",
+      "snapshotId": "snap_txn_1634_20261223T212139Z",
       "status": "NO_ACTION",
-      "symbol": "MS"
+      "symbol": "TXN"
     },
     {
       "action": "open",
@@ -2253,19 +2202,17 @@
       },
       "confluenceScore": 36.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8859,
-      "diagnostic": "New ARM entry blocked by hard veto(es): ['eToro spread (0.425%) exceeds hard cap (0.15%).', 'Overbought momentum veto: RSI(14) is 64.3 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Pullback proximity guard: ARM extended 1.55x ATR beyond EMA20 (RVOL=0.61x, ADX=21.5); wait for pullback <= 1.25x ATR.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity ARM; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).', 'Equity low-volume veto: RVOL (0.61x < 0.65x); insufficient intraday participation.']",
+      "convictionScore": 0.8696,
+      "diagnostic": "New ARM entry blocked by hard veto(es): ['eToro spread (0.170%) exceeds hard cap (0.15%).', 'Overbought momentum veto: RSI(14) is 65.7 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Pullback proximity guard: ARM extended 1.41x ATR beyond EMA20 (RVOL=0.88x, ADX=23.4); wait for pullback <= 1.25x ATR.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity ARM; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).']",
       "direction": "buy",
       "hardVetoes": [
-        "eToro spread (0.425%) exceeds hard cap (0.15%).",
-        "Overbought momentum veto: RSI(14) is 64.3 >= 60.0 without directional tier-1 catalyst",
+        "eToro spread (0.170%) exceeds hard cap (0.15%).",
+        "Overbought momentum veto: RSI(14) is 65.7 >= 60.0 without directional tier-1 catalyst",
         "blocking new long entry at extended levels.",
-        "Pullback proximity guard: ARM extended 1.55x ATR beyond EMA20 (RVOL=0.61x, ADX=21.5)",
+        "Pullback proximity guard: ARM extended 1.41x ATR beyond EMA20 (RVOL=0.88x, ADX=23.4)",
         "wait for pullback <= 1.25x ATR.",
         "Outside regular US cash market hours (09:45\u201315:15 ET) for equity ARM",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).",
-        "Equity low-volume veto: RVOL (0.61x < 0.65x)",
-        "insufficient intraday participation."
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1365,
@@ -2279,12 +2226,12 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_arm_1365_20261223T211142Z",
+      "snapshotId": "snap_arm_1365_20261223T212139Z",
       "status": "NO_ACTION",
       "symbol": "ARM"
     },
     {
-      "action": "open",
+      "action": "hold",
       "assessmentProvider": "llm",
       "confluenceBreakdown": {
         "momentum": {
@@ -2293,7 +2240,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 14.29
+          "score": 19.15
         },
         "spreadEfficiency": {
           "max": 20.0,
@@ -2308,24 +2255,21 @@
           "score": 5.0
         }
       },
-      "confluenceScore": 30.29,
+      "confluenceScore": 35.15,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.4,
-      "diagnostic": "New TXN entry blocked by hard veto(es): ['eToro spread (0.730%) exceeds hard cap (0.15%).', 'Overbought momentum veto: RSI(14) is 70.4 >= 70.0 (extreme exhaustion); blocking new long entry.', 'News-sentiment alignment guard: 24h net sentiment (-0.107 <= -0.020) opposes long entry.', 'News-sentiment alignment guard: decay-weighted sentiment (-0.160 <= -0.020) opposes long entry.', 'Pullback proximity guard: TXN extended 1.78x ATR beyond EMA20 (RVOL=0.74x, ADX=24.6); wait for pullback <= 1.25x ATR.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity TXN; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).']",
-      "direction": "buy",
+      "convictionScore": 0.12,
+      "diagnostic": "New CAT entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'eToro spread (0.208%) exceeds hard cap (0.15%).', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity CAT; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).', 'Equity low-volume veto: RVOL (0.42x < 0.65x); insufficient intraday participation.']",
+      "direction": "neutral",
       "hardVetoes": [
-        "eToro spread (0.730%) exceeds hard cap (0.15%).",
-        "Overbought momentum veto: RSI(14) is 70.4 >= 70.0 (extreme exhaustion)",
-        "blocking new long entry.",
-        "News-sentiment alignment guard: 24h net sentiment (-0.107 <= -0.020) opposes long entry.",
-        "News-sentiment alignment guard: decay-weighted sentiment (-0.160 <= -0.020) opposes long entry.",
-        "Pullback proximity guard: TXN extended 1.78x ATR beyond EMA20 (RVOL=0.74x, ADX=24.6)",
-        "wait for pullback <= 1.25x ATR.",
-        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity TXN",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2)."
+        "Signal direction is neutral (no directional edge > 0.15).",
+        "eToro spread (0.208%) exceeds hard cap (0.15%).",
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity CAT",
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).",
+        "Equity low-volume veto: RVOL (0.42x < 0.65x)",
+        "insufficient intraday participation."
       ],
       "hasHardVetoes": true,
-      "instrumentId": 1634,
+      "instrumentId": 1012,
       "isFallbackSentiment": false,
       "parityChecks": {
         "allPassed": true,
@@ -2336,9 +2280,119 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_txn_1634_20261223T211142Z",
+      "snapshotId": "snap_cat_1012_20261223T212139Z",
       "status": "NO_ACTION",
-      "symbol": "TXN"
+      "symbol": "CAT"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 10.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 15.42
+        },
+        "spreadEfficiency": {
+          "max": 20.0,
+          "score": 0.0
+        },
+        "volatilityRvol": {
+          "max": 20.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 15.0,
+          "score": 5.0
+        }
+      },
+      "confluenceScore": 31.42,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.4,
+      "diagnostic": "New MS entry blocked by hard veto(es): ['eToro spread (0.677%) exceeds hard cap (0.15%).', 'Overbought momentum veto: RSI(14) is 60.6 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Pullback proximity guard: MS extended 1.33x ATR beyond EMA20 (RVOL=0.73x, ADX=22.7); wait for pullback <= 1.25x ATR.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity MS; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).']",
+      "direction": "buy",
+      "hardVetoes": [
+        "eToro spread (0.677%) exceeds hard cap (0.15%).",
+        "Overbought momentum veto: RSI(14) is 60.6 >= 60.0 without directional tier-1 catalyst",
+        "blocking new long entry at extended levels.",
+        "Pullback proximity guard: MS extended 1.33x ATR beyond EMA20 (RVOL=0.73x, ADX=22.7)",
+        "wait for pullback <= 1.25x ATR.",
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity MS",
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2)."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1976,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_ms_1976_20261223T212139Z",
+      "status": "NO_ACTION",
+      "symbol": "MS"
+    },
+    {
+      "action": "hold",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 10.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 14.36
+        },
+        "spreadEfficiency": {
+          "max": 20.0,
+          "score": 0.0
+        },
+        "volatilityRvol": {
+          "max": 20.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 15.0,
+          "score": 5.0
+        }
+      },
+      "confluenceScore": 30.36,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.0,
+      "diagnostic": "New GS entry blocked by hard veto(es): ['eToro spread (0.693%) exceeds hard cap (0.15%).', 'Overbought momentum veto: RSI(14) is 67.3 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Pullback proximity guard: GS extended 1.58x ATR beyond EMA20 (RVOL=0.81x, ADX=26.7); wait for pullback <= 1.00x ATR.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity GS; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).']",
+      "direction": "neutral",
+      "hardVetoes": [
+        "eToro spread (0.693%) exceeds hard cap (0.15%).",
+        "Overbought momentum veto: RSI(14) is 67.3 >= 60.0 without directional tier-1 catalyst",
+        "blocking new long entry at extended levels.",
+        "Pullback proximity guard: GS extended 1.58x ATR beyond EMA20 (RVOL=0.81x, ADX=26.7)",
+        "wait for pullback <= 1.00x ATR.",
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity GS",
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2)."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1467,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_gs_1467_20261223T212139Z",
+      "status": "NO_ACTION",
+      "symbol": "GS"
     },
     {
       "action": "open",
@@ -2368,12 +2422,12 @@
       "confluenceScore": 29.33,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.4,
-      "diagnostic": "New COP entry blocked by hard veto(es): ['eToro spread (0.456%) exceeds hard cap (0.15%).', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity COP; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).', 'Equity trend-strength veto: ADX(14) 14.2 < 18.0 (choppy/range-bound market).', 'Equity low-volume veto: RVOL (0.49x < 0.65x); insufficient intraday participation.']",
+      "diagnostic": "New COP entry blocked by hard veto(es): ['eToro spread (0.456%) exceeds hard cap (0.15%).', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity COP; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).', 'Equity trend-strength veto: ADX(14) 14.2 < 18.0 (choppy/range-bound market).', 'Equity low-volume veto: RVOL (0.49x < 0.65x); insufficient intraday participation.']",
       "direction": "buy",
       "hardVetoes": [
         "eToro spread (0.456%) exceeds hard cap (0.15%).",
         "Outside regular US cash market hours (09:45\u201315:15 ET) for equity COP",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).",
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).",
         "Equity trend-strength veto: ADX(14) 14.2 < 18.0 (choppy/range-bound market).",
         "Equity low-volume veto: RVOL (0.49x < 0.65x)",
         "insufficient intraday participation."
@@ -2390,7 +2444,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_cop_1510_20261223T211142Z",
+      "snapshotId": "snap_cop_1510_20261223T212139Z",
       "status": "NO_ACTION",
       "symbol": "COP"
     },
@@ -2422,14 +2476,14 @@
       "confluenceScore": 26.8,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New SHOP entry blocked by hard veto(es): ['eToro spread (0.459%) exceeds hard cap (0.15%).', 'Post-headline spread stabilization guard: spread (0.459%) exceeds threshold (0.10%) following surprise catalyst.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity SHOP; blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).', 'Equity low-volume veto: RVOL (0.34x < 0.65x); insufficient intraday participation.']",
+      "diagnostic": "New SHOP entry blocked by hard veto(es): ['eToro spread (0.471%) exceeds hard cap (0.15%).', 'Post-headline spread stabilization guard: spread (0.471%) exceeds threshold (0.10%) following surprise catalyst.', 'Outside regular US cash market hours (09:45\u201315:15 ET) for equity SHOP; blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).', 'Equity low-volume veto: RVOL (0.20x < 0.65x); insufficient intraday participation.']",
       "direction": "neutral",
       "hardVetoes": [
-        "eToro spread (0.459%) exceeds hard cap (0.15%).",
-        "Post-headline spread stabilization guard: spread (0.459%) exceeds threshold (0.10%) following surprise catalyst.",
+        "eToro spread (0.471%) exceeds hard cap (0.15%).",
+        "Post-headline spread stabilization guard: spread (0.471%) exceeds threshold (0.10%) following surprise catalyst.",
         "Outside regular US cash market hours (09:45\u201315:15 ET) for equity SHOP",
-        "blocking new entry during illiquid/extended hours (current ET=16:12, UTC=21:12, weekday=2).",
-        "Equity low-volume veto: RVOL (0.34x < 0.65x)",
+        "blocking new entry during illiquid/extended hours (current ET=16:23, UTC=21:23, weekday=2).",
+        "Equity low-volume veto: RVOL (0.20x < 0.65x)",
         "insufficient intraday participation."
       ],
       "hasHardVetoes": true,
@@ -2444,14 +2498,14 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_shop_4148_20261223T211142Z",
+      "snapshotId": "snap_shop_4148_20261223T212139Z",
       "status": "NO_ACTION",
       "symbol": "SHOP"
     }
   ],
-  "snapshotId": "snap_nvda_1137_20261223T211142Z",
+  "snapshotId": "snap_orcl_1135_20261223T212139Z",
   "status": "NO_ACTION",
-  "topCandidate": "NVDA",
+  "topCandidate": "ORCL",
   "watchlist": [
     "OIL",
     "NVDA",
