@@ -19,13 +19,13 @@
     },
     "windowAndHtf": {
       "max": 15.0,
-      "score": 8.0
+      "score": 10.0
     }
   },
-  "confluenceScore": 93.0,
+  "confluenceScore": 95.0,
   "confluenceThreshold": 75.0,
-  "cycleTimestamp": "2026-12-24T20:11:59Z",
-  "diagnostic": "New INTC entry blocked by hard veto(es): ['Oversold momentum veto: RSI(14) is 33.1 <= 35.0 without directional tier-1 catalyst; blocking new short entry at depressed levels.', 'Pullback proximity guard: INTC extended 1.62x ATR beyond EMA20 (RVOL=1.93x, ADX=31.9); wait for pullback <= 1.00x ATR.', 'Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).', 'Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.', 'Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%); blocking new equity short.', 'Broad market regime veto: SPY (+0.79%) / QQQ (+0.53%) intraday bullish above 15m EMA20 & VWAP; blocking new equity short on INTC.']",
+  "cycleTimestamp": "2026-12-24T20:25:18Z",
+  "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
   "dispatchChannel": "inline_prepare",
   "evaluations": {
     "AMD": {
@@ -56,7 +56,7 @@
       "confluenceScore": 73.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New AMD entry blocked by hard veto(es): ['Oversold momentum veto: RSI(14) is 30.5 <= 35.0 without directional tier-1 catalyst; blocking new short entry at depressed levels.', 'News-sentiment alignment guard: 24h net sentiment (+0.095 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: decay-weighted sentiment (+0.182 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: 4h fresh sentiment (+0.064 >= +0.050) opposes short entry.', 'Pullback proximity guard: AMD extended 1.54x ATR beyond EMA20 (RVOL=1.16x, ADX=19.4); wait for pullback <= 1.25x ATR.', 'Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).', 'Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.', 'Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%); blocking new equity short.', 'Broad market regime veto: SPY (+0.79%) / QQQ (+0.53%) intraday bullish above 15m EMA20 & VWAP; blocking new equity short on AMD.']",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "neutral",
       "hardVetoes": [
         "Oversold momentum veto: RSI(14) is 30.5 <= 35.0 without directional tier-1 catalyst",
@@ -67,8 +67,10 @@
         "Pullback proximity guard: AMD extended 1.54x ATR beyond EMA20 (RVOL=1.16x, ADX=19.4)",
         "wait for pullback <= 1.25x ATR.",
         "Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).",
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry.",
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity AMD",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry.",
         "Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%)",
         "blocking new equity short.",
         "Broad market regime veto: SPY (+0.79%) / QQQ (+0.53%) intraday bullish above 15m EMA20 & VWAP",
@@ -86,7 +88,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_amd_1832_20261224T201121Z",
+      "snapshotId": "snap_amd_1832_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "AMD"
     },
@@ -118,7 +120,7 @@
       "confluenceScore": 74.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "Skipping Phase 3 new entry: 0 open position(s) and 1 pending order(s) already active on AMZN (max=1).",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "neutral",
       "hardVetoes": [],
       "hasHardVetoes": false,
@@ -133,8 +135,8 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_amzn_1005_20261224T201121Z",
-      "status": "NO_ACTION",
+      "snapshotId": "snap_amzn_1005_20261224T202120Z",
+      "status": "DECISION_EMITTED",
       "symbol": "AMZN"
     },
     "ARM": {
@@ -165,15 +167,17 @@
       "confluenceScore": 65.33,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.5236,
-      "diagnostic": "New ARM entry blocked by hard veto(es): ['News-sentiment alignment guard: 24h net sentiment (+0.083 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: decay-weighted sentiment (+0.515 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: 4h fresh sentiment (+0.686 >= +0.050) opposes short entry.', 'Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).', 'Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.', 'Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%); blocking new equity short.', 'Broad market regime veto: SPY (+0.79%) / QQQ (+0.53%) intraday bullish above 15m EMA20 & VWAP; blocking new equity short on ARM.']",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "sellShort",
       "hardVetoes": [
         "News-sentiment alignment guard: 24h net sentiment (+0.083 >= +0.020) opposes short entry.",
         "News-sentiment alignment guard: decay-weighted sentiment (+0.515 >= +0.020) opposes short entry.",
         "News-sentiment alignment guard: 4h fresh sentiment (+0.686 >= +0.050) opposes short entry.",
         "Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).",
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry.",
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity ARM",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry.",
         "Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%)",
         "blocking new equity short.",
         "Broad market regime veto: SPY (+0.79%) / QQQ (+0.53%) intraday bullish above 15m EMA20 & VWAP",
@@ -191,7 +195,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_arm_1365_20261224T201121Z",
+      "snapshotId": "snap_arm_1365_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "ARM"
     },
@@ -205,7 +209,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 29.88
+          "score": 28.81
         },
         "spreadEfficiency": {
           "max": 20.0,
@@ -220,10 +224,10 @@
           "score": 5.0
         }
       },
-      "confluenceScore": 81.88,
+      "confluenceScore": 80.81,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9866,
-      "diagnostic": "New ASML entry blocked by hard veto(es): ['Oversold momentum veto: RSI(14) is 23.4 <= 30.0 (extreme exhaustion); blocking new short entry.', 'Pullback proximity guard: ASML extended 2.25x ATR beyond EMA20 (RVOL=1.40x, ADX=17.9); wait for pullback <= 1.25x ATR.', 'Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).', 'Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.', 'Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%); blocking new equity short.', 'Equity trend-strength veto: ADX(14) 17.9 < 18.0 (choppy/range-bound market).', 'Broad market regime veto: SPY (+0.79%) / QQQ (+0.53%) intraday bullish above 15m EMA20 & VWAP; blocking new equity short on ASML.']",
+      "convictionScore": 0.9874,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "sellShort",
       "hardVetoes": [
         "Oversold momentum veto: RSI(14) is 23.4 <= 30.0 (extreme exhaustion)",
@@ -231,8 +235,10 @@
         "Pullback proximity guard: ASML extended 2.25x ATR beyond EMA20 (RVOL=1.40x, ADX=17.9)",
         "wait for pullback <= 1.25x ATR.",
         "Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).",
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry.",
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity ASML",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry.",
         "Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%)",
         "blocking new equity short.",
         "Equity trend-strength veto: ADX(14) 17.9 < 18.0 (choppy/range-bound market).",
@@ -251,7 +257,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_asml_4244_20261224T201121Z",
+      "snapshotId": "snap_asml_4244_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "ASML"
     },
@@ -265,7 +271,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 14.55
+          "score": 12.12
         },
         "spreadEfficiency": {
           "max": 20.0,
@@ -280,17 +286,19 @@
           "score": 5.0
         }
       },
-      "confluenceScore": 50.55,
+      "confluenceScore": 48.12,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.5396,
-      "diagnostic": "New CAT entry blocked by hard veto(es): ['News-sentiment alignment guard: 24h net sentiment (-0.061 <= -0.020) opposes long entry.', 'News-sentiment alignment guard: decay-weighted sentiment (-0.382 <= -0.020) opposes long entry.', 'News-sentiment alignment guard: 4h fresh sentiment (-0.651 <= -0.050) opposes long entry.', 'Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.', 'Equity trend-strength veto: ADX(14) 16.0 < 18.0 (choppy/range-bound market).']",
+      "convictionScore": 0.525,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "buy",
       "hardVetoes": [
-        "News-sentiment alignment guard: 24h net sentiment (-0.061 <= -0.020) opposes long entry.",
-        "News-sentiment alignment guard: decay-weighted sentiment (-0.382 <= -0.020) opposes long entry.",
-        "News-sentiment alignment guard: 4h fresh sentiment (-0.651 <= -0.050) opposes long entry.",
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry.",
+        "News-sentiment alignment guard: 24h net sentiment (-0.091 <= -0.020) opposes long entry.",
+        "News-sentiment alignment guard: decay-weighted sentiment (-0.579 <= -0.020) opposes long entry.",
+        "News-sentiment alignment guard: 4h fresh sentiment (-0.626 <= -0.050) opposes long entry.",
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity CAT",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry.",
         "Equity trend-strength veto: ADX(14) 16.0 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
@@ -305,7 +313,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_cat_1012_20261224T201121Z",
+      "snapshotId": "snap_cat_1012_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "CAT"
     },
@@ -337,11 +345,13 @@
       "confluenceScore": 73.17,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.9887,
-      "diagnostic": "New COP entry blocked by hard veto(es): ['Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.', 'Equity trend-strength veto: ADX(14) 15.2 < 18.0 (choppy/range-bound market).']",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "buy",
       "hardVetoes": [
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry.",
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity COP",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry.",
         "Equity trend-strength veto: ADX(14) 15.2 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
@@ -356,7 +366,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_cop_1510_20261224T201121Z",
+      "snapshotId": "snap_cop_1510_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "COP"
     },
@@ -370,7 +380,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 23.27
+          "score": 22.64
         },
         "spreadEfficiency": {
           "max": 20.0,
@@ -385,18 +395,20 @@
           "score": 5.0
         }
       },
-      "confluenceScore": 75.27,
+      "confluenceScore": 74.64,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.12,
-      "diagnostic": "New CRWD entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'SEC Form 8-K spread stabilization guard: spread (0.119%) elevated within 48h of 8-K filing.', \"Sector concentration veto: 1 open position(s) and 1 pending order(s) already active in sector 'tech_software' (max=2).\", 'Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).', 'Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.', 'Equity trend-strength veto: ADX(14) 17.5 < 18.0 (choppy/range-bound market).']",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
         "SEC Form 8-K spread stabilization guard: spread (0.119%) elevated within 48h of 8-K filing.",
         "Sector concentration veto: 1 open position(s) and 1 pending order(s) already active in sector 'tech_software' (max=2).",
         "Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).",
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry.",
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity CRWD",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry.",
         "Equity trend-strength veto: ADX(14) 17.5 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
@@ -411,7 +423,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_crwd_5506_20261224T201121Z",
+      "snapshotId": "snap_crwd_5506_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "CRWD"
     },
@@ -437,13 +449,13 @@
         },
         "windowAndHtf": {
           "max": 15.0,
-          "score": 8.0
+          "score": 10.0
         }
       },
-      "confluenceScore": 93.0,
+      "confluenceScore": 95.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New GOOGL entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 62.2 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Pullback proximity guard: GOOGL extended 1.04x ATR beyond EMA20 (RVOL=1.46x, ADX=41.0); wait for pullback <= 1.00x ATR.', \"Sector concentration veto: 1 open position(s) and 1 pending order(s) already active in sector 'tech_software' (max=2).\", 'Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).', 'Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.']",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "neutral",
       "hardVetoes": [
         "Overbought momentum veto: RSI(14) is 62.2 >= 60.0 without directional tier-1 catalyst",
@@ -452,8 +464,10 @@
         "wait for pullback <= 1.00x ATR.",
         "Sector concentration veto: 1 open position(s) and 1 pending order(s) already active in sector 'tech_software' (max=2).",
         "Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).",
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry."
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity GOOGL",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry."
       ],
       "hasHardVetoes": true,
       "instrumentId": 6434,
@@ -467,7 +481,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_googl_6434_20261224T201121Z",
+      "snapshotId": "snap_googl_6434_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "GOOGL"
     },
@@ -481,7 +495,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 15.69
+          "score": 16.09
         },
         "spreadEfficiency": {
           "max": 20.0,
@@ -496,14 +510,16 @@
           "score": 5.0
         }
       },
-      "confluenceScore": 59.69,
+      "confluenceScore": 60.09,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New GS entry blocked by hard veto(es): ['Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.']",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "neutral",
       "hardVetoes": [
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry."
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity GS",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1467,
@@ -517,7 +533,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_gs_1467_20261224T201121Z",
+      "snapshotId": "snap_gs_1467_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "GS"
     },
@@ -549,11 +565,13 @@
       "confluenceScore": 87.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New HOOD entry blocked by hard veto(es): ['Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.', 'Long-entry 15m momentum guard: 15m trend is bearish and price (76.64) < EMA20 (76.88); blocking long into intraday selloff.']",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "neutral",
       "hardVetoes": [
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry.",
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity HOOD",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry.",
         "Long-entry 15m momentum guard: 15m trend is bearish and price (76.64) < EMA20 (76.88)",
         "blocking long into intraday selloff."
       ],
@@ -569,7 +587,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_hood_9272_20261224T201121Z",
+      "snapshotId": "snap_hood_9272_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "HOOD"
     },
@@ -583,7 +601,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 35.0
+          "score": 20.0
         },
         "spreadEfficiency": {
           "max": 20.0,
@@ -595,13 +613,13 @@
         },
         "windowAndHtf": {
           "max": 15.0,
-          "score": 8.0
+          "score": 10.0
         }
       },
-      "confluenceScore": 93.0,
+      "confluenceScore": 80.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New INTC entry blocked by hard veto(es): ['Oversold momentum veto: RSI(14) is 33.1 <= 35.0 without directional tier-1 catalyst; blocking new short entry at depressed levels.', 'Pullback proximity guard: INTC extended 1.62x ATR beyond EMA20 (RVOL=1.93x, ADX=31.9); wait for pullback <= 1.00x ATR.', 'Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).', 'Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.', 'Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%); blocking new equity short.', 'Broad market regime veto: SPY (+0.79%) / QQQ (+0.53%) intraday bullish above 15m EMA20 & VWAP; blocking new equity short on INTC.']",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "neutral",
       "hardVetoes": [
         "Oversold momentum veto: RSI(14) is 33.1 <= 35.0 without directional tier-1 catalyst",
@@ -609,8 +627,10 @@
         "Pullback proximity guard: INTC extended 1.62x ATR beyond EMA20 (RVOL=1.93x, ADX=31.9)",
         "wait for pullback <= 1.00x ATR.",
         "Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).",
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry.",
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity INTC",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry.",
         "Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%)",
         "blocking new equity short.",
         "Broad market regime veto: SPY (+0.79%) / QQQ (+0.53%) intraday bullish above 15m EMA20 & VWAP",
@@ -628,7 +648,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_intc_1021_20261224T201121Z",
+      "snapshotId": "snap_intc_1021_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "INTC"
     },
@@ -660,14 +680,16 @@
       "confluenceScore": 63.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New META entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', \"Sector concentration veto: 1 open position(s) and 1 pending order(s) already active in sector 'tech_software' (max=2).\", 'Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).', 'Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.']",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
         "Sector concentration veto: 1 open position(s) and 1 pending order(s) already active in sector 'tech_software' (max=2).",
         "Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).",
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry."
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity META",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1003,
@@ -681,7 +703,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_meta_1003_20261224T201121Z",
+      "snapshotId": "snap_meta_1003_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "META"
     },
@@ -713,13 +735,15 @@
       "confluenceScore": 90.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 1.0,
-      "diagnostic": "New MRK entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 64.0 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.']",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "buy",
       "hardVetoes": [
         "Overbought momentum veto: RSI(14) is 64.0 >= 60.0 without directional tier-1 catalyst",
         "blocking new long entry at extended levels.",
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry."
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity MRK",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1027,
@@ -733,7 +757,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_mrk_1027_20261224T201121Z",
+      "snapshotId": "snap_mrk_1027_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "MRK"
     },
@@ -747,7 +771,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 16.0
+          "score": 14.12
         },
         "spreadEfficiency": {
           "max": 20.0,
@@ -762,17 +786,19 @@
           "score": 5.0
         }
       },
-      "confluenceScore": 47.0,
+      "confluenceScore": 45.12,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.5484,
-      "diagnostic": "New MS entry blocked by hard veto(es): ['News-sentiment alignment guard: 24h net sentiment (-0.029 <= -0.020) opposes long entry.', 'News-sentiment alignment guard: decay-weighted sentiment (-0.378 <= -0.020) opposes long entry.', 'News-sentiment alignment guard: 4h fresh sentiment (-0.212 <= -0.050) opposes long entry.', 'Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.']",
+      "convictionScore": 0.546,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "buy",
       "hardVetoes": [
-        "News-sentiment alignment guard: 24h net sentiment (-0.029 <= -0.020) opposes long entry.",
-        "News-sentiment alignment guard: decay-weighted sentiment (-0.378 <= -0.020) opposes long entry.",
-        "News-sentiment alignment guard: 4h fresh sentiment (-0.212 <= -0.050) opposes long entry.",
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry."
+        "News-sentiment alignment guard: 24h net sentiment (-0.059 <= -0.020) opposes long entry.",
+        "News-sentiment alignment guard: decay-weighted sentiment (-0.413 <= -0.020) opposes long entry.",
+        "News-sentiment alignment guard: 4h fresh sentiment (-0.217 <= -0.050) opposes long entry.",
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity MS",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1976,
@@ -786,7 +812,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_ms_1976_20261224T201121Z",
+      "snapshotId": "snap_ms_1976_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "MS"
     },
@@ -818,13 +844,15 @@
       "confluenceScore": 72.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.12,
-      "diagnostic": "New MU entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).', 'Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.']",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
         "Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).",
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry."
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity MU",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1130,
@@ -838,7 +866,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_mu_1130_20261224T201121Z",
+      "snapshotId": "snap_mu_1130_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "MU"
     },
@@ -864,16 +892,16 @@
         },
         "windowAndHtf": {
           "max": 15.0,
-          "score": 15.0
+          "score": 12.0
         }
       },
-      "confluenceScore": 77.0,
+      "confluenceScore": 74.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "Open NVDA position 3660875503 (buy, P/L=-0.73%, R=-0.23) is healthy; holding.",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "neutral",
       "hardVetoes": [
-        "News-sentiment alignment guard: 4h fresh sentiment (-0.056 <= -0.050) opposes long entry."
+        "News-sentiment alignment guard: 4h fresh sentiment (-0.080 <= -0.050) opposes long entry."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1137,
@@ -887,8 +915,8 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_nvda_1137_20261224T201121Z",
-      "status": "NO_ACTION",
+      "snapshotId": "snap_nvda_1137_20261224T202120Z",
+      "status": "DECISION_EMITTED",
       "symbol": "NVDA"
     },
     "OIL": {
@@ -918,12 +946,12 @@
       },
       "confluenceScore": 64.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9723,
-      "diagnostic": "New OIL entry blocked by hard veto(es): ['eToro spread (0.434%) exceeds hard cap (0.20%).', 'OIL trend-strength veto: ADX(14) 12.4 < 20.0 (choppy/range-bound market).']",
+      "convictionScore": 0.972,
+      "diagnostic": "New OIL entry blocked by hard veto(es): ['eToro spread (0.434%) exceeds hard cap (0.20%).', 'OIL trend-strength veto: ADX(14) 11.9 < 20.0 (choppy/range-bound market).']",
       "direction": "sellShort",
       "hardVetoes": [
         "eToro spread (0.434%) exceeds hard cap (0.20%).",
-        "OIL trend-strength veto: ADX(14) 12.4 < 20.0 (choppy/range-bound market)."
+        "OIL trend-strength veto: ADX(14) 11.9 < 20.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 17,
@@ -937,7 +965,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_oil_17_20261224T201121Z",
+      "snapshotId": "snap_oil_17_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "OIL"
     },
@@ -969,14 +997,16 @@
       "confluenceScore": 79.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.12,
-      "diagnostic": "New ORCL entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', \"Sector concentration veto: 1 open position(s) and 1 pending order(s) already active in sector 'tech_software' (max=2).\", 'Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).', 'Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.', 'Equity trend-strength veto: ADX(14) 16.7 < 18.0 (choppy/range-bound market).']",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
         "Sector concentration veto: 1 open position(s) and 1 pending order(s) already active in sector 'tech_software' (max=2).",
         "Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).",
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry.",
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity ORCL",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry.",
         "Equity trend-strength veto: ADX(14) 16.7 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
@@ -991,7 +1021,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_orcl_1135_20261224T201121Z",
+      "snapshotId": "snap_orcl_1135_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "ORCL"
     },
@@ -1005,7 +1035,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 30.79
+          "score": 31.22
         },
         "spreadEfficiency": {
           "max": 20.0,
@@ -1020,16 +1050,18 @@
           "score": 5.0
         }
       },
-      "confluenceScore": 69.79,
+      "confluenceScore": 70.22,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New PLTR entry blocked by hard veto(es): [\"Sector concentration veto: 1 open position(s) and 1 pending order(s) already active in sector 'tech_software' (max=2).\", 'Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).', 'Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.', 'Equity trend-strength veto: ADX(14) 16.7 < 18.0 (choppy/range-bound market).']",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "neutral",
       "hardVetoes": [
         "Sector concentration veto: 1 open position(s) and 1 pending order(s) already active in sector 'tech_software' (max=2).",
         "Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).",
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry.",
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity PLTR",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry.",
         "Equity trend-strength veto: ADX(14) 16.7 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
@@ -1044,7 +1076,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_pltr_7991_20261224T201121Z",
+      "snapshotId": "snap_pltr_7991_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "PLTR"
     },
@@ -1058,7 +1090,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 35.0
+          "score": 29.17
         },
         "spreadEfficiency": {
           "max": 20.0,
@@ -1073,16 +1105,18 @@
           "score": 5.0
         }
       },
-      "confluenceScore": 67.0,
+      "confluenceScore": 61.17,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8824,
-      "diagnostic": "New QCOM entry blocked by hard veto(es): ['eToro spread (0.151%) exceeds hard cap (0.15%).', 'Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).', 'Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.']",
+      "convictionScore": 0.8792,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "buy",
       "hardVetoes": [
         "eToro spread (0.151%) exceeds hard cap (0.15%).",
         "Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).",
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry."
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity QCOM",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1485,
@@ -1096,7 +1130,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_qcom_1485_20261224T201121Z",
+      "snapshotId": "snap_qcom_1485_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "QCOM"
     },
@@ -1128,7 +1162,7 @@
       "confluenceScore": 79.14,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "Open SHOP position 3660881080 (buy, P/L=-1.02%, R=-0.28) is healthy; holding.",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "neutral",
       "hardVetoes": [],
       "hasHardVetoes": false,
@@ -1143,7 +1177,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_shop_4148_20261224T201121Z",
+      "snapshotId": "snap_shop_4148_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "SHOP"
     },
@@ -1175,15 +1209,17 @@
       "confluenceScore": 39.08,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.4,
-      "diagnostic": "New TXN entry blocked by hard veto(es): ['News-sentiment alignment guard: 24h net sentiment (+0.077 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: decay-weighted sentiment (+0.334 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: 4h fresh sentiment (+0.217 >= +0.050) opposes short entry.', 'Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).', 'Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.', 'Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%); blocking new equity short.', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on TXN.', 'Broad market regime veto: SPY (+0.79%) / QQQ (+0.53%) intraday bullish above 15m EMA20 & VWAP; blocking new equity short on TXN.']",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "sellShort",
       "hardVetoes": [
         "News-sentiment alignment guard: 24h net sentiment (+0.077 >= +0.020) opposes short entry.",
-        "News-sentiment alignment guard: decay-weighted sentiment (+0.334 >= +0.020) opposes short entry.",
+        "News-sentiment alignment guard: decay-weighted sentiment (+0.337 >= +0.020) opposes short entry.",
         "News-sentiment alignment guard: 4h fresh sentiment (+0.217 >= +0.050) opposes short entry.",
         "Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).",
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry.",
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity TXN",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry.",
         "Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%)",
         "blocking new equity short.",
         "Equity 4h HTF alignment veto: 4h trend is bullish",
@@ -1203,7 +1239,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_txn_1634_20261224T201121Z",
+      "snapshotId": "snap_txn_1634_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "TXN"
     }
@@ -1212,12 +1248,12 @@
   "funnelMetrics": {
     "actionableEntries": 0,
     "activeProtectiveActions": 0,
-    "confluenceEligible": 9,
+    "confluenceEligible": 7,
     "parityPassed": 22,
     "totalWatched": 22
   },
-  "instrument": "INTC",
-  "instrumentId": 1021,
+  "instrument": "GOOGL",
+  "instrumentId": 6434,
   "orchestratorEnabled": true,
   "parityChecks": {
     "allPassed": true,
@@ -1251,72 +1287,13 @@
         },
         "windowAndHtf": {
           "max": 15.0,
-          "score": 8.0
-        }
-      },
-      "confluenceScore": 93.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.0,
-      "diagnostic": "New INTC entry blocked by hard veto(es): ['Oversold momentum veto: RSI(14) is 33.1 <= 35.0 without directional tier-1 catalyst; blocking new short entry at depressed levels.', 'Pullback proximity guard: INTC extended 1.62x ATR beyond EMA20 (RVOL=1.93x, ADX=31.9); wait for pullback <= 1.00x ATR.', 'Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).', 'Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.', 'Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%); blocking new equity short.', 'Broad market regime veto: SPY (+0.79%) / QQQ (+0.53%) intraday bullish above 15m EMA20 & VWAP; blocking new equity short on INTC.']",
-      "direction": "neutral",
-      "hardVetoes": [
-        "Oversold momentum veto: RSI(14) is 33.1 <= 35.0 without directional tier-1 catalyst",
-        "blocking new short entry at depressed levels.",
-        "Pullback proximity guard: INTC extended 1.62x ATR beyond EMA20 (RVOL=1.93x, ADX=31.9)",
-        "wait for pullback <= 1.00x ATR.",
-        "Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).",
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry.",
-        "Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%)",
-        "blocking new equity short.",
-        "Broad market regime veto: SPY (+0.79%) / QQQ (+0.53%) intraday bullish above 15m EMA20 & VWAP",
-        "blocking new equity short on INTC."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1021,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_intc_1021_20261224T201121Z",
-      "status": "NO_ACTION",
-      "symbol": "INTC"
-    },
-    {
-      "action": "hold",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 10.0,
           "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 20.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 20.0,
-          "score": 20.0
-        },
-        "windowAndHtf": {
-          "max": 15.0,
-          "score": 8.0
         }
       },
-      "confluenceScore": 93.0,
+      "confluenceScore": 95.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New GOOGL entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 62.2 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Pullback proximity guard: GOOGL extended 1.04x ATR beyond EMA20 (RVOL=1.46x, ADX=41.0); wait for pullback <= 1.00x ATR.', \"Sector concentration veto: 1 open position(s) and 1 pending order(s) already active in sector 'tech_software' (max=2).\", 'Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).', 'Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.']",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "neutral",
       "hardVetoes": [
         "Overbought momentum veto: RSI(14) is 62.2 >= 60.0 without directional tier-1 catalyst",
@@ -1325,8 +1302,10 @@
         "wait for pullback <= 1.00x ATR.",
         "Sector concentration veto: 1 open position(s) and 1 pending order(s) already active in sector 'tech_software' (max=2).",
         "Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).",
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry."
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity GOOGL",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry."
       ],
       "hasHardVetoes": true,
       "instrumentId": 6434,
@@ -1340,7 +1319,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_googl_6434_20261224T201121Z",
+      "snapshotId": "snap_googl_6434_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "GOOGL"
     },
@@ -1372,13 +1351,15 @@
       "confluenceScore": 90.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 1.0,
-      "diagnostic": "New MRK entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 64.0 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.']",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "buy",
       "hardVetoes": [
         "Overbought momentum veto: RSI(14) is 64.0 >= 60.0 without directional tier-1 catalyst",
         "blocking new long entry at extended levels.",
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry."
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity MRK",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1027,
@@ -1392,7 +1373,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_mrk_1027_20261224T201121Z",
+      "snapshotId": "snap_mrk_1027_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "MRK"
     },
@@ -1424,11 +1405,13 @@
       "confluenceScore": 87.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New HOOD entry blocked by hard veto(es): ['Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.', 'Long-entry 15m momentum guard: 15m trend is bearish and price (76.64) < EMA20 (76.88); blocking long into intraday selloff.']",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "neutral",
       "hardVetoes": [
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry.",
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity HOOD",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry.",
         "Long-entry 15m momentum guard: 15m trend is bearish and price (76.64) < EMA20 (76.88)",
         "blocking long into intraday selloff."
       ],
@@ -1444,7 +1427,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_hood_9272_20261224T201121Z",
+      "snapshotId": "snap_hood_9272_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "HOOD"
     },
@@ -1458,7 +1441,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 29.88
+          "score": 28.81
         },
         "spreadEfficiency": {
           "max": 20.0,
@@ -1473,10 +1456,10 @@
           "score": 5.0
         }
       },
-      "confluenceScore": 81.88,
+      "confluenceScore": 80.81,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9866,
-      "diagnostic": "New ASML entry blocked by hard veto(es): ['Oversold momentum veto: RSI(14) is 23.4 <= 30.0 (extreme exhaustion); blocking new short entry.', 'Pullback proximity guard: ASML extended 2.25x ATR beyond EMA20 (RVOL=1.40x, ADX=17.9); wait for pullback <= 1.25x ATR.', 'Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).', 'Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.', 'Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%); blocking new equity short.', 'Equity trend-strength veto: ADX(14) 17.9 < 18.0 (choppy/range-bound market).', 'Broad market regime veto: SPY (+0.79%) / QQQ (+0.53%) intraday bullish above 15m EMA20 & VWAP; blocking new equity short on ASML.']",
+      "convictionScore": 0.9874,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "sellShort",
       "hardVetoes": [
         "Oversold momentum veto: RSI(14) is 23.4 <= 30.0 (extreme exhaustion)",
@@ -1484,8 +1467,10 @@
         "Pullback proximity guard: ASML extended 2.25x ATR beyond EMA20 (RVOL=1.40x, ADX=17.9)",
         "wait for pullback <= 1.25x ATR.",
         "Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).",
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry.",
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity ASML",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry.",
         "Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%)",
         "blocking new equity short.",
         "Equity trend-strength veto: ADX(14) 17.9 < 18.0 (choppy/range-bound market).",
@@ -1504,9 +1489,70 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_asml_4244_20261224T201121Z",
+      "snapshotId": "snap_asml_4244_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "ASML"
+    },
+    {
+      "action": "hold",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 10.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 20.0
+        },
+        "spreadEfficiency": {
+          "max": 20.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 20.0,
+          "score": 20.0
+        },
+        "windowAndHtf": {
+          "max": 15.0,
+          "score": 10.0
+        }
+      },
+      "confluenceScore": 80.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.0,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
+      "direction": "neutral",
+      "hardVetoes": [
+        "Oversold momentum veto: RSI(14) is 33.1 <= 35.0 without directional tier-1 catalyst",
+        "blocking new short entry at depressed levels.",
+        "Pullback proximity guard: INTC extended 1.62x ATR beyond EMA20 (RVOL=1.93x, ADX=31.9)",
+        "wait for pullback <= 1.00x ATR.",
+        "Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).",
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity INTC",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry.",
+        "Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%)",
+        "blocking new equity short.",
+        "Broad market regime veto: SPY (+0.79%) / QQQ (+0.53%) intraday bullish above 15m EMA20 & VWAP",
+        "blocking new equity short on INTC."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1021,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_intc_1021_20261224T202120Z",
+      "status": "NO_ACTION",
+      "symbol": "INTC"
     },
     {
       "action": "hold",
@@ -1536,7 +1582,7 @@
       "confluenceScore": 79.14,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "Open SHOP position 3660881080 (buy, P/L=-1.02%, R=-0.28) is healthy; holding.",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "neutral",
       "hardVetoes": [],
       "hasHardVetoes": false,
@@ -1551,7 +1597,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_shop_4148_20261224T201121Z",
+      "snapshotId": "snap_shop_4148_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "SHOP"
     },
@@ -1583,14 +1629,16 @@
       "confluenceScore": 79.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.12,
-      "diagnostic": "New ORCL entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', \"Sector concentration veto: 1 open position(s) and 1 pending order(s) already active in sector 'tech_software' (max=2).\", 'Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).', 'Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.', 'Equity trend-strength veto: ADX(14) 16.7 < 18.0 (choppy/range-bound market).']",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
         "Sector concentration veto: 1 open position(s) and 1 pending order(s) already active in sector 'tech_software' (max=2).",
         "Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).",
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry.",
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity ORCL",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry.",
         "Equity trend-strength veto: ADX(14) 16.7 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
@@ -1605,58 +1653,9 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_orcl_1135_20261224T201121Z",
+      "snapshotId": "snap_orcl_1135_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "ORCL"
-    },
-    {
-      "action": "hold",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 10.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 20.0
-        },
-        "spreadEfficiency": {
-          "max": 20.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 20.0,
-          "score": 12.0
-        },
-        "windowAndHtf": {
-          "max": 15.0,
-          "score": 15.0
-        }
-      },
-      "confluenceScore": 77.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.0,
-      "diagnostic": "Open NVDA position 3660875503 (buy, P/L=-0.73%, R=-0.23) is healthy; holding.",
-      "direction": "neutral",
-      "hardVetoes": [
-        "News-sentiment alignment guard: 4h fresh sentiment (-0.056 <= -0.050) opposes long entry."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1137,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_nvda_1137_20261224T201121Z",
-      "status": "NO_ACTION",
-      "symbol": "NVDA"
     },
     {
       "action": "hold",
@@ -1668,7 +1667,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 23.27
+          "score": 22.64
         },
         "spreadEfficiency": {
           "max": 20.0,
@@ -1683,18 +1682,20 @@
           "score": 5.0
         }
       },
-      "confluenceScore": 75.27,
+      "confluenceScore": 74.64,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.12,
-      "diagnostic": "New CRWD entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'SEC Form 8-K spread stabilization guard: spread (0.119%) elevated within 48h of 8-K filing.', \"Sector concentration veto: 1 open position(s) and 1 pending order(s) already active in sector 'tech_software' (max=2).\", 'Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).', 'Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.', 'Equity trend-strength veto: ADX(14) 17.5 < 18.0 (choppy/range-bound market).']",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
         "SEC Form 8-K spread stabilization guard: spread (0.119%) elevated within 48h of 8-K filing.",
         "Sector concentration veto: 1 open position(s) and 1 pending order(s) already active in sector 'tech_software' (max=2).",
         "Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).",
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry.",
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity CRWD",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry.",
         "Equity trend-strength veto: ADX(14) 17.5 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
@@ -1709,7 +1710,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_crwd_5506_20261224T201121Z",
+      "snapshotId": "snap_crwd_5506_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "CRWD"
     },
@@ -1741,7 +1742,56 @@
       "confluenceScore": 74.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "Skipping Phase 3 new entry: 0 open position(s) and 1 pending order(s) already active on AMZN (max=1).",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
+      "direction": "neutral",
+      "hardVetoes": [
+        "News-sentiment alignment guard: 4h fresh sentiment (-0.080 <= -0.050) opposes long entry."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1137,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_nvda_1137_20261224T202120Z",
+      "status": "DECISION_EMITTED",
+      "symbol": "NVDA"
+    },
+    {
+      "action": "hold",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 10.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 20.0
+        },
+        "spreadEfficiency": {
+          "max": 20.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 20.0,
+          "score": 12.0
+        },
+        "windowAndHtf": {
+          "max": 15.0,
+          "score": 12.0
+        }
+      },
+      "confluenceScore": 74.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.0,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "neutral",
       "hardVetoes": [],
       "hasHardVetoes": false,
@@ -1756,8 +1806,8 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_amzn_1005_20261224T201121Z",
-      "status": "NO_ACTION",
+      "snapshotId": "snap_amzn_1005_20261224T202120Z",
+      "status": "DECISION_EMITTED",
       "symbol": "AMZN"
     },
     {
@@ -1788,11 +1838,13 @@
       "confluenceScore": 73.17,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.9887,
-      "diagnostic": "New COP entry blocked by hard veto(es): ['Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.', 'Equity trend-strength veto: ADX(14) 15.2 < 18.0 (choppy/range-bound market).']",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "buy",
       "hardVetoes": [
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry.",
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity COP",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry.",
         "Equity trend-strength veto: ADX(14) 15.2 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
@@ -1807,7 +1859,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_cop_1510_20261224T201121Z",
+      "snapshotId": "snap_cop_1510_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "COP"
     },
@@ -1839,7 +1891,7 @@
       "confluenceScore": 73.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New AMD entry blocked by hard veto(es): ['Oversold momentum veto: RSI(14) is 30.5 <= 35.0 without directional tier-1 catalyst; blocking new short entry at depressed levels.', 'News-sentiment alignment guard: 24h net sentiment (+0.095 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: decay-weighted sentiment (+0.182 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: 4h fresh sentiment (+0.064 >= +0.050) opposes short entry.', 'Pullback proximity guard: AMD extended 1.54x ATR beyond EMA20 (RVOL=1.16x, ADX=19.4); wait for pullback <= 1.25x ATR.', 'Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).', 'Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.', 'Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%); blocking new equity short.', 'Broad market regime veto: SPY (+0.79%) / QQQ (+0.53%) intraday bullish above 15m EMA20 & VWAP; blocking new equity short on AMD.']",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "neutral",
       "hardVetoes": [
         "Oversold momentum veto: RSI(14) is 30.5 <= 35.0 without directional tier-1 catalyst",
@@ -1850,8 +1902,10 @@
         "Pullback proximity guard: AMD extended 1.54x ATR beyond EMA20 (RVOL=1.16x, ADX=19.4)",
         "wait for pullback <= 1.25x ATR.",
         "Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).",
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry.",
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity AMD",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry.",
         "Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%)",
         "blocking new equity short.",
         "Broad market regime veto: SPY (+0.79%) / QQQ (+0.53%) intraday bullish above 15m EMA20 & VWAP",
@@ -1869,7 +1923,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_amd_1832_20261224T201121Z",
+      "snapshotId": "snap_amd_1832_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "AMD"
     },
@@ -1901,13 +1955,15 @@
       "confluenceScore": 72.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.12,
-      "diagnostic": "New MU entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).', 'Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.']",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
         "Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).",
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry."
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity MU",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1130,
@@ -1921,7 +1977,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_mu_1130_20261224T201121Z",
+      "snapshotId": "snap_mu_1130_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "MU"
     },
@@ -1935,7 +1991,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 30.79
+          "score": 31.22
         },
         "spreadEfficiency": {
           "max": 20.0,
@@ -1950,16 +2006,18 @@
           "score": 5.0
         }
       },
-      "confluenceScore": 69.79,
+      "confluenceScore": 70.22,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New PLTR entry blocked by hard veto(es): [\"Sector concentration veto: 1 open position(s) and 1 pending order(s) already active in sector 'tech_software' (max=2).\", 'Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).', 'Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.', 'Equity trend-strength veto: ADX(14) 16.7 < 18.0 (choppy/range-bound market).']",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "neutral",
       "hardVetoes": [
         "Sector concentration veto: 1 open position(s) and 1 pending order(s) already active in sector 'tech_software' (max=2).",
         "Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).",
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry.",
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity PLTR",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry.",
         "Equity trend-strength veto: ADX(14) 16.7 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
@@ -1974,61 +2032,9 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_pltr_7991_20261224T201121Z",
+      "snapshotId": "snap_pltr_7991_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "PLTR"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 10.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 20.0,
-          "score": 0.0
-        },
-        "volatilityRvol": {
-          "max": 20.0,
-          "score": 20.0
-        },
-        "windowAndHtf": {
-          "max": 15.0,
-          "score": 5.0
-        }
-      },
-      "confluenceScore": 67.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.8824,
-      "diagnostic": "New QCOM entry blocked by hard veto(es): ['eToro spread (0.151%) exceeds hard cap (0.15%).', 'Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).', 'Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.']",
-      "direction": "buy",
-      "hardVetoes": [
-        "eToro spread (0.151%) exceeds hard cap (0.15%).",
-        "Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).",
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1485,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_qcom_1485_20261224T201121Z",
-      "status": "NO_ACTION",
-      "symbol": "QCOM"
     },
     {
       "action": "open",
@@ -2058,15 +2064,17 @@
       "confluenceScore": 65.33,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.5236,
-      "diagnostic": "New ARM entry blocked by hard veto(es): ['News-sentiment alignment guard: 24h net sentiment (+0.083 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: decay-weighted sentiment (+0.515 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: 4h fresh sentiment (+0.686 >= +0.050) opposes short entry.', 'Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).', 'Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.', 'Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%); blocking new equity short.', 'Broad market regime veto: SPY (+0.79%) / QQQ (+0.53%) intraday bullish above 15m EMA20 & VWAP; blocking new equity short on ARM.']",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "sellShort",
       "hardVetoes": [
         "News-sentiment alignment guard: 24h net sentiment (+0.083 >= +0.020) opposes short entry.",
         "News-sentiment alignment guard: decay-weighted sentiment (+0.515 >= +0.020) opposes short entry.",
         "News-sentiment alignment guard: 4h fresh sentiment (+0.686 >= +0.050) opposes short entry.",
         "Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).",
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry.",
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity ARM",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry.",
         "Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%)",
         "blocking new equity short.",
         "Broad market regime veto: SPY (+0.79%) / QQQ (+0.53%) intraday bullish above 15m EMA20 & VWAP",
@@ -2084,7 +2092,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_arm_1365_20261224T201121Z",
+      "snapshotId": "snap_arm_1365_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "ARM"
     },
@@ -2115,12 +2123,12 @@
       },
       "confluenceScore": 64.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9723,
-      "diagnostic": "New OIL entry blocked by hard veto(es): ['eToro spread (0.434%) exceeds hard cap (0.20%).', 'OIL trend-strength veto: ADX(14) 12.4 < 20.0 (choppy/range-bound market).']",
+      "convictionScore": 0.972,
+      "diagnostic": "New OIL entry blocked by hard veto(es): ['eToro spread (0.434%) exceeds hard cap (0.20%).', 'OIL trend-strength veto: ADX(14) 11.9 < 20.0 (choppy/range-bound market).']",
       "direction": "sellShort",
       "hardVetoes": [
         "eToro spread (0.434%) exceeds hard cap (0.20%).",
-        "OIL trend-strength veto: ADX(14) 12.4 < 20.0 (choppy/range-bound market)."
+        "OIL trend-strength veto: ADX(14) 11.9 < 20.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 17,
@@ -2134,7 +2142,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_oil_17_20261224T201121Z",
+      "snapshotId": "snap_oil_17_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "OIL"
     },
@@ -2166,14 +2174,16 @@
       "confluenceScore": 63.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New META entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', \"Sector concentration veto: 1 open position(s) and 1 pending order(s) already active in sector 'tech_software' (max=2).\", 'Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).', 'Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.']",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "neutral",
       "hardVetoes": [
         "Signal direction is neutral (no directional edge > 0.15).",
         "Sector concentration veto: 1 open position(s) and 1 pending order(s) already active in sector 'tech_software' (max=2).",
         "Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).",
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry."
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity META",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1003,
@@ -2187,9 +2197,63 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_meta_1003_20261224T201121Z",
+      "snapshotId": "snap_meta_1003_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "META"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 10.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 29.17
+        },
+        "spreadEfficiency": {
+          "max": 20.0,
+          "score": 0.0
+        },
+        "volatilityRvol": {
+          "max": 20.0,
+          "score": 20.0
+        },
+        "windowAndHtf": {
+          "max": 15.0,
+          "score": 5.0
+        }
+      },
+      "confluenceScore": 61.17,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.8792,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
+      "direction": "buy",
+      "hardVetoes": [
+        "eToro spread (0.151%) exceeds hard cap (0.15%).",
+        "Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).",
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity QCOM",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1485,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_qcom_1485_20261224T202120Z",
+      "status": "NO_ACTION",
+      "symbol": "QCOM"
     },
     {
       "action": "hold",
@@ -2201,7 +2265,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 15.69
+          "score": 16.09
         },
         "spreadEfficiency": {
           "max": 20.0,
@@ -2216,14 +2280,16 @@
           "score": 5.0
         }
       },
-      "confluenceScore": 59.69,
+      "confluenceScore": 60.09,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New GS entry blocked by hard veto(es): ['Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.']",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "neutral",
       "hardVetoes": [
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry."
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity GS",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1467,
@@ -2237,7 +2303,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_gs_1467_20261224T201121Z",
+      "snapshotId": "snap_gs_1467_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "GS"
     },
@@ -2251,7 +2317,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 14.55
+          "score": 12.12
         },
         "spreadEfficiency": {
           "max": 20.0,
@@ -2266,17 +2332,19 @@
           "score": 5.0
         }
       },
-      "confluenceScore": 50.55,
+      "confluenceScore": 48.12,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.5396,
-      "diagnostic": "New CAT entry blocked by hard veto(es): ['News-sentiment alignment guard: 24h net sentiment (-0.061 <= -0.020) opposes long entry.', 'News-sentiment alignment guard: decay-weighted sentiment (-0.382 <= -0.020) opposes long entry.', 'News-sentiment alignment guard: 4h fresh sentiment (-0.651 <= -0.050) opposes long entry.', 'Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.', 'Equity trend-strength veto: ADX(14) 16.0 < 18.0 (choppy/range-bound market).']",
+      "convictionScore": 0.525,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "buy",
       "hardVetoes": [
-        "News-sentiment alignment guard: 24h net sentiment (-0.061 <= -0.020) opposes long entry.",
-        "News-sentiment alignment guard: decay-weighted sentiment (-0.382 <= -0.020) opposes long entry.",
-        "News-sentiment alignment guard: 4h fresh sentiment (-0.651 <= -0.050) opposes long entry.",
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry.",
+        "News-sentiment alignment guard: 24h net sentiment (-0.091 <= -0.020) opposes long entry.",
+        "News-sentiment alignment guard: decay-weighted sentiment (-0.579 <= -0.020) opposes long entry.",
+        "News-sentiment alignment guard: 4h fresh sentiment (-0.626 <= -0.050) opposes long entry.",
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity CAT",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry.",
         "Equity trend-strength veto: ADX(14) 16.0 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
@@ -2291,7 +2359,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_cat_1012_20261224T201121Z",
+      "snapshotId": "snap_cat_1012_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "CAT"
     },
@@ -2305,7 +2373,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 16.0
+          "score": 14.12
         },
         "spreadEfficiency": {
           "max": 20.0,
@@ -2320,17 +2388,19 @@
           "score": 5.0
         }
       },
-      "confluenceScore": 47.0,
+      "confluenceScore": 45.12,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.5484,
-      "diagnostic": "New MS entry blocked by hard veto(es): ['News-sentiment alignment guard: 24h net sentiment (-0.029 <= -0.020) opposes long entry.', 'News-sentiment alignment guard: decay-weighted sentiment (-0.378 <= -0.020) opposes long entry.', 'News-sentiment alignment guard: 4h fresh sentiment (-0.212 <= -0.050) opposes long entry.', 'Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.']",
+      "convictionScore": 0.546,
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "buy",
       "hardVetoes": [
-        "News-sentiment alignment guard: 24h net sentiment (-0.029 <= -0.020) opposes long entry.",
-        "News-sentiment alignment guard: decay-weighted sentiment (-0.378 <= -0.020) opposes long entry.",
-        "News-sentiment alignment guard: 4h fresh sentiment (-0.212 <= -0.050) opposes long entry.",
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry."
+        "News-sentiment alignment guard: 24h net sentiment (-0.059 <= -0.020) opposes long entry.",
+        "News-sentiment alignment guard: decay-weighted sentiment (-0.413 <= -0.020) opposes long entry.",
+        "News-sentiment alignment guard: 4h fresh sentiment (-0.217 <= -0.050) opposes long entry.",
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity MS",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1976,
@@ -2344,7 +2414,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_ms_1976_20261224T201121Z",
+      "snapshotId": "snap_ms_1976_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "MS"
     },
@@ -2376,15 +2446,17 @@
       "confluenceScore": 39.08,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.4,
-      "diagnostic": "New TXN entry blocked by hard veto(es): ['News-sentiment alignment guard: 24h net sentiment (+0.077 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: decay-weighted sentiment (+0.334 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: 4h fresh sentiment (+0.217 >= +0.050) opposes short entry.', 'Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).', 'Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m); blocking late-session equity entry.', 'Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%); blocking new equity short.', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on TXN.', 'Broad market regime veto: SPY (+0.79%) / QQQ (+0.53%) intraday bullish above 15m EMA20 & VWAP; blocking new equity short on TXN.']",
+      "diagnostic": "Daily equity EOD switch active: close=2026-12-24T21:00:00+00:00 (35m remaining, lookahead=45m, mandatory=15m).",
       "direction": "sellShort",
       "hardVetoes": [
         "News-sentiment alignment guard: 24h net sentiment (+0.077 >= +0.020) opposes short entry.",
-        "News-sentiment alignment guard: decay-weighted sentiment (+0.334 >= +0.020) opposes short entry.",
+        "News-sentiment alignment guard: decay-weighted sentiment (+0.337 >= +0.020) opposes short entry.",
         "News-sentiment alignment guard: 4h fresh sentiment (+0.217 >= +0.050) opposes short entry.",
         "Cross-sector tech concentration veto: 2 open position(s) and 1 pending order(s) already active across semiconductors/tech_software (max=3).",
-        "Pre-EOD entry buffer: 48m until 16:00 ET close is within 75m of daily EOD liquidation lookahead (45m)",
-        "blocking late-session equity entry.",
+        "Outside regular US cash market hours (09:45\u201315:15 ET) for equity TXN",
+        "blocking new entry during illiquid/extended hours (current ET=15:25, UTC=20:25, weekday=3).",
+        "Daily equity EOD switch active: inside pre-close lookahead window (35m until 16:00 ET close <= 45m)",
+        "blocking new overnight equity entry.",
         "Intraday market-breadth filter: 64% of watchlist is intraday bullish (>= 60%)",
         "blocking new equity short.",
         "Equity 4h HTF alignment veto: 4h trend is bullish",
@@ -2404,14 +2476,14 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_txn_1634_20261224T201121Z",
+      "snapshotId": "snap_txn_1634_20261224T202120Z",
       "status": "NO_ACTION",
       "symbol": "TXN"
     }
   ],
-  "snapshotId": "snap_intc_1021_20261224T201121Z",
+  "snapshotId": "snap_googl_6434_20261224T202120Z",
   "status": "NO_ACTION",
-  "topCandidate": "INTC",
+  "topCandidate": "GOOGL",
   "watchlist": [
     "OIL",
     "NVDA",
