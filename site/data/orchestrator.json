@@ -24,8 +24,8 @@
   },
   "confluenceScore": 87.0,
   "confluenceThreshold": 75.0,
-  "cycleTimestamp": "2026-12-29T18:21:41Z",
-  "diagnostic": "New PLTR entry blocked by hard veto(es): ['Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on PLTR.', 'Broad market regime veto: SPY (-0.38%) / QQQ (-0.46%) intraday bearish below 15m EMA20 & VWAP; blocking new equity long on PLTR.']",
+  "cycleTimestamp": "2026-12-29T18:32:28Z",
+  "diagnostic": "New PLTR entry blocked by hard veto(es): ['Intraday market-breadth filter: 77% of watchlist is intraday bearish (>= 60%); blocking new equity long.', 'Broad market regime veto: SPY (-0.46%) / QQQ (-0.60%) intraday bearish below 15m EMA20 & VWAP; blocking new equity long on PLTR.']",
   "dispatchChannel": "inline_prepare",
   "evaluations": {
     "AMD": {
@@ -56,13 +56,11 @@
       "confluenceScore": 65.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New AMD entry blocked by hard veto(es): ['1h sentiment velocity guard: velocity_1h (+0.323 >= +0.250) opposes short entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on AMD.', 'Equity trend-strength veto: ADX(14) 16.7 < 18.0 (choppy/range-bound market).']",
+      "diagnostic": "New AMD entry blocked by hard veto(es): ['1h sentiment velocity guard: velocity_1h (+0.299 >= +0.250) opposes short entry.', 'Equity trend-strength veto: ADX(14) 17.7 < 18.0 (choppy/range-bound market).']",
       "direction": "neutral",
       "hardVetoes": [
-        "1h sentiment velocity guard: velocity_1h (+0.323 >= +0.250) opposes short entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on AMD.",
-        "Equity trend-strength veto: ADX(14) 16.7 < 18.0 (choppy/range-bound market)."
+        "1h sentiment velocity guard: velocity_1h (+0.299 >= +0.250) opposes short entry.",
+        "Equity trend-strength veto: ADX(14) 17.7 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1832,
@@ -76,123 +74,12 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_amd_1832_20261229T182109Z",
+      "snapshotId": "snap_amd_1832_20261229T183102Z",
       "status": "NO_ACTION",
       "symbol": "AMD"
     },
     "AMZN": {
       "action": "hold",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 10.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 20.0
-        },
-        "spreadEfficiency": {
-          "max": 20.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 20.0,
-          "score": 20.0
-        },
-        "windowAndHtf": {
-          "max": 15.0,
-          "score": 5.0
-        }
-      },
-      "confluenceScore": 75.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.0,
-      "diagnostic": "New AMZN entry blocked by hard veto(es): ['News-sentiment alignment guard: 24h net sentiment (+0.075 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: decay-weighted sentiment (+0.060 >= +0.020) opposes short entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on AMZN.', 'Equity trend-strength veto: ADX(14) 9.0 < 18.0 (choppy/range-bound market).', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on AMZN.']",
-      "direction": "neutral",
-      "hardVetoes": [
-        "News-sentiment alignment guard: 24h net sentiment (+0.075 >= +0.020) opposes short entry.",
-        "News-sentiment alignment guard: decay-weighted sentiment (+0.060 >= +0.020) opposes short entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on AMZN.",
-        "Equity trend-strength veto: ADX(14) 9.0 < 18.0 (choppy/range-bound market).",
-        "Equity 4h HTF alignment veto: 4h trend is bullish",
-        "blocking counter-trend short entry on AMZN."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1005,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_amzn_1005_20261229T182109Z",
-      "status": "NO_ACTION",
-      "symbol": "AMZN"
-    },
-    "ARM": {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 10.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 8.75
-        },
-        "spreadEfficiency": {
-          "max": 20.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 20.0,
-          "score": 20.0
-        },
-        "windowAndHtf": {
-          "max": 15.0,
-          "score": 5.0
-        }
-      },
-      "confluenceScore": 60.75,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.9542,
-      "diagnostic": "New ARM entry blocked by hard veto(es): ['Oversold momentum veto: RSI(14) is 27.0 <= 30.0 (extreme exhaustion); blocking new short entry.', 'Pullback proximity guard: ARM extended 1.43x ATR beyond EMA20 (RVOL=1.40x, ADX=33.5); wait for pullback <= 1.00x ATR.', 'Intraday extension guard: ARM already down -2.86% today (<= -2.5% chasing limit, RSI=27.0); blocking extended short entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on ARM.']",
-      "direction": "sellShort",
-      "hardVetoes": [
-        "Oversold momentum veto: RSI(14) is 27.0 <= 30.0 (extreme exhaustion)",
-        "blocking new short entry.",
-        "Pullback proximity guard: ARM extended 1.43x ATR beyond EMA20 (RVOL=1.40x, ADX=33.5)",
-        "wait for pullback <= 1.00x ATR.",
-        "Intraday extension guard: ARM already down -2.86% today (<= -2.5% chasing limit, RSI=27.0)",
-        "blocking extended short entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on ARM."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1365,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_arm_1365_20261229T182109Z",
-      "status": "NO_ACTION",
-      "symbol": "ARM"
-    },
-    "ASML": {
-      "action": "open",
       "assessmentProvider": "llm",
       "confluenceBreakdown": {
         "momentum": {
@@ -218,13 +105,120 @@
       },
       "confluenceScore": 67.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9801,
-      "diagnostic": "New ASML entry blocked by hard veto(es): ['News-sentiment alignment guard: 24h net sentiment (+0.062 >= +0.020) opposes short entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on ASML.', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on ASML.']",
+      "convictionScore": 0.0,
+      "diagnostic": "New AMZN entry blocked by hard veto(es): ['News-sentiment alignment guard: 24h net sentiment (+0.075 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: decay-weighted sentiment (+0.060 >= +0.020) opposes short entry.', 'Equity trend-strength veto: ADX(14) 8.4 < 18.0 (choppy/range-bound market).', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on AMZN.']",
+      "direction": "neutral",
+      "hardVetoes": [
+        "News-sentiment alignment guard: 24h net sentiment (+0.075 >= +0.020) opposes short entry.",
+        "News-sentiment alignment guard: decay-weighted sentiment (+0.060 >= +0.020) opposes short entry.",
+        "Equity trend-strength veto: ADX(14) 8.4 < 18.0 (choppy/range-bound market).",
+        "Equity 4h HTF alignment veto: 4h trend is bullish",
+        "blocking counter-trend short entry on AMZN."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1005,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_amzn_1005_20261229T183102Z",
+      "status": "NO_ACTION",
+      "symbol": "AMZN"
+    },
+    "ARM": {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 10.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 8.75
+        },
+        "spreadEfficiency": {
+          "max": 20.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 20.0,
+          "score": 12.0
+        },
+        "windowAndHtf": {
+          "max": 15.0,
+          "score": 5.0
+        }
+      },
+      "confluenceScore": 52.75,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.9544,
+      "diagnostic": "New ARM entry blocked by hard veto(es): ['Oversold momentum veto: RSI(14) is 24.8 <= 30.0 (extreme exhaustion); blocking new short entry.', 'Pullback proximity guard: ARM extended 1.61x ATR beyond EMA20 (RVOL=1.04x, ADX=34.9); wait for pullback <= 1.00x ATR.', 'Intraday extension guard: ARM already down -3.01% today (<= -2.5% chasing limit, RSI=24.8); blocking extended short entry.']",
       "direction": "sellShort",
       "hardVetoes": [
-        "News-sentiment alignment guard: 24h net sentiment (+0.062 >= +0.020) opposes short entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on ASML.",
+        "Oversold momentum veto: RSI(14) is 24.8 <= 30.0 (extreme exhaustion)",
+        "blocking new short entry.",
+        "Pullback proximity guard: ARM extended 1.61x ATR beyond EMA20 (RVOL=1.04x, ADX=34.9)",
+        "wait for pullback <= 1.00x ATR.",
+        "Intraday extension guard: ARM already down -3.01% today (<= -2.5% chasing limit, RSI=24.8)",
+        "blocking extended short entry."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1365,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_arm_1365_20261229T183102Z",
+      "status": "NO_ACTION",
+      "symbol": "ARM"
+    },
+    "ASML": {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 10.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 35.0
+        },
+        "spreadEfficiency": {
+          "max": 20.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 20.0,
+          "score": 12.0
+        },
+        "windowAndHtf": {
+          "max": 15.0,
+          "score": 5.0
+        }
+      },
+      "confluenceScore": 82.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.9784,
+      "diagnostic": "New ASML entry blocked by hard veto(es): ['Oversold momentum veto: RSI(14) is 30.8 <= 35.0 without directional tier-1 catalyst; blocking new short entry at depressed levels.', 'News-sentiment alignment guard: 24h net sentiment (+0.085 >= +0.020) opposes short entry.', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on ASML.']",
+      "direction": "sellShort",
+      "hardVetoes": [
+        "Oversold momentum veto: RSI(14) is 30.8 <= 35.0 without directional tier-1 catalyst",
+        "blocking new short entry at depressed levels.",
+        "News-sentiment alignment guard: 24h net sentiment (+0.085 >= +0.020) opposes short entry.",
         "Equity 4h HTF alignment veto: 4h trend is bullish",
         "blocking counter-trend short entry on ASML."
       ],
@@ -240,7 +234,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_asml_4244_20261229T182109Z",
+      "snapshotId": "snap_asml_4244_20261229T183102Z",
       "status": "NO_ACTION",
       "symbol": "ASML"
     },
@@ -254,7 +248,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 28.0
+          "score": 27.78
         },
         "spreadEfficiency": {
           "max": 20.0,
@@ -262,24 +256,20 @@
         },
         "volatilityRvol": {
           "max": 20.0,
-          "score": 4.0
+          "score": 12.0
         },
         "windowAndHtf": {
           "max": 15.0,
           "score": 5.0
         }
       },
-      "confluenceScore": 64.0,
+      "confluenceScore": 71.78,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8967,
-      "diagnostic": "New CAT entry blocked by hard veto(es): ['Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on CAT.', 'Short-entry 15m momentum guard: 15m trend is bullish and price (585.65) > EMA20 (585.13); blocking short into intraday bounce.', 'Equity trend-strength veto: ADX(14) 10.0 < 18.0 (choppy/range-bound market).', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on CAT.']",
+      "convictionScore": 0.897,
+      "diagnostic": "New CAT entry blocked by hard veto(es): ['Equity trend-strength veto: ADX(14) 10.3 < 18.0 (choppy/range-bound market).', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on CAT.']",
       "direction": "sellShort",
       "hardVetoes": [
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on CAT.",
-        "Short-entry 15m momentum guard: 15m trend is bullish and price (585.65) > EMA20 (585.13)",
-        "blocking short into intraday bounce.",
-        "Equity trend-strength veto: ADX(14) 10.0 < 18.0 (choppy/range-bound market).",
+        "Equity trend-strength veto: ADX(14) 10.3 < 18.0 (choppy/range-bound market).",
         "Equity 4h HTF alignment veto: 4h trend is bullish",
         "blocking counter-trend short entry on CAT."
       ],
@@ -295,7 +285,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_cat_1012_20261229T182109Z",
+      "snapshotId": "snap_cat_1012_20261229T183102Z",
       "status": "NO_ACTION",
       "symbol": "CAT"
     },
@@ -327,14 +317,14 @@
       "confluenceScore": 71.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 1.0,
-      "diagnostic": "New COP entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 64.3 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on COP.', 'Broad market regime veto: SPY (-0.38%) / QQQ (-0.46%) intraday bearish below 15m EMA20 & VWAP; blocking new equity long on COP.']",
+      "diagnostic": "New COP entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 63.2 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Intraday market-breadth filter: 77% of watchlist is intraday bearish (>= 60%); blocking new equity long.', 'Broad market regime veto: SPY (-0.46%) / QQQ (-0.60%) intraday bearish below 15m EMA20 & VWAP; blocking new equity long on COP.']",
       "direction": "buy",
       "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 64.3 >= 60.0 without directional tier-1 catalyst",
+        "Overbought momentum veto: RSI(14) is 63.2 >= 60.0 without directional tier-1 catalyst",
         "blocking new long entry at extended levels.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on COP.",
-        "Broad market regime veto: SPY (-0.38%) / QQQ (-0.46%) intraday bearish below 15m EMA20 & VWAP",
+        "Intraday market-breadth filter: 77% of watchlist is intraday bearish (>= 60%)",
+        "blocking new equity long.",
+        "Broad market regime veto: SPY (-0.46%) / QQQ (-0.60%) intraday bearish below 15m EMA20 & VWAP",
         "blocking new equity long on COP."
       ],
       "hasHardVetoes": true,
@@ -349,7 +339,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_cop_1510_20261229T182109Z",
+      "snapshotId": "snap_cop_1510_20261229T183102Z",
       "status": "NO_ACTION",
       "symbol": "COP"
     },
@@ -381,12 +371,10 @@
       "confluenceScore": 60.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.12,
-      "diagnostic": "New CRWD entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'Equity low-volume veto: RVOL (0.60x < 0.65x); insufficient intraday participation.']",
+      "diagnostic": "New CRWD entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).']",
       "direction": "neutral",
       "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15).",
-        "Equity low-volume veto: RVOL (0.60x < 0.65x)",
-        "insufficient intraday participation."
+        "Signal direction is neutral (no directional edge > 0.15)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 5506,
@@ -400,7 +388,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_crwd_5506_20261229T182109Z",
+      "snapshotId": "snap_crwd_5506_20261229T183102Z",
       "status": "NO_ACTION",
       "symbol": "CRWD"
     },
@@ -426,18 +414,18 @@
         },
         "windowAndHtf": {
           "max": 15.0,
-          "score": 8.0
+          "score": 10.0
         }
       },
-      "confluenceScore": 85.0,
+      "confluenceScore": 87.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "Open GOOGL position 3661639048 (sellShort, P/L=+0.49%, R=+0.24) is healthy; holding.",
+      "diagnostic": "Open GOOGL position 3661639048 (sellShort, P/L=+0.80%, R=+0.39) is healthy; holding.",
       "direction": "neutral",
       "hardVetoes": [
-        "Oversold momentum veto: RSI(14) is 30.9 <= 35.0 without directional tier-1 catalyst",
-        "blocking new short entry at depressed levels.",
-        "Pullback proximity guard: GOOGL extended 1.18x ATR beyond EMA20 (RVOL=0.94x, ADX=28.9)",
+        "Oversold momentum veto: RSI(14) is 28.3 <= 30.0 (extreme exhaustion)",
+        "blocking new short entry.",
+        "Pullback proximity guard: GOOGL extended 1.41x ATR beyond EMA20 (RVOL=1.06x, ADX=29.7)",
         "wait for pullback <= 1.00x ATR."
       ],
       "hasHardVetoes": true,
@@ -452,7 +440,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_googl_6434_20261229T182109Z",
+      "snapshotId": "snap_googl_6434_20261229T183102Z",
       "status": "NO_ACTION",
       "symbol": "GOOGL"
     },
@@ -474,24 +462,22 @@
         },
         "volatilityRvol": {
           "max": 20.0,
-          "score": 4.0
+          "score": 12.0
         },
         "windowAndHtf": {
           "max": 15.0,
           "score": 5.0
         }
       },
-      "confluenceScore": 59.0,
+      "confluenceScore": 67.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New GS entry blocked by hard veto(es): ['News-sentiment alignment guard: decay-weighted sentiment (+0.265 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: 4h fresh sentiment (+0.436 >= +0.050) opposes short entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on GS.', 'Equity trend-strength veto: ADX(14) 14.3 < 18.0 (choppy/range-bound market).', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on GS.']",
+      "diagnostic": "New GS entry blocked by hard veto(es): ['News-sentiment alignment guard: decay-weighted sentiment (+0.321 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: 4h fresh sentiment (+0.443 >= +0.050) opposes short entry.', 'Equity trend-strength veto: ADX(14) 13.7 < 18.0 (choppy/range-bound market).', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on GS.']",
       "direction": "neutral",
       "hardVetoes": [
-        "News-sentiment alignment guard: decay-weighted sentiment (+0.265 >= +0.020) opposes short entry.",
-        "News-sentiment alignment guard: 4h fresh sentiment (+0.436 >= +0.050) opposes short entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on GS.",
-        "Equity trend-strength veto: ADX(14) 14.3 < 18.0 (choppy/range-bound market).",
+        "News-sentiment alignment guard: decay-weighted sentiment (+0.321 >= +0.020) opposes short entry.",
+        "News-sentiment alignment guard: 4h fresh sentiment (+0.443 >= +0.050) opposes short entry.",
+        "Equity trend-strength veto: ADX(14) 13.7 < 18.0 (choppy/range-bound market).",
         "Equity 4h HTF alignment veto: 4h trend is bullish",
         "blocking counter-trend short entry on GS."
       ],
@@ -507,7 +493,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_gs_1467_20261229T182109Z",
+      "snapshotId": "snap_gs_1467_20261229T183102Z",
       "status": "NO_ACTION",
       "symbol": "GS"
     },
@@ -529,25 +515,23 @@
         },
         "volatilityRvol": {
           "max": 20.0,
-          "score": 20.0
+          "score": 12.0
         },
         "windowAndHtf": {
           "max": 15.0,
           "score": 5.0
         }
       },
-      "confluenceScore": 72.0,
+      "confluenceScore": 64.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New HOOD entry blocked by hard veto(es): ['Oversold momentum veto: RSI(14) is 24.7 <= 30.0 (extreme exhaustion); blocking new short entry.', 'Pullback proximity guard: HOOD extended 2.20x ATR beyond EMA20 (RVOL=2.80x, ADX=23.7); wait for pullback <= 1.25x ATR.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on HOOD.']",
+      "diagnostic": "New HOOD entry blocked by hard veto(es): ['Oversold momentum veto: RSI(14) is 24.4 <= 30.0 (extreme exhaustion); blocking new short entry.', 'Pullback proximity guard: HOOD extended 2.01x ATR beyond EMA20 (RVOL=1.03x, ADX=25.1); wait for pullback <= 1.00x ATR.']",
       "direction": "neutral",
       "hardVetoes": [
-        "Oversold momentum veto: RSI(14) is 24.7 <= 30.0 (extreme exhaustion)",
+        "Oversold momentum veto: RSI(14) is 24.4 <= 30.0 (extreme exhaustion)",
         "blocking new short entry.",
-        "Pullback proximity guard: HOOD extended 2.20x ATR beyond EMA20 (RVOL=2.80x, ADX=23.7)",
-        "wait for pullback <= 1.25x ATR.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on HOOD."
+        "Pullback proximity guard: HOOD extended 2.01x ATR beyond EMA20 (RVOL=1.03x, ADX=25.1)",
+        "wait for pullback <= 1.00x ATR."
       ],
       "hasHardVetoes": true,
       "instrumentId": 9272,
@@ -561,7 +545,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_hood_9272_20261229T182109Z",
+      "snapshotId": "snap_hood_9272_20261229T183102Z",
       "status": "NO_ACTION",
       "symbol": "HOOD"
     },
@@ -583,22 +567,20 @@
         },
         "volatilityRvol": {
           "max": 20.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 15.0,
           "score": 3.0
         }
       },
-      "confluenceScore": 65.0,
+      "confluenceScore": 57.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New INTC entry blocked by hard veto(es): ['1h sentiment velocity guard: velocity_1h (+0.397 >= +0.250) opposes short entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on INTC.', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on INTC.']",
+      "diagnostic": "New INTC entry blocked by hard veto(es): ['1h sentiment velocity guard: velocity_1h (+0.398 >= +0.250) opposes short entry.', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on INTC.']",
       "direction": "neutral",
       "hardVetoes": [
-        "1h sentiment velocity guard: velocity_1h (+0.397 >= +0.250) opposes short entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on INTC.",
+        "1h sentiment velocity guard: velocity_1h (+0.398 >= +0.250) opposes short entry.",
         "Equity 4h HTF alignment veto: 4h trend is bullish",
         "blocking counter-trend short entry on INTC."
       ],
@@ -614,7 +596,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_intc_1021_20261229T182109Z",
+      "snapshotId": "snap_intc_1021_20261229T183102Z",
       "status": "NO_ACTION",
       "symbol": "INTC"
     },
@@ -646,11 +628,11 @@
       "confluenceScore": 82.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New META entry blocked by hard veto(es): ['Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on META.']",
+      "diagnostic": "New META entry blocked by hard veto(es): ['Oversold momentum veto: RSI(14) is 34.4 <= 35.0 without directional tier-1 catalyst; blocking new short entry at depressed levels.']",
       "direction": "neutral",
       "hardVetoes": [
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on META."
+        "Oversold momentum veto: RSI(14) is 34.4 <= 35.0 without directional tier-1 catalyst",
+        "blocking new short entry at depressed levels."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1003,
@@ -664,7 +646,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_meta_1003_20261229T182109Z",
+      "snapshotId": "snap_meta_1003_20261229T183102Z",
       "status": "NO_ACTION",
       "symbol": "META"
     },
@@ -678,7 +660,62 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 35.0
+          "score": 24.0
+        },
+        "spreadEfficiency": {
+          "max": 20.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 20.0,
+          "score": 12.0
+        },
+        "windowAndHtf": {
+          "max": 15.0,
+          "score": 5.0
+        }
+      },
+      "confluenceScore": 68.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.4944,
+      "diagnostic": "New MRK entry blocked by hard veto(es): ['News-sentiment alignment guard: 24h net sentiment (-0.158 <= -0.020) opposes long entry.', 'News-sentiment alignment guard: decay-weighted sentiment (-0.310 <= -0.020) opposes long entry.', 'News-sentiment alignment guard: 4h fresh sentiment (-0.357 <= -0.050) opposes long entry.', 'Intraday market-breadth filter: 77% of watchlist is intraday bearish (>= 60%); blocking new equity long.', 'Broad market regime veto: SPY (-0.46%) / QQQ (-0.60%) intraday bearish below 15m EMA20 & VWAP; blocking new equity long on MRK.']",
+      "direction": "buy",
+      "hardVetoes": [
+        "News-sentiment alignment guard: 24h net sentiment (-0.158 <= -0.020) opposes long entry.",
+        "News-sentiment alignment guard: decay-weighted sentiment (-0.310 <= -0.020) opposes long entry.",
+        "News-sentiment alignment guard: 4h fresh sentiment (-0.357 <= -0.050) opposes long entry.",
+        "Intraday market-breadth filter: 77% of watchlist is intraday bearish (>= 60%)",
+        "blocking new equity long.",
+        "Broad market regime veto: SPY (-0.46%) / QQQ (-0.60%) intraday bearish below 15m EMA20 & VWAP",
+        "blocking new equity long on MRK."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1027,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_mrk_1027_20261229T183102Z",
+      "status": "NO_ACTION",
+      "symbol": "MRK"
+    },
+    "MS": {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 10.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 12.17
         },
         "spreadEfficiency": {
           "max": 20.0,
@@ -693,71 +730,15 @@
           "score": 5.0
         }
       },
-      "confluenceScore": 71.0,
+      "confluenceScore": 48.17,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8794,
-      "diagnostic": "New MRK entry blocked by hard veto(es): ['Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on MRK.', 'Short-entry 15m momentum guard: 15m trend is bullish and price (138.16) > EMA20 (137.88); blocking short into intraday bounce.', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on MRK.']",
+      "convictionScore": 0.5722,
+      "diagnostic": "New MS entry blocked by hard veto(es): ['News-sentiment alignment guard: 24h net sentiment (+0.065 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: decay-weighted sentiment (+0.422 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: 4h fresh sentiment (+0.260 >= +0.050) opposes short entry.', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on MS.']",
       "direction": "sellShort",
       "hardVetoes": [
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on MRK.",
-        "Short-entry 15m momentum guard: 15m trend is bullish and price (138.16) > EMA20 (137.88)",
-        "blocking short into intraday bounce.",
-        "Equity 4h HTF alignment veto: 4h trend is bullish",
-        "blocking counter-trend short entry on MRK."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1027,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_mrk_1027_20261229T182109Z",
-      "status": "NO_ACTION",
-      "symbol": "MRK"
-    },
-    "MS": {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 10.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 12.44
-        },
-        "spreadEfficiency": {
-          "max": 20.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 20.0,
-          "score": 12.0
-        },
-        "windowAndHtf": {
-          "max": 15.0,
-          "score": 8.0
-        }
-      },
-      "confluenceScore": 59.44,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.5793,
-      "diagnostic": "New MS entry blocked by hard veto(es): ['News-sentiment alignment guard: 24h net sentiment (+0.067 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: decay-weighted sentiment (+0.421 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: 4h fresh sentiment (+0.261 >= +0.050) opposes short entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on MS.', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on MS.']",
-      "direction": "sellShort",
-      "hardVetoes": [
-        "News-sentiment alignment guard: 24h net sentiment (+0.067 >= +0.020) opposes short entry.",
-        "News-sentiment alignment guard: decay-weighted sentiment (+0.421 >= +0.020) opposes short entry.",
-        "News-sentiment alignment guard: 4h fresh sentiment (+0.261 >= +0.050) opposes short entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on MS.",
+        "News-sentiment alignment guard: 24h net sentiment (+0.065 >= +0.020) opposes short entry.",
+        "News-sentiment alignment guard: decay-weighted sentiment (+0.422 >= +0.020) opposes short entry.",
+        "News-sentiment alignment guard: 4h fresh sentiment (+0.260 >= +0.050) opposes short entry.",
         "Equity 4h HTF alignment veto: 4h trend is bullish",
         "blocking counter-trend short entry on MS."
       ],
@@ -773,7 +754,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_ms_1976_20261229T182109Z",
+      "snapshotId": "snap_ms_1976_20261229T183102Z",
       "status": "NO_ACTION",
       "symbol": "MS"
     },
@@ -787,64 +768,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 20.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 20.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 15.0,
-          "score": 3.0
-        }
-      },
-      "confluenceScore": 72.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.9483,
-      "diagnostic": "New MU entry blocked by hard veto(es): ['Oversold momentum veto: RSI(14) is 24.3 <= 30.0 (extreme exhaustion); blocking new short entry.', '1h sentiment velocity guard: velocity_1h (+0.253 >= +0.250) opposes short entry.', 'Pullback proximity guard: MU extended 2.28x ATR beyond EMA20 (RVOL=0.87x, ADX=34.9); wait for pullback <= 1.00x ATR.', 'Intraday extension guard: MU already down -3.83% today (<= -2.5% chasing limit, RSI=24.3); blocking extended short entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on MU.']",
-      "direction": "sellShort",
-      "hardVetoes": [
-        "Oversold momentum veto: RSI(14) is 24.3 <= 30.0 (extreme exhaustion)",
-        "blocking new short entry.",
-        "1h sentiment velocity guard: velocity_1h (+0.253 >= +0.250) opposes short entry.",
-        "Pullback proximity guard: MU extended 2.28x ATR beyond EMA20 (RVOL=0.87x, ADX=34.9)",
-        "wait for pullback <= 1.00x ATR.",
-        "Intraday extension guard: MU already down -3.83% today (<= -2.5% chasing limit, RSI=24.3)",
-        "blocking extended short entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on MU."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1130,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_mu_1130_20261229T182109Z",
-      "status": "NO_ACTION",
-      "symbol": "MU"
-    },
-    "NVDA": {
-      "action": "hold",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 10.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 23.83
+          "score": 24.0
         },
         "spreadEfficiency": {
           "max": 20.0,
@@ -859,18 +783,72 @@
           "score": 3.0
         }
       },
-      "confluenceScore": 68.83,
+      "confluenceScore": 69.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.4,
+      "diagnostic": "New MU entry blocked by hard veto(es): ['Oversold momentum veto: RSI(14) is 22.3 <= 30.0 (extreme exhaustion); blocking new short entry.', '1h sentiment velocity guard: velocity_1h (+0.380 >= +0.250) opposes short entry.', 'Pullback proximity guard: MU extended 2.46x ATR beyond EMA20 (RVOL=1.12x, ADX=35.8); wait for pullback <= 1.00x ATR.', 'Intraday extension guard: MU already down -3.95% today (<= -2.5% chasing limit, RSI=22.3); blocking extended short entry.']",
+      "direction": "sellShort",
+      "hardVetoes": [
+        "Oversold momentum veto: RSI(14) is 22.3 <= 30.0 (extreme exhaustion)",
+        "blocking new short entry.",
+        "1h sentiment velocity guard: velocity_1h (+0.380 >= +0.250) opposes short entry.",
+        "Pullback proximity guard: MU extended 2.46x ATR beyond EMA20 (RVOL=1.12x, ADX=35.8)",
+        "wait for pullback <= 1.00x ATR.",
+        "Intraday extension guard: MU already down -3.95% today (<= -2.5% chasing limit, RSI=22.3)",
+        "blocking extended short entry."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1130,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_mu_1130_20261229T183102Z",
+      "status": "NO_ACTION",
+      "symbol": "MU"
+    },
+    "NVDA": {
+      "action": "hold",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 10.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 23.63
+        },
+        "spreadEfficiency": {
+          "max": 20.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 20.0,
+          "score": 12.0
+        },
+        "windowAndHtf": {
+          "max": 15.0,
+          "score": 3.0
+        }
+      },
+      "confluenceScore": 68.63,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New NVDA entry blocked by hard veto(es): ['Oversold momentum veto: RSI(14) is 28.4 <= 30.0 (extreme exhaustion); blocking new short entry.', 'Pullback proximity guard: NVDA extended 1.59x ATR beyond EMA20 (RVOL=1.05x, ADX=18.7); wait for pullback <= 1.25x ATR.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on NVDA.']",
+      "diagnostic": "New NVDA entry blocked by hard veto(es): ['Oversold momentum veto: RSI(14) is 26.0 <= 30.0 (extreme exhaustion); blocking new short entry.', '1h sentiment velocity guard: velocity_1h (+0.261 >= +0.250) opposes short entry.', 'Pullback proximity guard: NVDA extended 1.77x ATR beyond EMA20 (RVOL=1.11x, ADX=20.0); wait for pullback <= 1.25x ATR.']",
       "direction": "neutral",
       "hardVetoes": [
-        "Oversold momentum veto: RSI(14) is 28.4 <= 30.0 (extreme exhaustion)",
+        "Oversold momentum veto: RSI(14) is 26.0 <= 30.0 (extreme exhaustion)",
         "blocking new short entry.",
-        "Pullback proximity guard: NVDA extended 1.59x ATR beyond EMA20 (RVOL=1.05x, ADX=18.7)",
-        "wait for pullback <= 1.25x ATR.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on NVDA."
+        "1h sentiment velocity guard: velocity_1h (+0.261 >= +0.250) opposes short entry.",
+        "Pullback proximity guard: NVDA extended 1.77x ATR beyond EMA20 (RVOL=1.11x, ADX=20.0)",
+        "wait for pullback <= 1.25x ATR."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1137,
@@ -884,7 +862,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_nvda_1137_20261229T182109Z",
+      "snapshotId": "snap_nvda_1137_20261229T183102Z",
       "status": "NO_ACTION",
       "symbol": "NVDA"
     },
@@ -916,12 +894,12 @@
       "confluenceScore": 54.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.4,
-      "diagnostic": "New OIL entry blocked by hard veto(es): ['Oversold momentum veto: RSI(14) is 32.1 <= 35.0 without directional tier-1 catalyst; blocking new short entry at depressed levels.', 'Pullback proximity guard: OIL extended 1.05x ATR beyond EMA20 (RVOL=0.53x, ADX=27.1); wait for pullback <= 1.00x ATR.']",
+      "diagnostic": "New OIL entry blocked by hard veto(es): ['Oversold momentum veto: RSI(14) is 31.8 <= 35.0 without directional tier-1 catalyst; blocking new short entry at depressed levels.', 'Pullback proximity guard: OIL extended 1.11x ATR beyond EMA20 (RVOL=0.68x, ADX=29.0); wait for pullback <= 1.00x ATR.']",
       "direction": "sellShort",
       "hardVetoes": [
-        "Oversold momentum veto: RSI(14) is 32.1 <= 35.0 without directional tier-1 catalyst",
+        "Oversold momentum veto: RSI(14) is 31.8 <= 35.0 without directional tier-1 catalyst",
         "blocking new short entry at depressed levels.",
-        "Pullback proximity guard: OIL extended 1.05x ATR beyond EMA20 (RVOL=0.53x, ADX=27.1)",
+        "Pullback proximity guard: OIL extended 1.11x ATR beyond EMA20 (RVOL=0.68x, ADX=29.0)",
         "wait for pullback <= 1.00x ATR."
       ],
       "hasHardVetoes": true,
@@ -936,7 +914,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_oil_17_20261229T182109Z",
+      "snapshotId": "snap_oil_17_20261229T183102Z",
       "status": "NO_ACTION",
       "symbol": "OIL"
     },
@@ -958,25 +936,23 @@
         },
         "volatilityRvol": {
           "max": 20.0,
-          "score": 12.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 15.0,
           "score": 10.0
         }
       },
-      "confluenceScore": 84.0,
+      "confluenceScore": 76.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 1.0,
-      "diagnostic": "New ORCL entry blocked by hard veto(es): ['Oversold momentum veto: RSI(14) is 30.4 <= 35.0 without directional tier-1 catalyst; blocking new short entry at depressed levels.', 'Pullback proximity guard: ORCL extended 1.15x ATR beyond EMA20 (RVOL=1.00x, ADX=27.3); wait for pullback <= 1.00x ATR.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on ORCL.']",
+      "diagnostic": "New ORCL entry blocked by hard veto(es): ['Oversold momentum veto: RSI(14) is 29.0 <= 30.0 (extreme exhaustion); blocking new short entry.', 'Pullback proximity guard: ORCL extended 1.21x ATR beyond EMA20 (RVOL=0.82x, ADX=27.1); wait for pullback <= 1.00x ATR.']",
       "direction": "sellShort",
       "hardVetoes": [
-        "Oversold momentum veto: RSI(14) is 30.4 <= 35.0 without directional tier-1 catalyst",
-        "blocking new short entry at depressed levels.",
-        "Pullback proximity guard: ORCL extended 1.15x ATR beyond EMA20 (RVOL=1.00x, ADX=27.3)",
-        "wait for pullback <= 1.00x ATR.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on ORCL."
+        "Oversold momentum veto: RSI(14) is 29.0 <= 30.0 (extreme exhaustion)",
+        "blocking new short entry.",
+        "Pullback proximity guard: ORCL extended 1.21x ATR beyond EMA20 (RVOL=0.82x, ADX=27.1)",
+        "wait for pullback <= 1.00x ATR."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1135,
@@ -990,7 +966,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_orcl_1135_20261229T182109Z",
+      "snapshotId": "snap_orcl_1135_20261229T183102Z",
       "status": "NO_ACTION",
       "symbol": "ORCL"
     },
@@ -1022,12 +998,12 @@
       "confluenceScore": 87.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New PLTR entry blocked by hard veto(es): ['Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on PLTR.', 'Broad market regime veto: SPY (-0.38%) / QQQ (-0.46%) intraday bearish below 15m EMA20 & VWAP; blocking new equity long on PLTR.']",
+      "diagnostic": "New PLTR entry blocked by hard veto(es): ['Intraday market-breadth filter: 77% of watchlist is intraday bearish (>= 60%); blocking new equity long.', 'Broad market regime veto: SPY (-0.46%) / QQQ (-0.60%) intraday bearish below 15m EMA20 & VWAP; blocking new equity long on PLTR.']",
       "direction": "neutral",
       "hardVetoes": [
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on PLTR.",
-        "Broad market regime veto: SPY (-0.38%) / QQQ (-0.46%) intraday bearish below 15m EMA20 & VWAP",
+        "Intraday market-breadth filter: 77% of watchlist is intraday bearish (>= 60%)",
+        "blocking new equity long.",
+        "Broad market regime veto: SPY (-0.46%) / QQQ (-0.60%) intraday bearish below 15m EMA20 & VWAP",
         "blocking new equity long on PLTR."
       ],
       "hasHardVetoes": true,
@@ -1042,7 +1018,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_pltr_7991_20261229T182109Z",
+      "snapshotId": "snap_pltr_7991_20261229T183102Z",
       "status": "NO_ACTION",
       "symbol": "PLTR"
     },
@@ -1074,13 +1050,10 @@
       "confluenceScore": 57.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.4,
-      "diagnostic": "New QCOM entry blocked by hard veto(es): ['Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on QCOM.']",
+      "diagnostic": "Confluence score 57.00 < threshold 75.00; no new trade.",
       "direction": "sellShort",
-      "hardVetoes": [
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on QCOM."
-      ],
-      "hasHardVetoes": true,
+      "hardVetoes": [],
+      "hasHardVetoes": false,
       "instrumentId": 1485,
       "isFallbackSentiment": false,
       "parityChecks": {
@@ -1092,7 +1065,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_qcom_1485_20261229T182109Z",
+      "snapshotId": "snap_qcom_1485_20261229T183102Z",
       "status": "NO_ACTION",
       "symbol": "QCOM"
     },
@@ -1124,14 +1097,12 @@
       "confluenceScore": 74.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New SHOP entry blocked by hard veto(es): ['Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on SHOP.', 'Equity low-volume veto: RVOL (0.63x < 0.65x); insufficient intraday participation.', 'Broad market regime veto: SPY (-0.38%) / QQQ (-0.46%) intraday bearish below 15m EMA20 & VWAP; blocking new equity long on SHOP.']",
+      "diagnostic": "New SHOP entry blocked by hard veto(es): ['Intraday market-breadth filter: 77% of watchlist is intraday bearish (>= 60%); blocking new equity long.', 'Broad market regime veto: SPY (-0.46%) / QQQ (-0.60%) intraday bearish below 15m EMA20 & VWAP; blocking new equity long on SHOP.']",
       "direction": "neutral",
       "hardVetoes": [
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on SHOP.",
-        "Equity low-volume veto: RVOL (0.63x < 0.65x)",
-        "insufficient intraday participation.",
-        "Broad market regime veto: SPY (-0.38%) / QQQ (-0.46%) intraday bearish below 15m EMA20 & VWAP",
+        "Intraday market-breadth filter: 77% of watchlist is intraday bearish (>= 60%)",
+        "blocking new equity long.",
+        "Broad market regime veto: SPY (-0.46%) / QQQ (-0.60%) intraday bearish below 15m EMA20 & VWAP",
         "blocking new equity long on SHOP."
       ],
       "hasHardVetoes": true,
@@ -1146,7 +1117,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_shop_4148_20261229T182109Z",
+      "snapshotId": "snap_shop_4148_20261229T183102Z",
       "status": "NO_ACTION",
       "symbol": "SHOP"
     },
@@ -1168,25 +1139,21 @@
         },
         "volatilityRvol": {
           "max": 20.0,
-          "score": 12.0
+          "score": 20.0
         },
         "windowAndHtf": {
           "max": 15.0,
           "score": 5.0
         }
       },
-      "confluenceScore": 40.0,
+      "confluenceScore": 48.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.4,
-      "diagnostic": "New TXN entry blocked by hard veto(es): ['Cross-source corroboration guard: Speculative/Tier-3 catalyst requires at least 2 distinct source feeds confirming direction.', 'News-sentiment alignment guard: 24h net sentiment (+0.067 >= +0.020) opposes short entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on TXN.', 'Short-entry 15m momentum guard: 15m trend is bullish and price (293.25) > EMA20 (293.07); blocking short into intraday bounce.', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on TXN.']",
+      "diagnostic": "New TXN entry blocked by hard veto(es): ['Cross-source corroboration guard: Speculative/Tier-3 catalyst requires at least 2 distinct source feeds confirming direction.', 'News-sentiment alignment guard: 24h net sentiment (+0.067 >= +0.020) opposes short entry.', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on TXN.']",
       "direction": "sellShort",
       "hardVetoes": [
         "Cross-source corroboration guard: Speculative/Tier-3 catalyst requires at least 2 distinct source feeds confirming direction.",
         "News-sentiment alignment guard: 24h net sentiment (+0.067 >= +0.020) opposes short entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on TXN.",
-        "Short-entry 15m momentum guard: 15m trend is bullish and price (293.25) > EMA20 (293.07)",
-        "blocking short into intraday bounce.",
         "Equity 4h HTF alignment veto: 4h trend is bullish",
         "blocking counter-trend short entry on TXN."
       ],
@@ -1202,14 +1169,14 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_txn_1634_20261229T182109Z",
+      "snapshotId": "snap_txn_1634_20261229T183102Z",
       "status": "NO_ACTION",
       "symbol": "TXN"
     }
   },
   "executionMode": "auto_execute_all",
   "funnelMetrics": {
-    "actionableEntries": 0,
+    "actionableEntries": 1,
     "activeProtectiveActions": 0,
     "confluenceEligible": 5,
     "parityPassed": 22,
@@ -1256,12 +1223,12 @@
       "confluenceScore": 87.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New PLTR entry blocked by hard veto(es): ['Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on PLTR.', 'Broad market regime veto: SPY (-0.38%) / QQQ (-0.46%) intraday bearish below 15m EMA20 & VWAP; blocking new equity long on PLTR.']",
+      "diagnostic": "New PLTR entry blocked by hard veto(es): ['Intraday market-breadth filter: 77% of watchlist is intraday bearish (>= 60%); blocking new equity long.', 'Broad market regime veto: SPY (-0.46%) / QQQ (-0.60%) intraday bearish below 15m EMA20 & VWAP; blocking new equity long on PLTR.']",
       "direction": "neutral",
       "hardVetoes": [
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on PLTR.",
-        "Broad market regime veto: SPY (-0.38%) / QQQ (-0.46%) intraday bearish below 15m EMA20 & VWAP",
+        "Intraday market-breadth filter: 77% of watchlist is intraday bearish (>= 60%)",
+        "blocking new equity long.",
+        "Broad market regime veto: SPY (-0.46%) / QQQ (-0.60%) intraday bearish below 15m EMA20 & VWAP",
         "blocking new equity long on PLTR."
       ],
       "hasHardVetoes": true,
@@ -1276,7 +1243,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_pltr_7991_20261229T182109Z",
+      "snapshotId": "snap_pltr_7991_20261229T183102Z",
       "status": "NO_ACTION",
       "symbol": "PLTR"
     },
@@ -1302,18 +1269,18 @@
         },
         "windowAndHtf": {
           "max": 15.0,
-          "score": 8.0
+          "score": 10.0
         }
       },
-      "confluenceScore": 85.0,
+      "confluenceScore": 87.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "Open GOOGL position 3661639048 (sellShort, P/L=+0.49%, R=+0.24) is healthy; holding.",
+      "diagnostic": "Open GOOGL position 3661639048 (sellShort, P/L=+0.80%, R=+0.39) is healthy; holding.",
       "direction": "neutral",
       "hardVetoes": [
-        "Oversold momentum veto: RSI(14) is 30.9 <= 35.0 without directional tier-1 catalyst",
-        "blocking new short entry at depressed levels.",
-        "Pullback proximity guard: GOOGL extended 1.18x ATR beyond EMA20 (RVOL=0.94x, ADX=28.9)",
+        "Oversold momentum veto: RSI(14) is 28.3 <= 30.0 (extreme exhaustion)",
+        "blocking new short entry.",
+        "Pullback proximity guard: GOOGL extended 1.41x ATR beyond EMA20 (RVOL=1.06x, ADX=29.7)",
         "wait for pullback <= 1.00x ATR."
       ],
       "hasHardVetoes": true,
@@ -1328,7 +1295,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_googl_6434_20261229T182109Z",
+      "snapshotId": "snap_googl_6434_20261229T183102Z",
       "status": "NO_ACTION",
       "symbol": "GOOGL"
     },
@@ -1338,7 +1305,7 @@
       "confluenceBreakdown": {
         "momentum": {
           "max": 10.0,
-          "score": 7.0
+          "score": 10.0
         },
         "regimeAndNews": {
           "max": 35.0,
@@ -1354,24 +1321,23 @@
         },
         "windowAndHtf": {
           "max": 15.0,
-          "score": 10.0
+          "score": 5.0
         }
       },
-      "confluenceScore": 84.0,
+      "confluenceScore": 82.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 1.0,
-      "diagnostic": "New ORCL entry blocked by hard veto(es): ['Oversold momentum veto: RSI(14) is 30.4 <= 35.0 without directional tier-1 catalyst; blocking new short entry at depressed levels.', 'Pullback proximity guard: ORCL extended 1.15x ATR beyond EMA20 (RVOL=1.00x, ADX=27.3); wait for pullback <= 1.00x ATR.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on ORCL.']",
+      "convictionScore": 0.9784,
+      "diagnostic": "New ASML entry blocked by hard veto(es): ['Oversold momentum veto: RSI(14) is 30.8 <= 35.0 without directional tier-1 catalyst; blocking new short entry at depressed levels.', 'News-sentiment alignment guard: 24h net sentiment (+0.085 >= +0.020) opposes short entry.', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on ASML.']",
       "direction": "sellShort",
       "hardVetoes": [
-        "Oversold momentum veto: RSI(14) is 30.4 <= 35.0 without directional tier-1 catalyst",
+        "Oversold momentum veto: RSI(14) is 30.8 <= 35.0 without directional tier-1 catalyst",
         "blocking new short entry at depressed levels.",
-        "Pullback proximity guard: ORCL extended 1.15x ATR beyond EMA20 (RVOL=1.00x, ADX=27.3)",
-        "wait for pullback <= 1.00x ATR.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on ORCL."
+        "News-sentiment alignment guard: 24h net sentiment (+0.085 >= +0.020) opposes short entry.",
+        "Equity 4h HTF alignment veto: 4h trend is bullish",
+        "blocking counter-trend short entry on ASML."
       ],
       "hasHardVetoes": true,
-      "instrumentId": 1135,
+      "instrumentId": 4244,
       "isFallbackSentiment": false,
       "parityChecks": {
         "allPassed": true,
@@ -1382,9 +1348,9 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_orcl_1135_20261229T182109Z",
+      "snapshotId": "snap_asml_4244_20261229T183102Z",
       "status": "NO_ACTION",
-      "symbol": "ORCL"
+      "symbol": "ASML"
     },
     {
       "action": "hold",
@@ -1414,11 +1380,11 @@
       "confluenceScore": 82.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New META entry blocked by hard veto(es): ['Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on META.']",
+      "diagnostic": "New META entry blocked by hard veto(es): ['Oversold momentum veto: RSI(14) is 34.4 <= 35.0 without directional tier-1 catalyst; blocking new short entry at depressed levels.']",
       "direction": "neutral",
       "hardVetoes": [
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on META."
+        "Oversold momentum veto: RSI(14) is 34.4 <= 35.0 without directional tier-1 catalyst",
+        "blocking new short entry at depressed levels."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1003,
@@ -1432,21 +1398,21 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_meta_1003_20261229T182109Z",
+      "snapshotId": "snap_meta_1003_20261229T183102Z",
       "status": "NO_ACTION",
       "symbol": "META"
     },
     {
-      "action": "hold",
+      "action": "open",
       "assessmentProvider": "llm",
       "confluenceBreakdown": {
         "momentum": {
           "max": 10.0,
-          "score": 10.0
+          "score": 7.0
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 20.0
+          "score": 35.0
         },
         "spreadEfficiency": {
           "max": 20.0,
@@ -1454,29 +1420,26 @@
         },
         "volatilityRvol": {
           "max": 20.0,
-          "score": 20.0
+          "score": 4.0
         },
         "windowAndHtf": {
           "max": 15.0,
-          "score": 5.0
+          "score": 10.0
         }
       },
-      "confluenceScore": 75.0,
+      "confluenceScore": 76.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.0,
-      "diagnostic": "New AMZN entry blocked by hard veto(es): ['News-sentiment alignment guard: 24h net sentiment (+0.075 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: decay-weighted sentiment (+0.060 >= +0.020) opposes short entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on AMZN.', 'Equity trend-strength veto: ADX(14) 9.0 < 18.0 (choppy/range-bound market).', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on AMZN.']",
-      "direction": "neutral",
+      "convictionScore": 1.0,
+      "diagnostic": "New ORCL entry blocked by hard veto(es): ['Oversold momentum veto: RSI(14) is 29.0 <= 30.0 (extreme exhaustion); blocking new short entry.', 'Pullback proximity guard: ORCL extended 1.21x ATR beyond EMA20 (RVOL=0.82x, ADX=27.1); wait for pullback <= 1.00x ATR.']",
+      "direction": "sellShort",
       "hardVetoes": [
-        "News-sentiment alignment guard: 24h net sentiment (+0.075 >= +0.020) opposes short entry.",
-        "News-sentiment alignment guard: decay-weighted sentiment (+0.060 >= +0.020) opposes short entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on AMZN.",
-        "Equity trend-strength veto: ADX(14) 9.0 < 18.0 (choppy/range-bound market).",
-        "Equity 4h HTF alignment veto: 4h trend is bullish",
-        "blocking counter-trend short entry on AMZN."
+        "Oversold momentum veto: RSI(14) is 29.0 <= 30.0 (extreme exhaustion)",
+        "blocking new short entry.",
+        "Pullback proximity guard: ORCL extended 1.21x ATR beyond EMA20 (RVOL=0.82x, ADX=27.1)",
+        "wait for pullback <= 1.00x ATR."
       ],
       "hasHardVetoes": true,
-      "instrumentId": 1005,
+      "instrumentId": 1135,
       "isFallbackSentiment": false,
       "parityChecks": {
         "allPassed": true,
@@ -1487,9 +1450,9 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_amzn_1005_20261229T182109Z",
+      "snapshotId": "snap_orcl_1135_20261229T183102Z",
       "status": "NO_ACTION",
-      "symbol": "AMZN"
+      "symbol": "ORCL"
     },
     {
       "action": "hold",
@@ -1519,14 +1482,12 @@
       "confluenceScore": 74.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New SHOP entry blocked by hard veto(es): ['Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on SHOP.', 'Equity low-volume veto: RVOL (0.63x < 0.65x); insufficient intraday participation.', 'Broad market regime veto: SPY (-0.38%) / QQQ (-0.46%) intraday bearish below 15m EMA20 & VWAP; blocking new equity long on SHOP.']",
+      "diagnostic": "New SHOP entry blocked by hard veto(es): ['Intraday market-breadth filter: 77% of watchlist is intraday bearish (>= 60%); blocking new equity long.', 'Broad market regime veto: SPY (-0.46%) / QQQ (-0.60%) intraday bearish below 15m EMA20 & VWAP; blocking new equity long on SHOP.']",
       "direction": "neutral",
       "hardVetoes": [
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on SHOP.",
-        "Equity low-volume veto: RVOL (0.63x < 0.65x)",
-        "insufficient intraday participation.",
-        "Broad market regime veto: SPY (-0.38%) / QQQ (-0.46%) intraday bearish below 15m EMA20 & VWAP",
+        "Intraday market-breadth filter: 77% of watchlist is intraday bearish (>= 60%)",
+        "blocking new equity long.",
+        "Broad market regime veto: SPY (-0.46%) / QQQ (-0.60%) intraday bearish below 15m EMA20 & VWAP",
         "blocking new equity long on SHOP."
       ],
       "hasHardVetoes": true,
@@ -1541,7 +1502,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_shop_4148_20261229T182109Z",
+      "snapshotId": "snap_shop_4148_20261229T183102Z",
       "status": "NO_ACTION",
       "symbol": "SHOP"
     },
@@ -1551,68 +1512,11 @@
       "confluenceBreakdown": {
         "momentum": {
           "max": 10.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 20.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 20.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 15.0,
-          "score": 3.0
-        }
-      },
-      "confluenceScore": 72.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.9483,
-      "diagnostic": "New MU entry blocked by hard veto(es): ['Oversold momentum veto: RSI(14) is 24.3 <= 30.0 (extreme exhaustion); blocking new short entry.', '1h sentiment velocity guard: velocity_1h (+0.253 >= +0.250) opposes short entry.', 'Pullback proximity guard: MU extended 2.28x ATR beyond EMA20 (RVOL=0.87x, ADX=34.9); wait for pullback <= 1.00x ATR.', 'Intraday extension guard: MU already down -3.83% today (<= -2.5% chasing limit, RSI=24.3); blocking extended short entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on MU.']",
-      "direction": "sellShort",
-      "hardVetoes": [
-        "Oversold momentum veto: RSI(14) is 24.3 <= 30.0 (extreme exhaustion)",
-        "blocking new short entry.",
-        "1h sentiment velocity guard: velocity_1h (+0.253 >= +0.250) opposes short entry.",
-        "Pullback proximity guard: MU extended 2.28x ATR beyond EMA20 (RVOL=0.87x, ADX=34.9)",
-        "wait for pullback <= 1.00x ATR.",
-        "Intraday extension guard: MU already down -3.83% today (<= -2.5% chasing limit, RSI=24.3)",
-        "blocking extended short entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on MU."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1130,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_mu_1130_20261229T182109Z",
-      "status": "NO_ACTION",
-      "symbol": "MU"
-    },
-    {
-      "action": "hold",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 10.0,
           "score": 7.0
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 20.0
+          "score": 27.78
         },
         "spreadEfficiency": {
           "max": 20.0,
@@ -1620,28 +1524,25 @@
         },
         "volatilityRvol": {
           "max": 20.0,
-          "score": 20.0
+          "score": 12.0
         },
         "windowAndHtf": {
           "max": 15.0,
           "score": 5.0
         }
       },
-      "confluenceScore": 72.0,
+      "confluenceScore": 71.78,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.0,
-      "diagnostic": "New HOOD entry blocked by hard veto(es): ['Oversold momentum veto: RSI(14) is 24.7 <= 30.0 (extreme exhaustion); blocking new short entry.', 'Pullback proximity guard: HOOD extended 2.20x ATR beyond EMA20 (RVOL=2.80x, ADX=23.7); wait for pullback <= 1.25x ATR.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on HOOD.']",
-      "direction": "neutral",
+      "convictionScore": 0.897,
+      "diagnostic": "New CAT entry blocked by hard veto(es): ['Equity trend-strength veto: ADX(14) 10.3 < 18.0 (choppy/range-bound market).', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on CAT.']",
+      "direction": "sellShort",
       "hardVetoes": [
-        "Oversold momentum veto: RSI(14) is 24.7 <= 30.0 (extreme exhaustion)",
-        "blocking new short entry.",
-        "Pullback proximity guard: HOOD extended 2.20x ATR beyond EMA20 (RVOL=2.80x, ADX=23.7)",
-        "wait for pullback <= 1.25x ATR.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on HOOD."
+        "Equity trend-strength veto: ADX(14) 10.3 < 18.0 (choppy/range-bound market).",
+        "Equity 4h HTF alignment veto: 4h trend is bullish",
+        "blocking counter-trend short entry on CAT."
       ],
       "hasHardVetoes": true,
-      "instrumentId": 9272,
+      "instrumentId": 1012,
       "isFallbackSentiment": false,
       "parityChecks": {
         "allPassed": true,
@@ -1652,9 +1553,9 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_hood_9272_20261229T182109Z",
+      "snapshotId": "snap_cat_1012_20261229T183102Z",
       "status": "NO_ACTION",
-      "symbol": "HOOD"
+      "symbol": "CAT"
     },
     {
       "action": "open",
@@ -1684,14 +1585,14 @@
       "confluenceScore": 71.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 1.0,
-      "diagnostic": "New COP entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 64.3 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on COP.', 'Broad market regime veto: SPY (-0.38%) / QQQ (-0.46%) intraday bearish below 15m EMA20 & VWAP; blocking new equity long on COP.']",
+      "diagnostic": "New COP entry blocked by hard veto(es): ['Overbought momentum veto: RSI(14) is 63.2 >= 60.0 without directional tier-1 catalyst; blocking new long entry at extended levels.', 'Intraday market-breadth filter: 77% of watchlist is intraday bearish (>= 60%); blocking new equity long.', 'Broad market regime veto: SPY (-0.46%) / QQQ (-0.60%) intraday bearish below 15m EMA20 & VWAP; blocking new equity long on COP.']",
       "direction": "buy",
       "hardVetoes": [
-        "Overbought momentum veto: RSI(14) is 64.3 >= 60.0 without directional tier-1 catalyst",
+        "Overbought momentum veto: RSI(14) is 63.2 >= 60.0 without directional tier-1 catalyst",
         "blocking new long entry at extended levels.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on COP.",
-        "Broad market regime veto: SPY (-0.38%) / QQQ (-0.46%) intraday bearish below 15m EMA20 & VWAP",
+        "Intraday market-breadth filter: 77% of watchlist is intraday bearish (>= 60%)",
+        "blocking new equity long.",
+        "Broad market regime veto: SPY (-0.46%) / QQQ (-0.60%) intraday bearish below 15m EMA20 & VWAP",
         "blocking new equity long on COP."
       ],
       "hasHardVetoes": true,
@@ -1706,7 +1607,7 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_cop_1510_20261229T182109Z",
+      "snapshotId": "snap_cop_1510_20261229T183102Z",
       "status": "NO_ACTION",
       "symbol": "COP"
     },
@@ -1716,65 +1617,11 @@
       "confluenceBreakdown": {
         "momentum": {
           "max": 10.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 35.0
-        },
-        "spreadEfficiency": {
-          "max": 20.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 20.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 15.0,
-          "score": 5.0
-        }
-      },
-      "confluenceScore": 71.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.8794,
-      "diagnostic": "New MRK entry blocked by hard veto(es): ['Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on MRK.', 'Short-entry 15m momentum guard: 15m trend is bullish and price (138.16) > EMA20 (137.88); blocking short into intraday bounce.', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on MRK.']",
-      "direction": "sellShort",
-      "hardVetoes": [
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on MRK.",
-        "Short-entry 15m momentum guard: 15m trend is bullish and price (138.16) > EMA20 (137.88)",
-        "blocking short into intraday bounce.",
-        "Equity 4h HTF alignment veto: 4h trend is bullish",
-        "blocking counter-trend short entry on MRK."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1027,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_mrk_1027_20261229T182109Z",
-      "status": "NO_ACTION",
-      "symbol": "MRK"
-    },
-    {
-      "action": "hold",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 10.0,
           "score": 10.0
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 23.83
+          "score": 24.0
         },
         "spreadEfficiency": {
           "max": 20.0,
@@ -1789,18 +1636,72 @@
           "score": 3.0
         }
       },
-      "confluenceScore": 68.83,
+      "confluenceScore": 69.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.4,
+      "diagnostic": "New MU entry blocked by hard veto(es): ['Oversold momentum veto: RSI(14) is 22.3 <= 30.0 (extreme exhaustion); blocking new short entry.', '1h sentiment velocity guard: velocity_1h (+0.380 >= +0.250) opposes short entry.', 'Pullback proximity guard: MU extended 2.46x ATR beyond EMA20 (RVOL=1.12x, ADX=35.8); wait for pullback <= 1.00x ATR.', 'Intraday extension guard: MU already down -3.95% today (<= -2.5% chasing limit, RSI=22.3); blocking extended short entry.']",
+      "direction": "sellShort",
+      "hardVetoes": [
+        "Oversold momentum veto: RSI(14) is 22.3 <= 30.0 (extreme exhaustion)",
+        "blocking new short entry.",
+        "1h sentiment velocity guard: velocity_1h (+0.380 >= +0.250) opposes short entry.",
+        "Pullback proximity guard: MU extended 2.46x ATR beyond EMA20 (RVOL=1.12x, ADX=35.8)",
+        "wait for pullback <= 1.00x ATR.",
+        "Intraday extension guard: MU already down -3.95% today (<= -2.5% chasing limit, RSI=22.3)",
+        "blocking extended short entry."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1130,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_mu_1130_20261229T183102Z",
+      "status": "NO_ACTION",
+      "symbol": "MU"
+    },
+    {
+      "action": "hold",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 10.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 23.63
+        },
+        "spreadEfficiency": {
+          "max": 20.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 20.0,
+          "score": 12.0
+        },
+        "windowAndHtf": {
+          "max": 15.0,
+          "score": 3.0
+        }
+      },
+      "confluenceScore": 68.63,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New NVDA entry blocked by hard veto(es): ['Oversold momentum veto: RSI(14) is 28.4 <= 30.0 (extreme exhaustion); blocking new short entry.', 'Pullback proximity guard: NVDA extended 1.59x ATR beyond EMA20 (RVOL=1.05x, ADX=18.7); wait for pullback <= 1.25x ATR.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on NVDA.']",
+      "diagnostic": "New NVDA entry blocked by hard veto(es): ['Oversold momentum veto: RSI(14) is 26.0 <= 30.0 (extreme exhaustion); blocking new short entry.', '1h sentiment velocity guard: velocity_1h (+0.261 >= +0.250) opposes short entry.', 'Pullback proximity guard: NVDA extended 1.77x ATR beyond EMA20 (RVOL=1.11x, ADX=20.0); wait for pullback <= 1.25x ATR.']",
       "direction": "neutral",
       "hardVetoes": [
-        "Oversold momentum veto: RSI(14) is 28.4 <= 30.0 (extreme exhaustion)",
+        "Oversold momentum veto: RSI(14) is 26.0 <= 30.0 (extreme exhaustion)",
         "blocking new short entry.",
-        "Pullback proximity guard: NVDA extended 1.59x ATR beyond EMA20 (RVOL=1.05x, ADX=18.7)",
-        "wait for pullback <= 1.25x ATR.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on NVDA."
+        "1h sentiment velocity guard: velocity_1h (+0.261 >= +0.250) opposes short entry.",
+        "Pullback proximity guard: NVDA extended 1.77x ATR beyond EMA20 (RVOL=1.11x, ADX=20.0)",
+        "wait for pullback <= 1.25x ATR."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1137,
@@ -1814,12 +1715,67 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_nvda_1137_20261229T182109Z",
+      "snapshotId": "snap_nvda_1137_20261229T183102Z",
       "status": "NO_ACTION",
       "symbol": "NVDA"
     },
     {
       "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 10.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 24.0
+        },
+        "spreadEfficiency": {
+          "max": 20.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 20.0,
+          "score": 12.0
+        },
+        "windowAndHtf": {
+          "max": 15.0,
+          "score": 5.0
+        }
+      },
+      "confluenceScore": 68.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.4944,
+      "diagnostic": "New MRK entry blocked by hard veto(es): ['News-sentiment alignment guard: 24h net sentiment (-0.158 <= -0.020) opposes long entry.', 'News-sentiment alignment guard: decay-weighted sentiment (-0.310 <= -0.020) opposes long entry.', 'News-sentiment alignment guard: 4h fresh sentiment (-0.357 <= -0.050) opposes long entry.', 'Intraday market-breadth filter: 77% of watchlist is intraday bearish (>= 60%); blocking new equity long.', 'Broad market regime veto: SPY (-0.46%) / QQQ (-0.60%) intraday bearish below 15m EMA20 & VWAP; blocking new equity long on MRK.']",
+      "direction": "buy",
+      "hardVetoes": [
+        "News-sentiment alignment guard: 24h net sentiment (-0.158 <= -0.020) opposes long entry.",
+        "News-sentiment alignment guard: decay-weighted sentiment (-0.310 <= -0.020) opposes long entry.",
+        "News-sentiment alignment guard: 4h fresh sentiment (-0.357 <= -0.050) opposes long entry.",
+        "Intraday market-breadth filter: 77% of watchlist is intraday bearish (>= 60%)",
+        "blocking new equity long.",
+        "Broad market regime veto: SPY (-0.46%) / QQQ (-0.60%) intraday bearish below 15m EMA20 & VWAP",
+        "blocking new equity long on MRK."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1027,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_mrk_1027_20261229T183102Z",
+      "status": "NO_ACTION",
+      "symbol": "MRK"
+    },
+    {
+      "action": "hold",
       "assessmentProvider": "llm",
       "confluenceBreakdown": {
         "momentum": {
@@ -1845,18 +1801,18 @@
       },
       "confluenceScore": 67.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.9801,
-      "diagnostic": "New ASML entry blocked by hard veto(es): ['News-sentiment alignment guard: 24h net sentiment (+0.062 >= +0.020) opposes short entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on ASML.', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on ASML.']",
-      "direction": "sellShort",
+      "convictionScore": 0.0,
+      "diagnostic": "New GS entry blocked by hard veto(es): ['News-sentiment alignment guard: decay-weighted sentiment (+0.321 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: 4h fresh sentiment (+0.443 >= +0.050) opposes short entry.', 'Equity trend-strength veto: ADX(14) 13.7 < 18.0 (choppy/range-bound market).', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on GS.']",
+      "direction": "neutral",
       "hardVetoes": [
-        "News-sentiment alignment guard: 24h net sentiment (+0.062 >= +0.020) opposes short entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on ASML.",
+        "News-sentiment alignment guard: decay-weighted sentiment (+0.321 >= +0.020) opposes short entry.",
+        "News-sentiment alignment guard: 4h fresh sentiment (+0.443 >= +0.050) opposes short entry.",
+        "Equity trend-strength veto: ADX(14) 13.7 < 18.0 (choppy/range-bound market).",
         "Equity 4h HTF alignment veto: 4h trend is bullish",
-        "blocking counter-trend short entry on ASML."
+        "blocking counter-trend short entry on GS."
       ],
       "hasHardVetoes": true,
-      "instrumentId": 4244,
+      "instrumentId": 1467,
       "isFallbackSentiment": false,
       "parityChecks": {
         "allPassed": true,
@@ -1867,9 +1823,62 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_asml_4244_20261229T182109Z",
+      "snapshotId": "snap_gs_1467_20261229T183102Z",
       "status": "NO_ACTION",
-      "symbol": "ASML"
+      "symbol": "GS"
+    },
+    {
+      "action": "hold",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 10.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 20.0
+        },
+        "spreadEfficiency": {
+          "max": 20.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 20.0,
+          "score": 12.0
+        },
+        "windowAndHtf": {
+          "max": 15.0,
+          "score": 5.0
+        }
+      },
+      "confluenceScore": 67.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.0,
+      "diagnostic": "New AMZN entry blocked by hard veto(es): ['News-sentiment alignment guard: 24h net sentiment (+0.075 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: decay-weighted sentiment (+0.060 >= +0.020) opposes short entry.', 'Equity trend-strength veto: ADX(14) 8.4 < 18.0 (choppy/range-bound market).', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on AMZN.']",
+      "direction": "neutral",
+      "hardVetoes": [
+        "News-sentiment alignment guard: 24h net sentiment (+0.075 >= +0.020) opposes short entry.",
+        "News-sentiment alignment guard: decay-weighted sentiment (+0.060 >= +0.020) opposes short entry.",
+        "Equity trend-strength veto: ADX(14) 8.4 < 18.0 (choppy/range-bound market).",
+        "Equity 4h HTF alignment veto: 4h trend is bullish",
+        "blocking counter-trend short entry on AMZN."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1005,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_amzn_1005_20261229T183102Z",
+      "status": "NO_ACTION",
+      "symbol": "AMZN"
     },
     {
       "action": "hold",
@@ -1899,66 +1908,11 @@
       "confluenceScore": 65.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.0,
-      "diagnostic": "New INTC entry blocked by hard veto(es): ['1h sentiment velocity guard: velocity_1h (+0.397 >= +0.250) opposes short entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on INTC.', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on INTC.']",
+      "diagnostic": "New AMD entry blocked by hard veto(es): ['1h sentiment velocity guard: velocity_1h (+0.299 >= +0.250) opposes short entry.', 'Equity trend-strength veto: ADX(14) 17.7 < 18.0 (choppy/range-bound market).']",
       "direction": "neutral",
       "hardVetoes": [
-        "1h sentiment velocity guard: velocity_1h (+0.397 >= +0.250) opposes short entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on INTC.",
-        "Equity 4h HTF alignment veto: 4h trend is bullish",
-        "blocking counter-trend short entry on INTC."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1021,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_intc_1021_20261229T182109Z",
-      "status": "NO_ACTION",
-      "symbol": "INTC"
-    },
-    {
-      "action": "hold",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 10.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 20.0
-        },
-        "spreadEfficiency": {
-          "max": 20.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 20.0,
-          "score": 12.0
-        },
-        "windowAndHtf": {
-          "max": 15.0,
-          "score": 3.0
-        }
-      },
-      "confluenceScore": 65.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.0,
-      "diagnostic": "New AMD entry blocked by hard veto(es): ['1h sentiment velocity guard: velocity_1h (+0.323 >= +0.250) opposes short entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on AMD.', 'Equity trend-strength veto: ADX(14) 16.7 < 18.0 (choppy/range-bound market).']",
-      "direction": "neutral",
-      "hardVetoes": [
-        "1h sentiment velocity guard: velocity_1h (+0.323 >= +0.250) opposes short entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on AMD.",
-        "Equity trend-strength veto: ADX(14) 16.7 < 18.0 (choppy/range-bound market)."
+        "1h sentiment velocity guard: velocity_1h (+0.299 >= +0.250) opposes short entry.",
+        "Equity trend-strength veto: ADX(14) 17.7 < 18.0 (choppy/range-bound market)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 1832,
@@ -1972,12 +1926,12 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_amd_1832_20261229T182109Z",
+      "snapshotId": "snap_amd_1832_20261229T183102Z",
       "status": "NO_ACTION",
       "symbol": "AMD"
     },
     {
-      "action": "open",
+      "action": "hold",
       "assessmentProvider": "llm",
       "confluenceBreakdown": {
         "momentum": {
@@ -1986,7 +1940,7 @@
         },
         "regimeAndNews": {
           "max": 35.0,
-          "score": 28.0
+          "score": 20.0
         },
         "spreadEfficiency": {
           "max": 20.0,
@@ -1994,7 +1948,7 @@
         },
         "volatilityRvol": {
           "max": 20.0,
-          "score": 4.0
+          "score": 12.0
         },
         "windowAndHtf": {
           "max": 15.0,
@@ -2003,76 +1957,17 @@
       },
       "confluenceScore": 64.0,
       "confluenceThreshold": 75.0,
-      "convictionScore": 0.8967,
-      "diagnostic": "New CAT entry blocked by hard veto(es): ['Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on CAT.', 'Short-entry 15m momentum guard: 15m trend is bullish and price (585.65) > EMA20 (585.13); blocking short into intraday bounce.', 'Equity trend-strength veto: ADX(14) 10.0 < 18.0 (choppy/range-bound market).', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on CAT.']",
-      "direction": "sellShort",
+      "convictionScore": 0.0,
+      "diagnostic": "New HOOD entry blocked by hard veto(es): ['Oversold momentum veto: RSI(14) is 24.4 <= 30.0 (extreme exhaustion); blocking new short entry.', 'Pullback proximity guard: HOOD extended 2.01x ATR beyond EMA20 (RVOL=1.03x, ADX=25.1); wait for pullback <= 1.00x ATR.']",
+      "direction": "neutral",
       "hardVetoes": [
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on CAT.",
-        "Short-entry 15m momentum guard: 15m trend is bullish and price (585.65) > EMA20 (585.13)",
-        "blocking short into intraday bounce.",
-        "Equity trend-strength veto: ADX(14) 10.0 < 18.0 (choppy/range-bound market).",
-        "Equity 4h HTF alignment veto: 4h trend is bullish",
-        "blocking counter-trend short entry on CAT."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1012,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_cat_1012_20261229T182109Z",
-      "status": "NO_ACTION",
-      "symbol": "CAT"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 10.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 8.75
-        },
-        "spreadEfficiency": {
-          "max": 20.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 20.0,
-          "score": 20.0
-        },
-        "windowAndHtf": {
-          "max": 15.0,
-          "score": 5.0
-        }
-      },
-      "confluenceScore": 60.75,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.9542,
-      "diagnostic": "New ARM entry blocked by hard veto(es): ['Oversold momentum veto: RSI(14) is 27.0 <= 30.0 (extreme exhaustion); blocking new short entry.', 'Pullback proximity guard: ARM extended 1.43x ATR beyond EMA20 (RVOL=1.40x, ADX=33.5); wait for pullback <= 1.00x ATR.', 'Intraday extension guard: ARM already down -2.86% today (<= -2.5% chasing limit, RSI=27.0); blocking extended short entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on ARM.']",
-      "direction": "sellShort",
-      "hardVetoes": [
-        "Oversold momentum veto: RSI(14) is 27.0 <= 30.0 (extreme exhaustion)",
+        "Oversold momentum veto: RSI(14) is 24.4 <= 30.0 (extreme exhaustion)",
         "blocking new short entry.",
-        "Pullback proximity guard: ARM extended 1.43x ATR beyond EMA20 (RVOL=1.40x, ADX=33.5)",
-        "wait for pullback <= 1.00x ATR.",
-        "Intraday extension guard: ARM already down -2.86% today (<= -2.5% chasing limit, RSI=27.0)",
-        "blocking extended short entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on ARM."
+        "Pullback proximity guard: HOOD extended 2.01x ATR beyond EMA20 (RVOL=1.03x, ADX=25.1)",
+        "wait for pullback <= 1.00x ATR."
       ],
       "hasHardVetoes": true,
-      "instrumentId": 1365,
+      "instrumentId": 9272,
       "isFallbackSentiment": false,
       "parityChecks": {
         "allPassed": true,
@@ -2083,9 +1978,9 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_arm_1365_20261229T182109Z",
+      "snapshotId": "snap_hood_9272_20261229T183102Z",
       "status": "NO_ACTION",
-      "symbol": "ARM"
+      "symbol": "HOOD"
     },
     {
       "action": "hold",
@@ -2115,12 +2010,10 @@
       "confluenceScore": 60.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.12,
-      "diagnostic": "New CRWD entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).', 'Equity low-volume veto: RVOL (0.60x < 0.65x); insufficient intraday participation.']",
+      "diagnostic": "New CRWD entry blocked by hard veto(es): ['Signal direction is neutral (no directional edge > 0.15).']",
       "direction": "neutral",
       "hardVetoes": [
-        "Signal direction is neutral (no directional edge > 0.15).",
-        "Equity low-volume veto: RVOL (0.60x < 0.65x)",
-        "insufficient intraday participation."
+        "Signal direction is neutral (no directional edge > 0.15)."
       ],
       "hasHardVetoes": true,
       "instrumentId": 5506,
@@ -2134,119 +2027,9 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_crwd_5506_20261229T182109Z",
+      "snapshotId": "snap_crwd_5506_20261229T183102Z",
       "status": "NO_ACTION",
       "symbol": "CRWD"
-    },
-    {
-      "action": "open",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 10.0,
-          "score": 7.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 12.44
-        },
-        "spreadEfficiency": {
-          "max": 20.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 20.0,
-          "score": 12.0
-        },
-        "windowAndHtf": {
-          "max": 15.0,
-          "score": 8.0
-        }
-      },
-      "confluenceScore": 59.44,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.5793,
-      "diagnostic": "New MS entry blocked by hard veto(es): ['News-sentiment alignment guard: 24h net sentiment (+0.067 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: decay-weighted sentiment (+0.421 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: 4h fresh sentiment (+0.261 >= +0.050) opposes short entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on MS.', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on MS.']",
-      "direction": "sellShort",
-      "hardVetoes": [
-        "News-sentiment alignment guard: 24h net sentiment (+0.067 >= +0.020) opposes short entry.",
-        "News-sentiment alignment guard: decay-weighted sentiment (+0.421 >= +0.020) opposes short entry.",
-        "News-sentiment alignment guard: 4h fresh sentiment (+0.261 >= +0.050) opposes short entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on MS.",
-        "Equity 4h HTF alignment veto: 4h trend is bullish",
-        "blocking counter-trend short entry on MS."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1976,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_ms_1976_20261229T182109Z",
-      "status": "NO_ACTION",
-      "symbol": "MS"
-    },
-    {
-      "action": "hold",
-      "assessmentProvider": "llm",
-      "confluenceBreakdown": {
-        "momentum": {
-          "max": 10.0,
-          "score": 10.0
-        },
-        "regimeAndNews": {
-          "max": 35.0,
-          "score": 20.0
-        },
-        "spreadEfficiency": {
-          "max": 20.0,
-          "score": 20.0
-        },
-        "volatilityRvol": {
-          "max": 20.0,
-          "score": 4.0
-        },
-        "windowAndHtf": {
-          "max": 15.0,
-          "score": 5.0
-        }
-      },
-      "confluenceScore": 59.0,
-      "confluenceThreshold": 75.0,
-      "convictionScore": 0.0,
-      "diagnostic": "New GS entry blocked by hard veto(es): ['News-sentiment alignment guard: decay-weighted sentiment (+0.265 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: 4h fresh sentiment (+0.436 >= +0.050) opposes short entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on GS.', 'Equity trend-strength veto: ADX(14) 14.3 < 18.0 (choppy/range-bound market).', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on GS.']",
-      "direction": "neutral",
-      "hardVetoes": [
-        "News-sentiment alignment guard: decay-weighted sentiment (+0.265 >= +0.020) opposes short entry.",
-        "News-sentiment alignment guard: 4h fresh sentiment (+0.436 >= +0.050) opposes short entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on GS.",
-        "Equity trend-strength veto: ADX(14) 14.3 < 18.0 (choppy/range-bound market).",
-        "Equity 4h HTF alignment veto: 4h trend is bullish",
-        "blocking counter-trend short entry on GS."
-      ],
-      "hasHardVetoes": true,
-      "instrumentId": 1467,
-      "isFallbackSentiment": false,
-      "parityChecks": {
-        "allPassed": true,
-        "benchmarks": true,
-        "compression": true,
-        "etoroInstrument": true,
-        "sentiment": true,
-        "signal": true,
-        "technicals": true
-      },
-      "snapshotId": "snap_gs_1467_20261229T182109Z",
-      "status": "NO_ACTION",
-      "symbol": "GS"
     },
     {
       "action": "open",
@@ -2276,13 +2059,10 @@
       "confluenceScore": 57.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.4,
-      "diagnostic": "New QCOM entry blocked by hard veto(es): ['Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on QCOM.']",
+      "diagnostic": "Confluence score 57.00 < threshold 75.00; no new trade.",
       "direction": "sellShort",
-      "hardVetoes": [
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on QCOM."
-      ],
-      "hasHardVetoes": true,
+      "hardVetoes": [],
+      "hasHardVetoes": false,
       "instrumentId": 1485,
       "isFallbackSentiment": false,
       "parityChecks": {
@@ -2294,9 +2074,60 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_qcom_1485_20261229T182109Z",
+      "snapshotId": "snap_qcom_1485_20261229T183102Z",
       "status": "NO_ACTION",
       "symbol": "QCOM"
+    },
+    {
+      "action": "hold",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 10.0,
+          "score": 10.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 20.0
+        },
+        "spreadEfficiency": {
+          "max": 20.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 20.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 15.0,
+          "score": 3.0
+        }
+      },
+      "confluenceScore": 57.0,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.0,
+      "diagnostic": "New INTC entry blocked by hard veto(es): ['1h sentiment velocity guard: velocity_1h (+0.398 >= +0.250) opposes short entry.', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on INTC.']",
+      "direction": "neutral",
+      "hardVetoes": [
+        "1h sentiment velocity guard: velocity_1h (+0.398 >= +0.250) opposes short entry.",
+        "Equity 4h HTF alignment veto: 4h trend is bullish",
+        "blocking counter-trend short entry on INTC."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1021,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_intc_1021_20261229T183102Z",
+      "status": "NO_ACTION",
+      "symbol": "INTC"
     },
     {
       "action": "open",
@@ -2326,12 +2157,12 @@
       "confluenceScore": 54.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.4,
-      "diagnostic": "New OIL entry blocked by hard veto(es): ['Oversold momentum veto: RSI(14) is 32.1 <= 35.0 without directional tier-1 catalyst; blocking new short entry at depressed levels.', 'Pullback proximity guard: OIL extended 1.05x ATR beyond EMA20 (RVOL=0.53x, ADX=27.1); wait for pullback <= 1.00x ATR.']",
+      "diagnostic": "New OIL entry blocked by hard veto(es): ['Oversold momentum veto: RSI(14) is 31.8 <= 35.0 without directional tier-1 catalyst; blocking new short entry at depressed levels.', 'Pullback proximity guard: OIL extended 1.11x ATR beyond EMA20 (RVOL=0.68x, ADX=29.0); wait for pullback <= 1.00x ATR.']",
       "direction": "sellShort",
       "hardVetoes": [
-        "Oversold momentum veto: RSI(14) is 32.1 <= 35.0 without directional tier-1 catalyst",
+        "Oversold momentum veto: RSI(14) is 31.8 <= 35.0 without directional tier-1 catalyst",
         "blocking new short entry at depressed levels.",
-        "Pullback proximity guard: OIL extended 1.05x ATR beyond EMA20 (RVOL=0.53x, ADX=27.1)",
+        "Pullback proximity guard: OIL extended 1.11x ATR beyond EMA20 (RVOL=0.68x, ADX=29.0)",
         "wait for pullback <= 1.00x ATR."
       ],
       "hasHardVetoes": true,
@@ -2346,9 +2177,116 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_oil_17_20261229T182109Z",
+      "snapshotId": "snap_oil_17_20261229T183102Z",
       "status": "NO_ACTION",
       "symbol": "OIL"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 10.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 8.75
+        },
+        "spreadEfficiency": {
+          "max": 20.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 20.0,
+          "score": 12.0
+        },
+        "windowAndHtf": {
+          "max": 15.0,
+          "score": 5.0
+        }
+      },
+      "confluenceScore": 52.75,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.9544,
+      "diagnostic": "New ARM entry blocked by hard veto(es): ['Oversold momentum veto: RSI(14) is 24.8 <= 30.0 (extreme exhaustion); blocking new short entry.', 'Pullback proximity guard: ARM extended 1.61x ATR beyond EMA20 (RVOL=1.04x, ADX=34.9); wait for pullback <= 1.00x ATR.', 'Intraday extension guard: ARM already down -3.01% today (<= -2.5% chasing limit, RSI=24.8); blocking extended short entry.']",
+      "direction": "sellShort",
+      "hardVetoes": [
+        "Oversold momentum veto: RSI(14) is 24.8 <= 30.0 (extreme exhaustion)",
+        "blocking new short entry.",
+        "Pullback proximity guard: ARM extended 1.61x ATR beyond EMA20 (RVOL=1.04x, ADX=34.9)",
+        "wait for pullback <= 1.00x ATR.",
+        "Intraday extension guard: ARM already down -3.01% today (<= -2.5% chasing limit, RSI=24.8)",
+        "blocking extended short entry."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1365,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_arm_1365_20261229T183102Z",
+      "status": "NO_ACTION",
+      "symbol": "ARM"
+    },
+    {
+      "action": "open",
+      "assessmentProvider": "llm",
+      "confluenceBreakdown": {
+        "momentum": {
+          "max": 10.0,
+          "score": 7.0
+        },
+        "regimeAndNews": {
+          "max": 35.0,
+          "score": 12.17
+        },
+        "spreadEfficiency": {
+          "max": 20.0,
+          "score": 20.0
+        },
+        "volatilityRvol": {
+          "max": 20.0,
+          "score": 4.0
+        },
+        "windowAndHtf": {
+          "max": 15.0,
+          "score": 5.0
+        }
+      },
+      "confluenceScore": 48.17,
+      "confluenceThreshold": 75.0,
+      "convictionScore": 0.5722,
+      "diagnostic": "New MS entry blocked by hard veto(es): ['News-sentiment alignment guard: 24h net sentiment (+0.065 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: decay-weighted sentiment (+0.422 >= +0.020) opposes short entry.', 'News-sentiment alignment guard: 4h fresh sentiment (+0.260 >= +0.050) opposes short entry.', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on MS.']",
+      "direction": "sellShort",
+      "hardVetoes": [
+        "News-sentiment alignment guard: 24h net sentiment (+0.065 >= +0.020) opposes short entry.",
+        "News-sentiment alignment guard: decay-weighted sentiment (+0.422 >= +0.020) opposes short entry.",
+        "News-sentiment alignment guard: 4h fresh sentiment (+0.260 >= +0.050) opposes short entry.",
+        "Equity 4h HTF alignment veto: 4h trend is bullish",
+        "blocking counter-trend short entry on MS."
+      ],
+      "hasHardVetoes": true,
+      "instrumentId": 1976,
+      "isFallbackSentiment": false,
+      "parityChecks": {
+        "allPassed": true,
+        "benchmarks": true,
+        "compression": true,
+        "etoroInstrument": true,
+        "sentiment": true,
+        "signal": true,
+        "technicals": true
+      },
+      "snapshotId": "snap_ms_1976_20261229T183102Z",
+      "status": "NO_ACTION",
+      "symbol": "MS"
     },
     {
       "action": "open",
@@ -2368,25 +2306,21 @@
         },
         "volatilityRvol": {
           "max": 20.0,
-          "score": 12.0
+          "score": 20.0
         },
         "windowAndHtf": {
           "max": 15.0,
           "score": 5.0
         }
       },
-      "confluenceScore": 40.0,
+      "confluenceScore": 48.0,
       "confluenceThreshold": 75.0,
       "convictionScore": 0.4,
-      "diagnostic": "New TXN entry blocked by hard veto(es): ['Cross-source corroboration guard: Speculative/Tier-3 catalyst requires at least 2 distinct source feeds confirming direction.', 'News-sentiment alignment guard: 24h net sentiment (+0.067 >= +0.020) opposes short entry.', 'Equity wave-clustering guard: 1 equity position(s) opened within the last 30m; pacing correlated equity entries on TXN.', 'Short-entry 15m momentum guard: 15m trend is bullish and price (293.25) > EMA20 (293.07); blocking short into intraday bounce.', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on TXN.']",
+      "diagnostic": "New TXN entry blocked by hard veto(es): ['Cross-source corroboration guard: Speculative/Tier-3 catalyst requires at least 2 distinct source feeds confirming direction.', 'News-sentiment alignment guard: 24h net sentiment (+0.067 >= +0.020) opposes short entry.', 'Equity 4h HTF alignment veto: 4h trend is bullish; blocking counter-trend short entry on TXN.']",
       "direction": "sellShort",
       "hardVetoes": [
         "Cross-source corroboration guard: Speculative/Tier-3 catalyst requires at least 2 distinct source feeds confirming direction.",
         "News-sentiment alignment guard: 24h net sentiment (+0.067 >= +0.020) opposes short entry.",
-        "Equity wave-clustering guard: 1 equity position(s) opened within the last 30m",
-        "pacing correlated equity entries on TXN.",
-        "Short-entry 15m momentum guard: 15m trend is bullish and price (293.25) > EMA20 (293.07)",
-        "blocking short into intraday bounce.",
         "Equity 4h HTF alignment veto: 4h trend is bullish",
         "blocking counter-trend short entry on TXN."
       ],
@@ -2402,12 +2336,12 @@
         "signal": true,
         "technicals": true
       },
-      "snapshotId": "snap_txn_1634_20261229T182109Z",
+      "snapshotId": "snap_txn_1634_20261229T183102Z",
       "status": "NO_ACTION",
       "symbol": "TXN"
     }
   ],
-  "snapshotId": "snap_pltr_7991_20261229T182109Z",
+  "snapshotId": "snap_pltr_7991_20261229T183102Z",
   "status": "NO_ACTION",
   "topCandidate": "PLTR",
   "watchlist": [
